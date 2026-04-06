@@ -1,0 +1,5002 @@
+[
+  {
+    "search_term": "blanket luxury",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1097,
+    "clicks": 61,
+    "cost": 126.76,
+    "conversions": 2,
+    "ctr": 5.56
+  },
+  {
+    "search_term": "custom luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2902,
+    "clicks": 60,
+    "cost": 70.85,
+    "conversions": 1,
+    "ctr": 2.07
+  },
+  {
+    "search_term": "for mom printing",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 629,
+    "clicks": 29,
+    "cost": 10.89,
+    "conversions": 1,
+    "ctr": 4.61
+  },
+  {
+    "search_term": "photo book quality",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 3063,
+    "clicks": 145,
+    "cost": 91.6,
+    "conversions": 8,
+    "ctr": 4.73
+  },
+  {
+    "search_term": "cards uk",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 4147,
+    "clicks": 198,
+    "cost": 389.59,
+    "conversions": 9,
+    "ctr": 4.77
+  },
+  {
+    "search_term": "blanket wedding",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1206,
+    "clicks": 28,
+    "cost": 49.13,
+    "conversions": 1,
+    "ctr": 2.32
+  },
+  {
+    "search_term": "online blanket",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1322,
+    "clicks": 47,
+    "cost": 57.93,
+    "conversions": 0,
+    "ctr": 3.56
+  },
+  {
+    "search_term": "uk personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4417,
+    "clicks": 149,
+    "cost": 78.01,
+    "conversions": 4,
+    "ctr": 3.37
+  },
+  {
+    "search_term": "wedding cards",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 468,
+    "clicks": 9,
+    "cost": 19.67,
+    "conversions": 0,
+    "ctr": 1.92
+  },
+  {
+    "search_term": "review printing",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1235,
+    "clicks": 21,
+    "cost": 36.4,
+    "conversions": 0,
+    "ctr": 1.7
+  },
+  {
+    "search_term": "for dad photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 3872,
+    "clicks": 69,
+    "cost": 57.33,
+    "conversions": 3,
+    "ctr": 1.78
+  },
+  {
+    "search_term": "mug near me",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3075,
+    "clicks": 138,
+    "cost": 147.65,
+    "conversions": 3,
+    "ctr": 4.49
+  },
+  {
+    "search_term": "cards wedding",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3332,
+    "clicks": 139,
+    "cost": 145.71,
+    "conversions": 3,
+    "ctr": 4.17
+  },
+  {
+    "search_term": "blanket review",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4596,
+    "clicks": 63,
+    "cost": 157.09,
+    "conversions": 1,
+    "ctr": 1.37
+  },
+  {
+    "search_term": "where to buy photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1916,
+    "clicks": 98,
+    "cost": 82.67,
+    "conversions": 4,
+    "ctr": 5.11
+  },
+  {
+    "search_term": "best cards",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3906,
+    "clicks": 223,
+    "cost": 450.3,
+    "conversions": 3,
+    "ctr": 5.71
+  },
+  {
+    "search_term": "printing wedding",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 3577,
+    "clicks": 113,
+    "cost": 140.4,
+    "conversions": 3,
+    "ctr": 3.16
+  },
+  {
+    "search_term": "for dad printing",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 3463,
+    "clicks": 104,
+    "cost": 69.06,
+    "conversions": 1,
+    "ctr": 3.0
+  },
+  {
+    "search_term": "printerpix online",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3573,
+    "clicks": 167,
+    "cost": 212.99,
+    "conversions": 7,
+    "ctr": 4.67
+  },
+  {
+    "search_term": "personalized baby",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1373,
+    "clicks": 20,
+    "cost": 13.58,
+    "conversions": 1,
+    "ctr": 1.46
+  },
+  {
+    "search_term": "coupon blanket",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 690,
+    "clicks": 33,
+    "cost": 36.84,
+    "conversions": 1,
+    "ctr": 4.78
+  },
+  {
+    "search_term": "uk custom",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 269,
+    "clicks": 11,
+    "cost": 16.06,
+    "conversions": 0,
+    "ctr": 4.09
+  },
+  {
+    "search_term": "personalized for dad",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 4243,
+    "clicks": 206,
+    "cost": 117.61,
+    "conversions": 3,
+    "ctr": 4.86
+  },
+  {
+    "search_term": "fast delivery personalized",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 847,
+    "clicks": 8,
+    "cost": 11.13,
+    "conversions": 0,
+    "ctr": 0.94
+  },
+  {
+    "search_term": "cards near me",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2937,
+    "clicks": 155,
+    "cost": 343.75,
+    "conversions": 3,
+    "ctr": 5.28
+  },
+  {
+    "search_term": "personalized best",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 3524,
+    "clicks": 136,
+    "cost": 269.05,
+    "conversions": 4,
+    "ctr": 3.86
+  },
+  {
+    "search_term": "blanket free shipping",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4624,
+    "clicks": 155,
+    "cost": 83.72,
+    "conversions": 1,
+    "ctr": 3.35
+  },
+  {
+    "search_term": "for dad cards",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 83,
+    "clicks": 3,
+    "cost": 6.44,
+    "conversions": 0,
+    "ctr": 3.61
+  },
+  {
+    "search_term": "photo book online",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 742,
+    "clicks": 27,
+    "cost": 37.0,
+    "conversions": 1,
+    "ctr": 3.64
+  },
+  {
+    "search_term": "custom best",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 1190,
+    "clicks": 58,
+    "cost": 82.13,
+    "conversions": 0,
+    "ctr": 4.87
+  },
+  {
+    "search_term": "gift premium",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1473,
+    "clicks": 63,
+    "cost": 35.16,
+    "conversions": 2,
+    "ctr": 4.28
+  },
+  {
+    "search_term": "free shipping cards",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 4427,
+    "clicks": 229,
+    "cost": 216.93,
+    "conversions": 10,
+    "ctr": 5.17
+  },
+  {
+    "search_term": "cards baby",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4921,
+    "clicks": 213,
+    "cost": 503.05,
+    "conversions": 11,
+    "ctr": 4.33
+  },
+  {
+    "search_term": "sale mug",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1530,
+    "clicks": 24,
+    "cost": 51.75,
+    "conversions": 0,
+    "ctr": 1.57
+  },
+  {
+    "search_term": "premium printing",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 267,
+    "clicks": 3,
+    "cost": 4.12,
+    "conversions": 0,
+    "ctr": 1.12
+  },
+  {
+    "search_term": "birthday photo book",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2358,
+    "clicks": 89,
+    "cost": 187.82,
+    "conversions": 3,
+    "ctr": 3.77
+  },
+  {
+    "search_term": "canvas print online",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 592,
+    "clicks": 23,
+    "cost": 54.37,
+    "conversions": 0,
+    "ctr": 3.89
+  },
+  {
+    "search_term": "premium photo book",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1288,
+    "clicks": 55,
+    "cost": 129.52,
+    "conversions": 1,
+    "ctr": 4.27
+  },
+  {
+    "search_term": "where to buy cards",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3285,
+    "clicks": 171,
+    "cost": 249.19,
+    "conversions": 8,
+    "ctr": 5.21
+  },
+  {
+    "search_term": "printing free shipping",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 466,
+    "clicks": 26,
+    "cost": 18.46,
+    "conversions": 1,
+    "ctr": 5.58
+  },
+  {
+    "search_term": "photo wedding",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3457,
+    "clicks": 74,
+    "cost": 170.23,
+    "conversions": 3,
+    "ctr": 2.14
+  },
+  {
+    "search_term": "custom premium",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2956,
+    "clicks": 38,
+    "cost": 32.11,
+    "conversions": 0,
+    "ctr": 1.29
+  },
+  {
+    "search_term": "baby mug",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4739,
+    "clicks": 232,
+    "cost": 100.82,
+    "conversions": 3,
+    "ctr": 4.9
+  },
+  {
+    "search_term": "coupon mug",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 2887,
+    "clicks": 170,
+    "cost": 220.13,
+    "conversions": 6,
+    "ctr": 5.89
+  },
+  {
+    "search_term": "quality canvas print",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 4660,
+    "clicks": 168,
+    "cost": 90.83,
+    "conversions": 9,
+    "ctr": 3.61
+  },
+  {
+    "search_term": "photo for dad",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 3025,
+    "clicks": 107,
+    "cost": 242.06,
+    "conversions": 6,
+    "ctr": 3.54
+  },
+  {
+    "search_term": "gift fast delivery",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 2563,
+    "clicks": 141,
+    "cost": 279.78,
+    "conversions": 3,
+    "ctr": 5.5
+  },
+  {
+    "search_term": "free shipping blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 694,
+    "clicks": 17,
+    "cost": 42.02,
+    "conversions": 0,
+    "ctr": 2.45
+  },
+  {
+    "search_term": "quality printerpix",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1346,
+    "clicks": 36,
+    "cost": 78.78,
+    "conversions": 1,
+    "ctr": 2.67
+  },
+  {
+    "search_term": "sale blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2996,
+    "clicks": 148,
+    "cost": 200.14,
+    "conversions": 8,
+    "ctr": 4.94
+  },
+  {
+    "search_term": "online canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 4646,
+    "clicks": 105,
+    "cost": 152.6,
+    "conversions": 5,
+    "ctr": 2.26
+  },
+  {
+    "search_term": "baby gift",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2377,
+    "clicks": 29,
+    "cost": 60.29,
+    "conversions": 0,
+    "ctr": 1.22
+  },
+  {
+    "search_term": "photo book christmas",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 3003,
+    "clicks": 61,
+    "cost": 108.15,
+    "conversions": 3,
+    "ctr": 2.03
+  },
+  {
+    "search_term": "pet printerpix",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 308,
+    "clicks": 5,
+    "cost": 4.95,
+    "conversions": 0,
+    "ctr": 1.62
+  },
+  {
+    "search_term": "photo valentines",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1919,
+    "clicks": 69,
+    "cost": 41.3,
+    "conversions": 3,
+    "ctr": 3.6
+  },
+  {
+    "search_term": "for mom canvas print",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 619,
+    "clicks": 12,
+    "cost": 11.33,
+    "conversions": 0,
+    "ctr": 1.94
+  },
+  {
+    "search_term": "sale photo",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 2404,
+    "clicks": 136,
+    "cost": 339.64,
+    "conversions": 7,
+    "ctr": 5.66
+  },
+  {
+    "search_term": "fast delivery gift",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 3170,
+    "clicks": 98,
+    "cost": 104.09,
+    "conversions": 2,
+    "ctr": 3.09
+  },
+  {
+    "search_term": "gift uk",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4960,
+    "clicks": 72,
+    "cost": 63.42,
+    "conversions": 2,
+    "ctr": 1.45
+  },
+  {
+    "search_term": "mug where to buy",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 389,
+    "clicks": 17,
+    "cost": 40.94,
+    "conversions": 0,
+    "ctr": 4.37
+  },
+  {
+    "search_term": "luxury printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 77,
+    "clicks": 1,
+    "cost": 1.72,
+    "conversions": 0,
+    "ctr": 1.3
+  },
+  {
+    "search_term": "quality photo book",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4983,
+    "clicks": 112,
+    "cost": 246.24,
+    "conversions": 2,
+    "ctr": 2.25
+  },
+  {
+    "search_term": "custom pet",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 3426,
+    "clicks": 123,
+    "cost": 300.97,
+    "conversions": 1,
+    "ctr": 3.59
+  },
+  {
+    "search_term": "for mom custom",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 3817,
+    "clicks": 220,
+    "cost": 131.55,
+    "conversions": 3,
+    "ctr": 5.76
+  },
+  {
+    "search_term": "review personalized",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 775,
+    "clicks": 34,
+    "cost": 12.85,
+    "conversions": 0,
+    "ctr": 4.39
+  },
+  {
+    "search_term": "cards where to buy",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 2601,
+    "clicks": 82,
+    "cost": 90.4,
+    "conversions": 0,
+    "ctr": 3.15
+  },
+  {
+    "search_term": "photo book for dad",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 2270,
+    "clicks": 77,
+    "cost": 61.59,
+    "conversions": 4,
+    "ctr": 3.39
+  },
+  {
+    "search_term": "near me photo",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1542,
+    "clicks": 22,
+    "cost": 26.55,
+    "conversions": 1,
+    "ctr": 1.43
+  },
+  {
+    "search_term": "valentines canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 580,
+    "clicks": 17,
+    "cost": 41.77,
+    "conversions": 0,
+    "ctr": 2.93
+  },
+  {
+    "search_term": "printing sale",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1372,
+    "clicks": 29,
+    "cost": 25.17,
+    "conversions": 1,
+    "ctr": 2.11
+  },
+  {
+    "search_term": "printerpix baby",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1463,
+    "clicks": 44,
+    "cost": 44.56,
+    "conversions": 2,
+    "ctr": 3.01
+  },
+  {
+    "search_term": "printing fast delivery",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 182,
+    "clicks": 9,
+    "cost": 9.45,
+    "conversions": 0,
+    "ctr": 4.95
+  },
+  {
+    "search_term": "how to make printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 332,
+    "clicks": 15,
+    "cost": 31.63,
+    "conversions": 0,
+    "ctr": 4.52
+  },
+  {
+    "search_term": "mug quality",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 2678,
+    "clicks": 62,
+    "cost": 34.66,
+    "conversions": 1,
+    "ctr": 2.32
+  },
+  {
+    "search_term": "fast delivery custom",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 47,
+    "clicks": 2,
+    "cost": 3.09,
+    "conversions": 0,
+    "ctr": 4.26
+  },
+  {
+    "search_term": "uk blanket",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4638,
+    "clicks": 107,
+    "cost": 198.7,
+    "conversions": 3,
+    "ctr": 2.31
+  },
+  {
+    "search_term": "premium gift",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4820,
+    "clicks": 278,
+    "cost": 647.0,
+    "conversions": 6,
+    "ctr": 5.77
+  },
+  {
+    "search_term": "canvas print uk",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 808,
+    "clicks": 8,
+    "cost": 7.94,
+    "conversions": 0,
+    "ctr": 0.99
+  },
+  {
+    "search_term": "photo book for mom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 4985,
+    "clicks": 294,
+    "cost": 726.33,
+    "conversions": 5,
+    "ctr": 5.9
+  },
+  {
+    "search_term": "mug premium",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2287,
+    "clicks": 47,
+    "cost": 73.89,
+    "conversions": 2,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "cards cheap",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2206,
+    "clicks": 46,
+    "cost": 43.23,
+    "conversions": 2,
+    "ctr": 2.09
+  },
+  {
+    "search_term": "gift baby",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 4312,
+    "clicks": 165,
+    "cost": 80.37,
+    "conversions": 7,
+    "ctr": 3.83
+  },
+  {
+    "search_term": "uk mug",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1387,
+    "clicks": 41,
+    "cost": 92.55,
+    "conversions": 1,
+    "ctr": 2.96
+  },
+  {
+    "search_term": "mug for mom",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4102,
+    "clicks": 77,
+    "cost": 50.49,
+    "conversions": 2,
+    "ctr": 1.88
+  },
+  {
+    "search_term": "photo birthday",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 3718,
+    "clicks": 38,
+    "cost": 26.45,
+    "conversions": 1,
+    "ctr": 1.02
+  },
+  {
+    "search_term": "christmas cards",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2504,
+    "clicks": 143,
+    "cost": 320.6,
+    "conversions": 5,
+    "ctr": 5.71
+  },
+  {
+    "search_term": "printerpix coupon",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4408,
+    "clicks": 151,
+    "cost": 313.25,
+    "conversions": 7,
+    "ctr": 3.43
+  },
+  {
+    "search_term": "cards best",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 3101,
+    "clicks": 153,
+    "cost": 58.38,
+    "conversions": 4,
+    "ctr": 4.93
+  },
+  {
+    "search_term": "gift wedding",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 2714,
+    "clicks": 146,
+    "cost": 316.89,
+    "conversions": 2,
+    "ctr": 5.38
+  },
+  {
+    "search_term": "canvas print wedding",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2587,
+    "clicks": 89,
+    "cost": 84.87,
+    "conversions": 1,
+    "ctr": 3.44
+  },
+  {
+    "search_term": "personalized sale",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 2473,
+    "clicks": 59,
+    "cost": 84.53,
+    "conversions": 2,
+    "ctr": 2.39
+  },
+  {
+    "search_term": "deal cards",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 4945,
+    "clicks": 142,
+    "cost": 301.68,
+    "conversions": 5,
+    "ctr": 2.87
+  },
+  {
+    "search_term": "sale photo book",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 798,
+    "clicks": 36,
+    "cost": 50.09,
+    "conversions": 0,
+    "ctr": 4.51
+  },
+  {
+    "search_term": "online personalized",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4370,
+    "clicks": 90,
+    "cost": 175.12,
+    "conversions": 2,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "blanket how to make",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 500,
+    "clicks": 28,
+    "cost": 59.15,
+    "conversions": 0,
+    "ctr": 5.6
+  },
+  {
+    "search_term": "gift near me",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2494,
+    "clicks": 41,
+    "cost": 101.77,
+    "conversions": 1,
+    "ctr": 1.64
+  },
+  {
+    "search_term": "quality printing",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1219,
+    "clicks": 25,
+    "cost": 12.52,
+    "conversions": 0,
+    "ctr": 2.05
+  },
+  {
+    "search_term": "photo book fast delivery",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 2681,
+    "clicks": 123,
+    "cost": 192.7,
+    "conversions": 6,
+    "ctr": 4.59
+  },
+  {
+    "search_term": "blanket premium",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 2875,
+    "clicks": 164,
+    "cost": 255.88,
+    "conversions": 5,
+    "ctr": 5.7
+  },
+  {
+    "search_term": "gift birthday",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1515,
+    "clicks": 42,
+    "cost": 89.7,
+    "conversions": 1,
+    "ctr": 2.77
+  },
+  {
+    "search_term": "birthday custom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4223,
+    "clicks": 51,
+    "cost": 109.47,
+    "conversions": 0,
+    "ctr": 1.21
+  },
+  {
+    "search_term": "premium printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2155,
+    "clicks": 76,
+    "cost": 175.36,
+    "conversions": 4,
+    "ctr": 3.53
+  },
+  {
+    "search_term": "how to make custom",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 643,
+    "clicks": 21,
+    "cost": 17.24,
+    "conversions": 0,
+    "ctr": 3.27
+  },
+  {
+    "search_term": "mug coupon",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 3234,
+    "clicks": 146,
+    "cost": 109.17,
+    "conversions": 4,
+    "ctr": 4.51
+  },
+  {
+    "search_term": "how to make cards",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 444,
+    "clicks": 8,
+    "cost": 9.61,
+    "conversions": 0,
+    "ctr": 1.8
+  },
+  {
+    "search_term": "fast delivery cards",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1643,
+    "clicks": 91,
+    "cost": 104.36,
+    "conversions": 5,
+    "ctr": 5.54
+  },
+  {
+    "search_term": "printing valentines",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 58,
+    "clicks": 0,
+    "cost": 0.0,
+    "conversions": 0,
+    "ctr": 0.0
+  },
+  {
+    "search_term": "photo book review",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3971,
+    "clicks": 141,
+    "cost": 204.27,
+    "conversions": 3,
+    "ctr": 3.55
+  },
+  {
+    "search_term": "canvas print free shipping",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 749,
+    "clicks": 12,
+    "cost": 9.28,
+    "conversions": 0,
+    "ctr": 1.6
+  },
+  {
+    "search_term": "printerpix christmas",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3079,
+    "clicks": 171,
+    "cost": 139.37,
+    "conversions": 5,
+    "ctr": 5.55
+  },
+  {
+    "search_term": "canvas print for dad",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 267,
+    "clicks": 3,
+    "cost": 2.69,
+    "conversions": 0,
+    "ctr": 1.12
+  },
+  {
+    "search_term": "free shipping custom",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 3526,
+    "clicks": 61,
+    "cost": 116.49,
+    "conversions": 0,
+    "ctr": 1.73
+  },
+  {
+    "search_term": "custom for mom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 1461,
+    "clicks": 18,
+    "cost": 23.55,
+    "conversions": 0,
+    "ctr": 1.23
+  },
+  {
+    "search_term": "personalized luxury",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 571,
+    "clicks": 30,
+    "cost": 34.04,
+    "conversions": 1,
+    "ctr": 5.25
+  },
+  {
+    "search_term": "wedding personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4075,
+    "clicks": 122,
+    "cost": 223.76,
+    "conversions": 4,
+    "ctr": 2.99
+  },
+  {
+    "search_term": "blanket quality",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1864,
+    "clicks": 60,
+    "cost": 82.72,
+    "conversions": 2,
+    "ctr": 3.22
+  },
+  {
+    "search_term": "how to make printing",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4687,
+    "clicks": 248,
+    "cost": 315.51,
+    "conversions": 6,
+    "ctr": 5.29
+  },
+  {
+    "search_term": "photo book deal",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 1304,
+    "clicks": 42,
+    "cost": 29.31,
+    "conversions": 0,
+    "ctr": 3.22
+  },
+  {
+    "search_term": "for dad custom",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 904,
+    "clicks": 12,
+    "cost": 6.71,
+    "conversions": 0,
+    "ctr": 1.33
+  },
+  {
+    "search_term": "online mug",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4579,
+    "clicks": 47,
+    "cost": 58.75,
+    "conversions": 2,
+    "ctr": 1.03
+  },
+  {
+    "search_term": "blanket for dad",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3212,
+    "clicks": 153,
+    "cost": 351.77,
+    "conversions": 2,
+    "ctr": 4.76
+  },
+  {
+    "search_term": "best custom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 3306,
+    "clicks": 102,
+    "cost": 243.04,
+    "conversions": 1,
+    "ctr": 3.09
+  },
+  {
+    "search_term": "personalized quality",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4696,
+    "clicks": 71,
+    "cost": 169.29,
+    "conversions": 2,
+    "ctr": 1.51
+  },
+  {
+    "search_term": "blanket cheap",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1177,
+    "clicks": 46,
+    "cost": 62.53,
+    "conversions": 1,
+    "ctr": 3.91
+  },
+  {
+    "search_term": "cheap blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 669,
+    "clicks": 29,
+    "cost": 67.03,
+    "conversions": 1,
+    "ctr": 4.33
+  },
+  {
+    "search_term": "sale printing",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 932,
+    "clicks": 33,
+    "cost": 55.98,
+    "conversions": 1,
+    "ctr": 3.54
+  },
+  {
+    "search_term": "where to buy custom",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 491,
+    "clicks": 22,
+    "cost": 41.94,
+    "conversions": 0,
+    "ctr": 4.48
+  },
+  {
+    "search_term": "photo coupon",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 4693,
+    "clicks": 209,
+    "cost": 357.83,
+    "conversions": 8,
+    "ctr": 4.45
+  },
+  {
+    "search_term": "valentines personalized",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1661,
+    "clicks": 50,
+    "cost": 71.52,
+    "conversions": 1,
+    "ctr": 3.01
+  },
+  {
+    "search_term": "printing quality",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 2744,
+    "clicks": 91,
+    "cost": 212.36,
+    "conversions": 4,
+    "ctr": 3.32
+  },
+  {
+    "search_term": "printing review",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 3680,
+    "clicks": 220,
+    "cost": 495.42,
+    "conversions": 12,
+    "ctr": 5.98
+  },
+  {
+    "search_term": "christmas blanket",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 1183,
+    "clicks": 47,
+    "cost": 63.57,
+    "conversions": 1,
+    "ctr": 3.97
+  },
+  {
+    "search_term": "birthday personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 4514,
+    "clicks": 52,
+    "cost": 28.38,
+    "conversions": 1,
+    "ctr": 1.15
+  },
+  {
+    "search_term": "photo book baby",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1933,
+    "clicks": 55,
+    "cost": 131.54,
+    "conversions": 0,
+    "ctr": 2.85
+  },
+  {
+    "search_term": "printerpix where to buy",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3086,
+    "clicks": 183,
+    "cost": 370.97,
+    "conversions": 6,
+    "ctr": 5.93
+  },
+  {
+    "search_term": "deal printing",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - All Products",
+    "impressions": 2791,
+    "clicks": 81,
+    "cost": 55.31,
+    "conversions": 2,
+    "ctr": 2.9
+  },
+  {
+    "search_term": "personalized wedding",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4850,
+    "clicks": 89,
+    "cost": 108.0,
+    "conversions": 1,
+    "ctr": 1.84
+  },
+  {
+    "search_term": "photo for mom",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2159,
+    "clicks": 82,
+    "cost": 103.02,
+    "conversions": 2,
+    "ctr": 3.8
+  },
+  {
+    "search_term": "canvas print valentines",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 4252,
+    "clicks": 216,
+    "cost": 536.15,
+    "conversions": 7,
+    "ctr": 5.08
+  },
+  {
+    "search_term": "for mom personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4113,
+    "clicks": 244,
+    "cost": 109.42,
+    "conversions": 11,
+    "ctr": 5.93
+  },
+  {
+    "search_term": "pet cards",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3432,
+    "clicks": 95,
+    "cost": 31.79,
+    "conversions": 1,
+    "ctr": 2.77
+  },
+  {
+    "search_term": "where to buy printing",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 3950,
+    "clicks": 189,
+    "cost": 192.79,
+    "conversions": 6,
+    "ctr": 4.78
+  },
+  {
+    "search_term": "where to buy mug",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 4225,
+    "clicks": 87,
+    "cost": 214.71,
+    "conversions": 3,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "quality personalized",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 674,
+    "clicks": 26,
+    "cost": 43.12,
+    "conversions": 0,
+    "ctr": 3.86
+  },
+  {
+    "search_term": "for mom gift",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2873,
+    "clicks": 149,
+    "cost": 286.21,
+    "conversions": 4,
+    "ctr": 5.19
+  },
+  {
+    "search_term": "where to buy printerpix",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 3167,
+    "clicks": 75,
+    "cost": 44.07,
+    "conversions": 4,
+    "ctr": 2.37
+  },
+  {
+    "search_term": "cards online",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 2195,
+    "clicks": 101,
+    "cost": 234.52,
+    "conversions": 5,
+    "ctr": 4.6
+  },
+  {
+    "search_term": "coupon canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 272,
+    "clicks": 6,
+    "cost": 13.71,
+    "conversions": 0,
+    "ctr": 2.21
+  },
+  {
+    "search_term": "custom fast delivery",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1676,
+    "clicks": 94,
+    "cost": 45.41,
+    "conversions": 4,
+    "ctr": 5.61
+  },
+  {
+    "search_term": "christmas mug",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4915,
+    "clicks": 190,
+    "cost": 71.3,
+    "conversions": 8,
+    "ctr": 3.87
+  },
+  {
+    "search_term": "blanket near me",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 3527,
+    "clicks": 186,
+    "cost": 362.89,
+    "conversions": 1,
+    "ctr": 5.27
+  },
+  {
+    "search_term": "personalized how to make",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1719,
+    "clicks": 99,
+    "cost": 216.17,
+    "conversions": 5,
+    "ctr": 5.76
+  },
+  {
+    "search_term": "photo book premium",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3184,
+    "clicks": 187,
+    "cost": 140.11,
+    "conversions": 10,
+    "ctr": 5.87
+  },
+  {
+    "search_term": "printing birthday",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1220,
+    "clicks": 38,
+    "cost": 18.2,
+    "conversions": 1,
+    "ctr": 3.11
+  },
+  {
+    "search_term": "canvas print review",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1053,
+    "clicks": 10,
+    "cost": 10.42,
+    "conversions": 0,
+    "ctr": 0.95
+  },
+  {
+    "search_term": "deal photo",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 4865,
+    "clicks": 74,
+    "cost": 57.79,
+    "conversions": 1,
+    "ctr": 1.52
+  },
+  {
+    "search_term": "review custom",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 2672,
+    "clicks": 109,
+    "cost": 229.26,
+    "conversions": 2,
+    "ctr": 4.08
+  },
+  {
+    "search_term": "premium custom",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1405,
+    "clicks": 26,
+    "cost": 15.75,
+    "conversions": 1,
+    "ctr": 1.85
+  },
+  {
+    "search_term": "luxury custom",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 456,
+    "clicks": 14,
+    "cost": 27.39,
+    "conversions": 0,
+    "ctr": 3.07
+  },
+  {
+    "search_term": "fast delivery photo",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 2888,
+    "clicks": 41,
+    "cost": 101.37,
+    "conversions": 0,
+    "ctr": 1.42
+  },
+  {
+    "search_term": "deal mug",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 4963,
+    "clicks": 166,
+    "cost": 179.32,
+    "conversions": 5,
+    "ctr": 3.34
+  },
+  {
+    "search_term": "review photo book",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 669,
+    "clicks": 23,
+    "cost": 18.67,
+    "conversions": 1,
+    "ctr": 3.44
+  },
+  {
+    "search_term": "personalized pet",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 319,
+    "clicks": 5,
+    "cost": 5.05,
+    "conversions": 0,
+    "ctr": 1.57
+  },
+  {
+    "search_term": "photo book best",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1163,
+    "clicks": 69,
+    "cost": 118.49,
+    "conversions": 3,
+    "ctr": 5.93
+  },
+  {
+    "search_term": "custom review",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 2162,
+    "clicks": 125,
+    "cost": 133.91,
+    "conversions": 2,
+    "ctr": 5.78
+  },
+  {
+    "search_term": "wedding mug",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 2652,
+    "clicks": 57,
+    "cost": 53.34,
+    "conversions": 3,
+    "ctr": 2.15
+  },
+  {
+    "search_term": "printerpix near me",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 617,
+    "clicks": 33,
+    "cost": 48.12,
+    "conversions": 0,
+    "ctr": 5.35
+  },
+  {
+    "search_term": "quality custom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1890,
+    "clicks": 50,
+    "cost": 74.07,
+    "conversions": 2,
+    "ctr": 2.65
+  },
+  {
+    "search_term": "wedding canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 1472,
+    "clicks": 39,
+    "cost": 62.66,
+    "conversions": 1,
+    "ctr": 2.65
+  },
+  {
+    "search_term": "blanket pet",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 3430,
+    "clicks": 79,
+    "cost": 148.44,
+    "conversions": 4,
+    "ctr": 2.3
+  },
+  {
+    "search_term": "cheap cards",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1874,
+    "clicks": 34,
+    "cost": 65.48,
+    "conversions": 1,
+    "ctr": 1.81
+  },
+  {
+    "search_term": "photo book how to make",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 703,
+    "clicks": 37,
+    "cost": 91.1,
+    "conversions": 0,
+    "ctr": 5.26
+  },
+  {
+    "search_term": "photo online",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 154,
+    "clicks": 4,
+    "cost": 4.32,
+    "conversions": 0,
+    "ctr": 2.6
+  },
+  {
+    "search_term": "printing best",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 807,
+    "clicks": 35,
+    "cost": 47.35,
+    "conversions": 1,
+    "ctr": 4.34
+  },
+  {
+    "search_term": "where to buy gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 2513,
+    "clicks": 142,
+    "cost": 340.78,
+    "conversions": 2,
+    "ctr": 5.65
+  },
+  {
+    "search_term": "cheap gift",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 82,
+    "clicks": 2,
+    "cost": 1.91,
+    "conversions": 0,
+    "ctr": 2.44
+  },
+  {
+    "search_term": "custom wedding",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3471,
+    "clicks": 176,
+    "cost": 137.06,
+    "conversions": 5,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "gift where to buy",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2911,
+    "clicks": 140,
+    "cost": 88.89,
+    "conversions": 7,
+    "ctr": 4.81
+  },
+  {
+    "search_term": "canvas print coupon",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 3319,
+    "clicks": 127,
+    "cost": 303.94,
+    "conversions": 3,
+    "ctr": 3.83
+  },
+  {
+    "search_term": "online custom",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 2528,
+    "clicks": 117,
+    "cost": 191.11,
+    "conversions": 5,
+    "ctr": 4.63
+  },
+  {
+    "search_term": "canvas print fast delivery",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 3021,
+    "clicks": 51,
+    "cost": 114.89,
+    "conversions": 2,
+    "ctr": 1.69
+  },
+  {
+    "search_term": "christmas gift",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 301,
+    "clicks": 4,
+    "cost": 9.38,
+    "conversions": 0,
+    "ctr": 1.33
+  },
+  {
+    "search_term": "luxury personalized",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 337,
+    "clicks": 13,
+    "cost": 6.17,
+    "conversions": 0,
+    "ctr": 3.86
+  },
+  {
+    "search_term": "review cards",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1025,
+    "clicks": 27,
+    "cost": 48.26,
+    "conversions": 0,
+    "ctr": 2.63
+  },
+  {
+    "search_term": "mug best",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 72,
+    "clicks": 3,
+    "cost": 5.77,
+    "conversions": 0,
+    "ctr": 4.17
+  },
+  {
+    "search_term": "canvas print where to buy",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 4501,
+    "clicks": 242,
+    "cost": 261.97,
+    "conversions": 14,
+    "ctr": 5.38
+  },
+  {
+    "search_term": "mug luxury",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4810,
+    "clicks": 68,
+    "cost": 36.88,
+    "conversions": 3,
+    "ctr": 1.41
+  },
+  {
+    "search_term": "gift how to make",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1645,
+    "clicks": 28,
+    "cost": 15.88,
+    "conversions": 1,
+    "ctr": 1.7
+  },
+  {
+    "search_term": "personalized near me",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 2530,
+    "clicks": 50,
+    "cost": 62.87,
+    "conversions": 2,
+    "ctr": 1.98
+  },
+  {
+    "search_term": "near me printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4090,
+    "clicks": 186,
+    "cost": 252.79,
+    "conversions": 7,
+    "ctr": 4.55
+  },
+  {
+    "search_term": "where to buy personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1090,
+    "clicks": 58,
+    "cost": 101.03,
+    "conversions": 1,
+    "ctr": 5.32
+  },
+  {
+    "search_term": "printerpix sale",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4621,
+    "clicks": 113,
+    "cost": 139.94,
+    "conversions": 5,
+    "ctr": 2.45
+  },
+  {
+    "search_term": "coupon gift",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 972,
+    "clicks": 49,
+    "cost": 103.02,
+    "conversions": 2,
+    "ctr": 5.04
+  },
+  {
+    "search_term": "fast delivery canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4668,
+    "clicks": 143,
+    "cost": 254.78,
+    "conversions": 4,
+    "ctr": 3.06
+  },
+  {
+    "search_term": "personalized christmas",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3464,
+    "clicks": 77,
+    "cost": 71.03,
+    "conversions": 3,
+    "ctr": 2.22
+  },
+  {
+    "search_term": "sale personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 929,
+    "clicks": 52,
+    "cost": 58.4,
+    "conversions": 1,
+    "ctr": 5.6
+  },
+  {
+    "search_term": "custom for dad",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4294,
+    "clicks": 68,
+    "cost": 56.72,
+    "conversions": 2,
+    "ctr": 1.58
+  },
+  {
+    "search_term": "best personalized",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 877,
+    "clicks": 48,
+    "cost": 80.18,
+    "conversions": 1,
+    "ctr": 5.47
+  },
+  {
+    "search_term": "canvas print luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2518,
+    "clicks": 144,
+    "cost": 121.51,
+    "conversions": 8,
+    "ctr": 5.72
+  },
+  {
+    "search_term": "printing coupon",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2004,
+    "clicks": 31,
+    "cost": 74.1,
+    "conversions": 1,
+    "ctr": 1.55
+  },
+  {
+    "search_term": "luxury mug",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 3868,
+    "clicks": 90,
+    "cost": 194.99,
+    "conversions": 3,
+    "ctr": 2.33
+  },
+  {
+    "search_term": "valentines custom",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 2742,
+    "clicks": 44,
+    "cost": 28.26,
+    "conversions": 0,
+    "ctr": 1.6
+  },
+  {
+    "search_term": "printing luxury",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 2822,
+    "clicks": 91,
+    "cost": 49.22,
+    "conversions": 5,
+    "ctr": 3.22
+  },
+  {
+    "search_term": "online gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4875,
+    "clicks": 255,
+    "cost": 295.49,
+    "conversions": 8,
+    "ctr": 5.23
+  },
+  {
+    "search_term": "sale printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 3610,
+    "clicks": 80,
+    "cost": 146.18,
+    "conversions": 1,
+    "ctr": 2.22
+  },
+  {
+    "search_term": "printing pet",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4552,
+    "clicks": 171,
+    "cost": 229.71,
+    "conversions": 4,
+    "ctr": 3.76
+  },
+  {
+    "search_term": "blanket best",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 63,
+    "clicks": 3,
+    "cost": 5.66,
+    "conversions": 0,
+    "ctr": 4.76
+  },
+  {
+    "search_term": "mug review",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1500,
+    "clicks": 61,
+    "cost": 22.52,
+    "conversions": 1,
+    "ctr": 4.07
+  },
+  {
+    "search_term": "pet custom",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 4994,
+    "clicks": 260,
+    "cost": 280.2,
+    "conversions": 8,
+    "ctr": 5.21
+  },
+  {
+    "search_term": "for dad personalized",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 2766,
+    "clicks": 71,
+    "cost": 98.13,
+    "conversions": 1,
+    "ctr": 2.57
+  },
+  {
+    "search_term": "for dad blanket",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 3831,
+    "clicks": 78,
+    "cost": 102.27,
+    "conversions": 4,
+    "ctr": 2.04
+  },
+  {
+    "search_term": "christmas printerpix",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2446,
+    "clicks": 114,
+    "cost": 126.48,
+    "conversions": 2,
+    "ctr": 4.66
+  },
+  {
+    "search_term": "personalized review",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 3640,
+    "clicks": 75,
+    "cost": 87.55,
+    "conversions": 1,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "valentines printing",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1453,
+    "clicks": 77,
+    "cost": 178.59,
+    "conversions": 0,
+    "ctr": 5.3
+  },
+  {
+    "search_term": "baby canvas print",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 3162,
+    "clicks": 103,
+    "cost": 63.24,
+    "conversions": 4,
+    "ctr": 3.26
+  },
+  {
+    "search_term": "mug christmas",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4359,
+    "clicks": 182,
+    "cost": 242.38,
+    "conversions": 4,
+    "ctr": 4.18
+  },
+  {
+    "search_term": "gift online",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 1001,
+    "clicks": 11,
+    "cost": 15.54,
+    "conversions": 0,
+    "ctr": 1.1
+  },
+  {
+    "search_term": "printerpix fast delivery",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 1386,
+    "clicks": 22,
+    "cost": 29.06,
+    "conversions": 0,
+    "ctr": 1.59
+  },
+  {
+    "search_term": "best photo",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 3947,
+    "clicks": 138,
+    "cost": 279.91,
+    "conversions": 2,
+    "ctr": 3.5
+  },
+  {
+    "search_term": "printerpix pet",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 453,
+    "clicks": 26,
+    "cost": 34.72,
+    "conversions": 1,
+    "ctr": 5.74
+  },
+  {
+    "search_term": "blanket online",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 321,
+    "clicks": 5,
+    "cost": 12.21,
+    "conversions": 0,
+    "ctr": 1.56
+  },
+  {
+    "search_term": "gift for dad",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 217,
+    "clicks": 5,
+    "cost": 4.48,
+    "conversions": 0,
+    "ctr": 2.3
+  },
+  {
+    "search_term": "sale custom",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 172,
+    "clicks": 6,
+    "cost": 8.5,
+    "conversions": 0,
+    "ctr": 3.49
+  },
+  {
+    "search_term": "photo sale",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 2206,
+    "clicks": 41,
+    "cost": 96.42,
+    "conversions": 1,
+    "ctr": 1.86
+  },
+  {
+    "search_term": "canvas print sale",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4460,
+    "clicks": 205,
+    "cost": 219.8,
+    "conversions": 2,
+    "ctr": 4.6
+  },
+  {
+    "search_term": "review photo",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1754,
+    "clicks": 64,
+    "cost": 91.95,
+    "conversions": 2,
+    "ctr": 3.65
+  },
+  {
+    "search_term": "how to make gift",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3916,
+    "clicks": 55,
+    "cost": 119.38,
+    "conversions": 3,
+    "ctr": 1.4
+  },
+  {
+    "search_term": "best mug",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 1632,
+    "clicks": 63,
+    "cost": 154.74,
+    "conversions": 0,
+    "ctr": 3.86
+  },
+  {
+    "search_term": "photo deal",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 759,
+    "clicks": 22,
+    "cost": 18.92,
+    "conversions": 0,
+    "ctr": 2.9
+  },
+  {
+    "search_term": "birthday printerpix",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 3169,
+    "clicks": 125,
+    "cost": 201.23,
+    "conversions": 2,
+    "ctr": 3.94
+  },
+  {
+    "search_term": "mug wedding",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1176,
+    "clicks": 69,
+    "cost": 151.03,
+    "conversions": 2,
+    "ctr": 5.87
+  },
+  {
+    "search_term": "quality mug",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 95,
+    "clicks": 1,
+    "cost": 1.03,
+    "conversions": 0,
+    "ctr": 1.05
+  },
+  {
+    "search_term": "online photo",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4461,
+    "clicks": 157,
+    "cost": 275.06,
+    "conversions": 2,
+    "ctr": 3.52
+  },
+  {
+    "search_term": "sale cards",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 3735,
+    "clicks": 196,
+    "cost": 152.24,
+    "conversions": 6,
+    "ctr": 5.25
+  },
+  {
+    "search_term": "pet photo book",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 914,
+    "clicks": 24,
+    "cost": 41.21,
+    "conversions": 1,
+    "ctr": 2.63
+  },
+  {
+    "search_term": "for mom photo",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4738,
+    "clicks": 197,
+    "cost": 275.1,
+    "conversions": 6,
+    "ctr": 4.16
+  },
+  {
+    "search_term": "mug sale",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4374,
+    "clicks": 256,
+    "cost": 238.54,
+    "conversions": 14,
+    "ctr": 5.85
+  },
+  {
+    "search_term": "blanket uk",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 3542,
+    "clicks": 164,
+    "cost": 313.61,
+    "conversions": 7,
+    "ctr": 4.63
+  },
+  {
+    "search_term": "blanket birthday",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2765,
+    "clicks": 138,
+    "cost": 157.8,
+    "conversions": 5,
+    "ctr": 4.99
+  },
+  {
+    "search_term": "mug valentines",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4125,
+    "clicks": 168,
+    "cost": 333.01,
+    "conversions": 9,
+    "ctr": 4.07
+  },
+  {
+    "search_term": "cards quality",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 4288,
+    "clicks": 197,
+    "cost": 297.6,
+    "conversions": 11,
+    "ctr": 4.59
+  },
+  {
+    "search_term": "photo book birthday",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 4515,
+    "clicks": 146,
+    "cost": 113.72,
+    "conversions": 1,
+    "ctr": 3.23
+  },
+  {
+    "search_term": "valentines printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 2818,
+    "clicks": 160,
+    "cost": 352.87,
+    "conversions": 5,
+    "ctr": 5.68
+  },
+  {
+    "search_term": "gift review",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 747,
+    "clicks": 38,
+    "cost": 21.1,
+    "conversions": 1,
+    "ctr": 5.09
+  },
+  {
+    "search_term": "cards christmas",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1162,
+    "clicks": 62,
+    "cost": 86.47,
+    "conversions": 1,
+    "ctr": 5.34
+  },
+  {
+    "search_term": "baby printing",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 3958,
+    "clicks": 221,
+    "cost": 247.46,
+    "conversions": 4,
+    "ctr": 5.58
+  },
+  {
+    "search_term": "canvas print for mom",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4678,
+    "clicks": 121,
+    "cost": 38.61,
+    "conversions": 6,
+    "ctr": 2.59
+  },
+  {
+    "search_term": "fast delivery printing",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 4339,
+    "clicks": 220,
+    "cost": 378.12,
+    "conversions": 5,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "cards review",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 48,
+    "clicks": 0,
+    "cost": 0.0,
+    "conversions": 0,
+    "ctr": 0.0
+  },
+  {
+    "search_term": "deal blanket",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2360,
+    "clicks": 140,
+    "cost": 69.01,
+    "conversions": 2,
+    "ctr": 5.93
+  },
+  {
+    "search_term": "online printing",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2861,
+    "clicks": 142,
+    "cost": 205.4,
+    "conversions": 7,
+    "ctr": 4.96
+  },
+  {
+    "search_term": "baby personalized",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3241,
+    "clicks": 169,
+    "cost": 54.69,
+    "conversions": 1,
+    "ctr": 5.21
+  },
+  {
+    "search_term": "where to buy canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 697,
+    "clicks": 20,
+    "cost": 49.13,
+    "conversions": 0,
+    "ctr": 2.87
+  },
+  {
+    "search_term": "birthday blanket",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 566,
+    "clicks": 16,
+    "cost": 28.92,
+    "conversions": 0,
+    "ctr": 2.83
+  },
+  {
+    "search_term": "printerpix birthday",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 2952,
+    "clicks": 88,
+    "cost": 29.82,
+    "conversions": 4,
+    "ctr": 2.98
+  },
+  {
+    "search_term": "printing near me",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 2619,
+    "clicks": 41,
+    "cost": 34.37,
+    "conversions": 2,
+    "ctr": 1.57
+  },
+  {
+    "search_term": "deal personalized",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 2642,
+    "clicks": 78,
+    "cost": 149.44,
+    "conversions": 1,
+    "ctr": 2.95
+  },
+  {
+    "search_term": "uk photo book",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4634,
+    "clicks": 120,
+    "cost": 207.7,
+    "conversions": 3,
+    "ctr": 2.59
+  },
+  {
+    "search_term": "gift cheap",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 3674,
+    "clicks": 105,
+    "cost": 239.34,
+    "conversions": 2,
+    "ctr": 2.86
+  },
+  {
+    "search_term": "cards luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 168,
+    "clicks": 8,
+    "cost": 14.35,
+    "conversions": 0,
+    "ctr": 4.76
+  },
+  {
+    "search_term": "mug cheap",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4142,
+    "clicks": 134,
+    "cost": 246.55,
+    "conversions": 3,
+    "ctr": 3.24
+  },
+  {
+    "search_term": "uk printing",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 363,
+    "clicks": 17,
+    "cost": 14.22,
+    "conversions": 0,
+    "ctr": 4.68
+  },
+  {
+    "search_term": "photo book pet",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 1285,
+    "clicks": 43,
+    "cost": 34.07,
+    "conversions": 1,
+    "ctr": 3.35
+  },
+  {
+    "search_term": "review printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1725,
+    "clicks": 75,
+    "cost": 85.3,
+    "conversions": 0,
+    "ctr": 4.35
+  },
+  {
+    "search_term": "luxury photo book",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4701,
+    "clicks": 231,
+    "cost": 290.27,
+    "conversions": 4,
+    "ctr": 4.91
+  },
+  {
+    "search_term": "near me photo book",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 4510,
+    "clicks": 170,
+    "cost": 220.55,
+    "conversions": 4,
+    "ctr": 3.77
+  },
+  {
+    "search_term": "printerpix uk",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 2431,
+    "clicks": 140,
+    "cost": 109.16,
+    "conversions": 3,
+    "ctr": 5.76
+  },
+  {
+    "search_term": "canvas print premium",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4020,
+    "clicks": 81,
+    "cost": 54.55,
+    "conversions": 1,
+    "ctr": 2.01
+  },
+  {
+    "search_term": "printerpix review",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3652,
+    "clicks": 121,
+    "cost": 95.37,
+    "conversions": 5,
+    "ctr": 3.31
+  },
+  {
+    "search_term": "custom valentines",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 4570,
+    "clicks": 156,
+    "cost": 241.37,
+    "conversions": 8,
+    "ctr": 3.41
+  },
+  {
+    "search_term": "printerpix quality",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 1997,
+    "clicks": 110,
+    "cost": 230.29,
+    "conversions": 2,
+    "ctr": 5.51
+  },
+  {
+    "search_term": "for mom cards",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 913,
+    "clicks": 48,
+    "cost": 29.5,
+    "conversions": 2,
+    "ctr": 5.26
+  },
+  {
+    "search_term": "cards how to make",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3815,
+    "clicks": 209,
+    "cost": 92.62,
+    "conversions": 12,
+    "ctr": 5.48
+  },
+  {
+    "search_term": "christmas photo",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4415,
+    "clicks": 183,
+    "cost": 330.72,
+    "conversions": 7,
+    "ctr": 4.14
+  },
+  {
+    "search_term": "photo review",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1278,
+    "clicks": 57,
+    "cost": 107.58,
+    "conversions": 2,
+    "ctr": 4.46
+  },
+  {
+    "search_term": "christmas printing",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 519,
+    "clicks": 30,
+    "cost": 24.14,
+    "conversions": 1,
+    "ctr": 5.78
+  },
+  {
+    "search_term": "for mom photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 349,
+    "clicks": 13,
+    "cost": 25.71,
+    "conversions": 0,
+    "ctr": 3.72
+  },
+  {
+    "search_term": "uk photo",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1030,
+    "clicks": 38,
+    "cost": 75.35,
+    "conversions": 1,
+    "ctr": 3.69
+  },
+  {
+    "search_term": "free shipping canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2602,
+    "clicks": 84,
+    "cost": 156.66,
+    "conversions": 3,
+    "ctr": 3.23
+  },
+  {
+    "search_term": "printerpix wedding",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 1442,
+    "clicks": 69,
+    "cost": 76.42,
+    "conversions": 3,
+    "ctr": 4.79
+  },
+  {
+    "search_term": "photo book sale",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 3369,
+    "clicks": 129,
+    "cost": 102.86,
+    "conversions": 6,
+    "ctr": 3.83
+  },
+  {
+    "search_term": "photo fast delivery",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1523,
+    "clicks": 59,
+    "cost": 62.93,
+    "conversions": 3,
+    "ctr": 3.87
+  },
+  {
+    "search_term": "mug uk",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 974,
+    "clicks": 30,
+    "cost": 63.05,
+    "conversions": 0,
+    "ctr": 3.08
+  },
+  {
+    "search_term": "personalized for mom",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1012,
+    "clicks": 12,
+    "cost": 5.85,
+    "conversions": 0,
+    "ctr": 1.19
+  },
+  {
+    "search_term": "coupon cards",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3350,
+    "clicks": 150,
+    "cost": 176.85,
+    "conversions": 4,
+    "ctr": 4.48
+  },
+  {
+    "search_term": "cards premium",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1603,
+    "clicks": 24,
+    "cost": 46.26,
+    "conversions": 1,
+    "ctr": 1.5
+  },
+  {
+    "search_term": "blanket baby",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 819,
+    "clicks": 14,
+    "cost": 20.11,
+    "conversions": 0,
+    "ctr": 1.71
+  },
+  {
+    "search_term": "canvas print how to make",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 533,
+    "clicks": 27,
+    "cost": 40.79,
+    "conversions": 1,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "deal photo book",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1280,
+    "clicks": 19,
+    "cost": 19.16,
+    "conversions": 0,
+    "ctr": 1.48
+  },
+  {
+    "search_term": "coupon photo",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1265,
+    "clicks": 62,
+    "cost": 28.62,
+    "conversions": 2,
+    "ctr": 4.9
+  },
+  {
+    "search_term": "for dad canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2514,
+    "clicks": 30,
+    "cost": 47.93,
+    "conversions": 1,
+    "ctr": 1.19
+  },
+  {
+    "search_term": "valentines mug",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 2456,
+    "clicks": 137,
+    "cost": 149.87,
+    "conversions": 8,
+    "ctr": 5.58
+  },
+  {
+    "search_term": "printerpix deal",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1125,
+    "clicks": 45,
+    "cost": 30.29,
+    "conversions": 0,
+    "ctr": 4.0
+  },
+  {
+    "search_term": "valentines gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 254,
+    "clicks": 12,
+    "cost": 18.59,
+    "conversions": 0,
+    "ctr": 4.72
+  },
+  {
+    "search_term": "cards free shipping",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1580,
+    "clicks": 40,
+    "cost": 32.8,
+    "conversions": 1,
+    "ctr": 2.53
+  },
+  {
+    "search_term": "printerpix valentines",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 1516,
+    "clicks": 77,
+    "cost": 143.73,
+    "conversions": 1,
+    "ctr": 5.08
+  },
+  {
+    "search_term": "personalized cheap",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 816,
+    "clicks": 33,
+    "cost": 31.75,
+    "conversions": 1,
+    "ctr": 4.04
+  },
+  {
+    "search_term": "cards fast delivery",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 4047,
+    "clicks": 41,
+    "cost": 33.63,
+    "conversions": 0,
+    "ctr": 1.01
+  },
+  {
+    "search_term": "cards deal",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1575,
+    "clicks": 28,
+    "cost": 13.42,
+    "conversions": 0,
+    "ctr": 1.78
+  },
+  {
+    "search_term": "personalized birthday",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 4101,
+    "clicks": 178,
+    "cost": 75.0,
+    "conversions": 8,
+    "ctr": 4.34
+  },
+  {
+    "search_term": "quality cards",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2137,
+    "clicks": 53,
+    "cost": 107.43,
+    "conversions": 0,
+    "ctr": 2.48
+  },
+  {
+    "search_term": "blanket for mom",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1879,
+    "clicks": 107,
+    "cost": 217.27,
+    "conversions": 2,
+    "ctr": 5.69
+  },
+  {
+    "search_term": "baby photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1188,
+    "clicks": 67,
+    "cost": 122.6,
+    "conversions": 0,
+    "ctr": 5.64
+  },
+  {
+    "search_term": "photo christmas",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3397,
+    "clicks": 188,
+    "cost": 81.98,
+    "conversions": 5,
+    "ctr": 5.53
+  },
+  {
+    "search_term": "cheap photo book",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 2647,
+    "clicks": 157,
+    "cost": 272.17,
+    "conversions": 4,
+    "ctr": 5.93
+  },
+  {
+    "search_term": "best printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4243,
+    "clicks": 206,
+    "cost": 143.19,
+    "conversions": 10,
+    "ctr": 4.86
+  },
+  {
+    "search_term": "photo uk",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 3392,
+    "clicks": 81,
+    "cost": 90.63,
+    "conversions": 3,
+    "ctr": 2.39
+  },
+  {
+    "search_term": "printing for mom",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 527,
+    "clicks": 29,
+    "cost": 20.72,
+    "conversions": 0,
+    "ctr": 5.5
+  },
+  {
+    "search_term": "personalized valentines",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 1004,
+    "clicks": 35,
+    "cost": 50.45,
+    "conversions": 1,
+    "ctr": 3.49
+  },
+  {
+    "search_term": "pet canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 377,
+    "clicks": 14,
+    "cost": 27.85,
+    "conversions": 0,
+    "ctr": 3.71
+  },
+  {
+    "search_term": "canvas print christmas",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 2148,
+    "clicks": 26,
+    "cost": 64.86,
+    "conversions": 0,
+    "ctr": 1.21
+  },
+  {
+    "search_term": "premium canvas print",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4038,
+    "clicks": 234,
+    "cost": 252.28,
+    "conversions": 6,
+    "ctr": 5.79
+  },
+  {
+    "search_term": "custom free shipping",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3173,
+    "clicks": 151,
+    "cost": 355.1,
+    "conversions": 1,
+    "ctr": 4.76
+  },
+  {
+    "search_term": "baby blanket",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4499,
+    "clicks": 114,
+    "cost": 173.8,
+    "conversions": 3,
+    "ctr": 2.53
+  },
+  {
+    "search_term": "printing online",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3285,
+    "clicks": 55,
+    "cost": 85.04,
+    "conversions": 2,
+    "ctr": 1.67
+  },
+  {
+    "search_term": "canvas print best",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 908,
+    "clicks": 39,
+    "cost": 25.61,
+    "conversions": 1,
+    "ctr": 4.3
+  },
+  {
+    "search_term": "birthday gift",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3997,
+    "clicks": 234,
+    "cost": 542.85,
+    "conversions": 13,
+    "ctr": 5.85
+  },
+  {
+    "search_term": "cheap printing",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2120,
+    "clicks": 78,
+    "cost": 99.5,
+    "conversions": 4,
+    "ctr": 3.68
+  },
+  {
+    "search_term": "custom coupon",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 804,
+    "clicks": 26,
+    "cost": 8.51,
+    "conversions": 0,
+    "ctr": 3.23
+  },
+  {
+    "search_term": "cheap mug",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 3557,
+    "clicks": 60,
+    "cost": 18.04,
+    "conversions": 3,
+    "ctr": 1.69
+  },
+  {
+    "search_term": "gift deal",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 3464,
+    "clicks": 58,
+    "cost": 64.15,
+    "conversions": 3,
+    "ctr": 1.67
+  },
+  {
+    "search_term": "pet printing",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 3896,
+    "clicks": 168,
+    "cost": 402.1,
+    "conversions": 4,
+    "ctr": 4.31
+  },
+  {
+    "search_term": "printing christmas",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 2775,
+    "clicks": 107,
+    "cost": 76.8,
+    "conversions": 6,
+    "ctr": 3.86
+  },
+  {
+    "search_term": "blanket where to buy",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2770,
+    "clicks": 127,
+    "cost": 250.63,
+    "conversions": 3,
+    "ctr": 4.58
+  },
+  {
+    "search_term": "gift sale",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 257,
+    "clicks": 7,
+    "cost": 8.45,
+    "conversions": 0,
+    "ctr": 2.72
+  },
+  {
+    "search_term": "canvas print baby",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 818,
+    "clicks": 12,
+    "cost": 16.05,
+    "conversions": 0,
+    "ctr": 1.47
+  },
+  {
+    "search_term": "personalized uk",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 772,
+    "clicks": 26,
+    "cost": 24.77,
+    "conversions": 1,
+    "ctr": 3.37
+  },
+  {
+    "search_term": "free shipping mug",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 380,
+    "clicks": 6,
+    "cost": 3.07,
+    "conversions": 0,
+    "ctr": 1.58
+  },
+  {
+    "search_term": "photo baby",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1090,
+    "clicks": 61,
+    "cost": 133.88,
+    "conversions": 0,
+    "ctr": 5.6
+  },
+  {
+    "search_term": "personalized coupon",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1686,
+    "clicks": 73,
+    "cost": 49.99,
+    "conversions": 2,
+    "ctr": 4.33
+  },
+  {
+    "search_term": "baby photo",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 2529,
+    "clicks": 80,
+    "cost": 50.7,
+    "conversions": 3,
+    "ctr": 3.16
+  },
+  {
+    "search_term": "where to buy blanket",
+    "match_type": "EXACT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 1307,
+    "clicks": 73,
+    "cost": 106.28,
+    "conversions": 4,
+    "ctr": 5.59
+  },
+  {
+    "search_term": "deal gift",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 3460,
+    "clicks": 111,
+    "cost": 197.08,
+    "conversions": 4,
+    "ctr": 3.21
+  },
+  {
+    "search_term": "luxury printing",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2713,
+    "clicks": 40,
+    "cost": 78.01,
+    "conversions": 1,
+    "ctr": 1.47
+  },
+  {
+    "search_term": "custom cheap",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4923,
+    "clicks": 263,
+    "cost": 241.54,
+    "conversions": 11,
+    "ctr": 5.34
+  },
+  {
+    "search_term": "canvas print quality",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 839,
+    "clicks": 41,
+    "cost": 44.48,
+    "conversions": 2,
+    "ctr": 4.89
+  },
+  {
+    "search_term": "near me cards",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1386,
+    "clicks": 71,
+    "cost": 49.77,
+    "conversions": 2,
+    "ctr": 5.12
+  },
+  {
+    "search_term": "custom birthday",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3538,
+    "clicks": 202,
+    "cost": 282.75,
+    "conversions": 6,
+    "ctr": 5.71
+  },
+  {
+    "search_term": "premium blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3972,
+    "clicks": 70,
+    "cost": 64.97,
+    "conversions": 3,
+    "ctr": 1.76
+  },
+  {
+    "search_term": "photo cheap",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 852,
+    "clicks": 19,
+    "cost": 13.09,
+    "conversions": 0,
+    "ctr": 2.23
+  },
+  {
+    "search_term": "photo book valentines",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1113,
+    "clicks": 12,
+    "cost": 29.61,
+    "conversions": 0,
+    "ctr": 1.08
+  },
+  {
+    "search_term": "online printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 1764,
+    "clicks": 43,
+    "cost": 60.84,
+    "conversions": 1,
+    "ctr": 2.44
+  },
+  {
+    "search_term": "pet blanket",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 238,
+    "clicks": 11,
+    "cost": 22.09,
+    "conversions": 0,
+    "ctr": 4.62
+  },
+  {
+    "search_term": "canvas print birthday",
+    "match_type": "EXACT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 3959,
+    "clicks": 98,
+    "cost": 229.3,
+    "conversions": 3,
+    "ctr": 2.48
+  },
+  {
+    "search_term": "custom where to buy",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4688,
+    "clicks": 179,
+    "cost": 120.72,
+    "conversions": 7,
+    "ctr": 3.82
+  },
+  {
+    "search_term": "free shipping personalized",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1639,
+    "clicks": 77,
+    "cost": 75.62,
+    "conversions": 4,
+    "ctr": 4.7
+  },
+  {
+    "search_term": "quality photo",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4272,
+    "clicks": 132,
+    "cost": 263.0,
+    "conversions": 2,
+    "ctr": 3.09
+  },
+  {
+    "search_term": "cheap custom",
+    "match_type": "EXACT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 4537,
+    "clicks": 158,
+    "cost": 244.35,
+    "conversions": 3,
+    "ctr": 3.48
+  },
+  {
+    "search_term": "how to make photo book",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 285,
+    "clicks": 12,
+    "cost": 13.7,
+    "conversions": 0,
+    "ctr": 4.21
+  },
+  {
+    "search_term": "free shipping printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 1955,
+    "clicks": 77,
+    "cost": 126.31,
+    "conversions": 4,
+    "ctr": 3.94
+  },
+  {
+    "search_term": "wedding printerpix",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1602,
+    "clicks": 33,
+    "cost": 73.5,
+    "conversions": 0,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "gift for mom",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2495,
+    "clicks": 137,
+    "cost": 229.92,
+    "conversions": 2,
+    "ctr": 5.49
+  },
+  {
+    "search_term": "best blanket",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1505,
+    "clicks": 53,
+    "cost": 36.7,
+    "conversions": 2,
+    "ctr": 3.52
+  },
+  {
+    "search_term": "sale gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 3468,
+    "clicks": 51,
+    "cost": 82.34,
+    "conversions": 1,
+    "ctr": 1.47
+  },
+  {
+    "search_term": "valentines cards",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2081,
+    "clicks": 95,
+    "cost": 214.64,
+    "conversions": 3,
+    "ctr": 4.57
+  },
+  {
+    "search_term": "printerpix for dad",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 844,
+    "clicks": 42,
+    "cost": 56.53,
+    "conversions": 1,
+    "ctr": 4.98
+  },
+  {
+    "search_term": "how to make mug",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3456,
+    "clicks": 135,
+    "cost": 164.26,
+    "conversions": 7,
+    "ctr": 3.91
+  },
+  {
+    "search_term": "how to make canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 4775,
+    "clicks": 174,
+    "cost": 96.86,
+    "conversions": 6,
+    "ctr": 3.64
+  },
+  {
+    "search_term": "mug pet",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3638,
+    "clicks": 131,
+    "cost": 302.98,
+    "conversions": 2,
+    "ctr": 3.6
+  },
+  {
+    "search_term": "deal canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 875,
+    "clicks": 47,
+    "cost": 28.48,
+    "conversions": 1,
+    "ctr": 5.37
+  },
+  {
+    "search_term": "pet personalized",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 4222,
+    "clicks": 60,
+    "cost": 54.76,
+    "conversions": 3,
+    "ctr": 1.42
+  },
+  {
+    "search_term": "near me custom",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 1360,
+    "clicks": 51,
+    "cost": 99.21,
+    "conversions": 1,
+    "ctr": 3.75
+  },
+  {
+    "search_term": "wedding custom",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1006,
+    "clicks": 47,
+    "cost": 47.62,
+    "conversions": 1,
+    "ctr": 4.67
+  },
+  {
+    "search_term": "blanket deal",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1458,
+    "clicks": 75,
+    "cost": 104.38,
+    "conversions": 3,
+    "ctr": 5.14
+  },
+  {
+    "search_term": "cards sale",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 4941,
+    "clicks": 194,
+    "cost": 416.46,
+    "conversions": 5,
+    "ctr": 3.93
+  },
+  {
+    "search_term": "pet gift",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 634,
+    "clicks": 26,
+    "cost": 49.3,
+    "conversions": 0,
+    "ctr": 4.1
+  },
+  {
+    "search_term": "mug fast delivery",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4024,
+    "clicks": 166,
+    "cost": 129.7,
+    "conversions": 4,
+    "ctr": 4.13
+  },
+  {
+    "search_term": "personalized online",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 324,
+    "clicks": 12,
+    "cost": 15.62,
+    "conversions": 0,
+    "ctr": 3.7
+  },
+  {
+    "search_term": "blanket valentines",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4103,
+    "clicks": 186,
+    "cost": 445.02,
+    "conversions": 10,
+    "ctr": 4.53
+  },
+  {
+    "search_term": "gift valentines",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3632,
+    "clicks": 76,
+    "cost": 144.62,
+    "conversions": 3,
+    "ctr": 2.09
+  },
+  {
+    "search_term": "premium personalized",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 938,
+    "clicks": 14,
+    "cost": 18.45,
+    "conversions": 0,
+    "ctr": 1.49
+  },
+  {
+    "search_term": "near me printing",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3255,
+    "clicks": 146,
+    "cost": 247.47,
+    "conversions": 7,
+    "ctr": 4.49
+  },
+  {
+    "search_term": "custom christmas",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 3362,
+    "clicks": 128,
+    "cost": 51.24,
+    "conversions": 7,
+    "ctr": 3.81
+  },
+  {
+    "search_term": "custom near me",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1158,
+    "clicks": 60,
+    "cost": 60.33,
+    "conversions": 1,
+    "ctr": 5.18
+  },
+  {
+    "search_term": "review gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4430,
+    "clicks": 91,
+    "cost": 125.5,
+    "conversions": 4,
+    "ctr": 2.05
+  },
+  {
+    "search_term": "gift christmas",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 2540,
+    "clicks": 61,
+    "cost": 111.31,
+    "conversions": 3,
+    "ctr": 2.4
+  },
+  {
+    "search_term": "mug online",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2984,
+    "clicks": 30,
+    "cost": 50.4,
+    "conversions": 0,
+    "ctr": 1.01
+  },
+  {
+    "search_term": "mug baby",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 3425,
+    "clicks": 146,
+    "cost": 89.85,
+    "conversions": 4,
+    "ctr": 4.26
+  },
+  {
+    "search_term": "photo how to make",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2942,
+    "clicks": 169,
+    "cost": 200.39,
+    "conversions": 5,
+    "ctr": 5.74
+  },
+  {
+    "search_term": "fast delivery mug",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 1030,
+    "clicks": 58,
+    "cost": 122.35,
+    "conversions": 2,
+    "ctr": 5.63
+  },
+  {
+    "search_term": "mug for dad",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 1386,
+    "clicks": 43,
+    "cost": 100.07,
+    "conversions": 1,
+    "ctr": 3.1
+  },
+  {
+    "search_term": "printing where to buy",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 2875,
+    "clicks": 109,
+    "cost": 163.21,
+    "conversions": 1,
+    "ctr": 3.79
+  },
+  {
+    "search_term": "gift quality",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 626,
+    "clicks": 30,
+    "cost": 15.15,
+    "conversions": 0,
+    "ctr": 4.79
+  },
+  {
+    "search_term": "gift coupon",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 840,
+    "clicks": 23,
+    "cost": 28.31,
+    "conversions": 0,
+    "ctr": 2.74
+  },
+  {
+    "search_term": "deal printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 296,
+    "clicks": 15,
+    "cost": 7.28,
+    "conversions": 0,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "mug free shipping",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4432,
+    "clicks": 119,
+    "cost": 108.54,
+    "conversions": 1,
+    "ctr": 2.69
+  },
+  {
+    "search_term": "printerpix luxury",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1045,
+    "clicks": 51,
+    "cost": 78.38,
+    "conversions": 2,
+    "ctr": 4.88
+  },
+  {
+    "search_term": "online cards",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 1760,
+    "clicks": 76,
+    "cost": 43.57,
+    "conversions": 4,
+    "ctr": 4.32
+  },
+  {
+    "search_term": "printing baby",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1779,
+    "clicks": 104,
+    "cost": 106.19,
+    "conversions": 3,
+    "ctr": 5.85
+  },
+  {
+    "search_term": "for dad gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 4300,
+    "clicks": 133,
+    "cost": 123.48,
+    "conversions": 3,
+    "ctr": 3.09
+  },
+  {
+    "search_term": "photo book luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3419,
+    "clicks": 97,
+    "cost": 104.19,
+    "conversions": 1,
+    "ctr": 2.84
+  },
+  {
+    "search_term": "best canvas print",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 1723,
+    "clicks": 23,
+    "cost": 22.19,
+    "conversions": 1,
+    "ctr": 1.33
+  },
+  {
+    "search_term": "photo book where to buy",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1528,
+    "clicks": 90,
+    "cost": 135.38,
+    "conversions": 3,
+    "ctr": 5.89
+  },
+  {
+    "search_term": "wedding photo",
+    "match_type": "BROAD",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 377,
+    "clicks": 7,
+    "cost": 13.04,
+    "conversions": 0,
+    "ctr": 1.86
+  },
+  {
+    "search_term": "free shipping printing",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2030,
+    "clicks": 76,
+    "cost": 69.04,
+    "conversions": 4,
+    "ctr": 3.74
+  },
+  {
+    "search_term": "photo best",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 762,
+    "clicks": 33,
+    "cost": 22.98,
+    "conversions": 1,
+    "ctr": 4.33
+  },
+  {
+    "search_term": "printerpix for mom",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 199,
+    "clicks": 9,
+    "cost": 18.03,
+    "conversions": 0,
+    "ctr": 4.52
+  },
+  {
+    "search_term": "photo free shipping",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 3035,
+    "clicks": 71,
+    "cost": 153.47,
+    "conversions": 2,
+    "ctr": 2.34
+  },
+  {
+    "search_term": "photo where to buy",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 881,
+    "clicks": 44,
+    "cost": 96.96,
+    "conversions": 0,
+    "ctr": 4.99
+  },
+  {
+    "search_term": "best gift",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1617,
+    "clicks": 87,
+    "cost": 193.78,
+    "conversions": 1,
+    "ctr": 5.38
+  },
+  {
+    "search_term": "birthday canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2867,
+    "clicks": 168,
+    "cost": 331.4,
+    "conversions": 7,
+    "ctr": 5.86
+  },
+  {
+    "search_term": "coupon photo book",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1243,
+    "clicks": 14,
+    "cost": 34.58,
+    "conversions": 0,
+    "ctr": 1.13
+  },
+  {
+    "search_term": "photo pet",
+    "match_type": "EXACT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 4951,
+    "clicks": 251,
+    "cost": 89.62,
+    "conversions": 4,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "birthday mug",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 989,
+    "clicks": 48,
+    "cost": 33.36,
+    "conversions": 0,
+    "ctr": 4.85
+  },
+  {
+    "search_term": "printerpix cheap",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2943,
+    "clicks": 68,
+    "cost": 24.84,
+    "conversions": 1,
+    "ctr": 2.31
+  },
+  {
+    "search_term": "printerpix premium",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 3561,
+    "clicks": 160,
+    "cost": 336.57,
+    "conversions": 3,
+    "ctr": 4.49
+  },
+  {
+    "search_term": "luxury canvas print",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4498,
+    "clicks": 80,
+    "cost": 31.99,
+    "conversions": 2,
+    "ctr": 1.78
+  },
+  {
+    "search_term": "canvas print deal",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4476,
+    "clicks": 252,
+    "cost": 425.09,
+    "conversions": 3,
+    "ctr": 5.63
+  },
+  {
+    "search_term": "cards coupon",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 1665,
+    "clicks": 78,
+    "cost": 119.05,
+    "conversions": 2,
+    "ctr": 4.68
+  },
+  {
+    "search_term": "fast delivery printerpix",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2282,
+    "clicks": 68,
+    "cost": 136.26,
+    "conversions": 2,
+    "ctr": 2.98
+  },
+  {
+    "search_term": "where to buy photo",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 957,
+    "clicks": 31,
+    "cost": 47.05,
+    "conversions": 1,
+    "ctr": 3.24
+  },
+  {
+    "search_term": "printing for dad",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4087,
+    "clicks": 177,
+    "cost": 303.25,
+    "conversions": 3,
+    "ctr": 4.33
+  },
+  {
+    "search_term": "review canvas print",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 904,
+    "clicks": 20,
+    "cost": 27.34,
+    "conversions": 0,
+    "ctr": 2.21
+  },
+  {
+    "search_term": "quality blanket",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 3370,
+    "clicks": 153,
+    "cost": 237.15,
+    "conversions": 2,
+    "ctr": 4.54
+  },
+  {
+    "search_term": "photo book near me",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - All Products",
+    "impressions": 3433,
+    "clicks": 59,
+    "cost": 43.06,
+    "conversions": 3,
+    "ctr": 1.72
+  },
+  {
+    "search_term": "custom how to make",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2290,
+    "clicks": 94,
+    "cost": 64.8,
+    "conversions": 4,
+    "ctr": 4.1
+  },
+  {
+    "search_term": "luxury cards",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 1360,
+    "clicks": 24,
+    "cost": 43.51,
+    "conversions": 1,
+    "ctr": 1.76
+  },
+  {
+    "search_term": "printing cheap",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 2872,
+    "clicks": 148,
+    "cost": 161.35,
+    "conversions": 7,
+    "ctr": 5.15
+  },
+  {
+    "search_term": "wedding photo book",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 2498,
+    "clicks": 67,
+    "cost": 82.6,
+    "conversions": 0,
+    "ctr": 2.68
+  },
+  {
+    "search_term": "custom uk",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 2257,
+    "clicks": 42,
+    "cost": 50.77,
+    "conversions": 1,
+    "ctr": 1.86
+  },
+  {
+    "search_term": "printerpix free shipping",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 910,
+    "clicks": 33,
+    "cost": 44.56,
+    "conversions": 0,
+    "ctr": 3.63
+  },
+  {
+    "search_term": "photo book wedding",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 4534,
+    "clicks": 254,
+    "cost": 305.27,
+    "conversions": 6,
+    "ctr": 5.6
+  },
+  {
+    "search_term": "mug birthday",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3478,
+    "clicks": 67,
+    "cost": 81.69,
+    "conversions": 0,
+    "ctr": 1.93
+  },
+  {
+    "search_term": "photo book coupon",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 884,
+    "clicks": 19,
+    "cost": 26.85,
+    "conversions": 0,
+    "ctr": 2.15
+  },
+  {
+    "search_term": "photo quality",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 518,
+    "clicks": 30,
+    "cost": 58.37,
+    "conversions": 0,
+    "ctr": 5.79
+  },
+  {
+    "search_term": "uk printerpix",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4371,
+    "clicks": 207,
+    "cost": 232.09,
+    "conversions": 3,
+    "ctr": 4.74
+  },
+  {
+    "search_term": "blanket sale",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 4408,
+    "clicks": 93,
+    "cost": 165.86,
+    "conversions": 2,
+    "ctr": 2.11
+  },
+  {
+    "search_term": "printing uk",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 2976,
+    "clicks": 162,
+    "cost": 232.82,
+    "conversions": 1,
+    "ctr": 5.44
+  },
+  {
+    "search_term": "how to make blanket",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3022,
+    "clicks": 107,
+    "cost": 211.81,
+    "conversions": 3,
+    "ctr": 3.54
+  },
+  {
+    "search_term": "personalized where to buy",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2575,
+    "clicks": 37,
+    "cost": 17.78,
+    "conversions": 1,
+    "ctr": 1.44
+  },
+  {
+    "search_term": "blanket fast delivery",
+    "match_type": "EXACT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 4600,
+    "clicks": 272,
+    "cost": 502.93,
+    "conversions": 7,
+    "ctr": 5.91
+  },
+  {
+    "search_term": "printing how to make",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1305,
+    "clicks": 34,
+    "cost": 64.41,
+    "conversions": 1,
+    "ctr": 2.61
+  },
+  {
+    "search_term": "custom online",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 4930,
+    "clicks": 271,
+    "cost": 99.0,
+    "conversions": 5,
+    "ctr": 5.5
+  },
+  {
+    "search_term": "cards pet",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 1050,
+    "clicks": 26,
+    "cost": 54.97,
+    "conversions": 1,
+    "ctr": 2.48
+  },
+  {
+    "search_term": "photo near me",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 1073,
+    "clicks": 45,
+    "cost": 57.45,
+    "conversions": 2,
+    "ctr": 4.19
+  },
+  {
+    "search_term": "photo book cheap",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 1961,
+    "clicks": 77,
+    "cost": 159.71,
+    "conversions": 2,
+    "ctr": 3.93
+  },
+  {
+    "search_term": "coupon printing",
+    "match_type": "EXACT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 66,
+    "clicks": 3,
+    "cost": 3.84,
+    "conversions": 0,
+    "ctr": 4.55
+  },
+  {
+    "search_term": "custom baby",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 4582,
+    "clicks": 247,
+    "cost": 492.74,
+    "conversions": 2,
+    "ctr": 5.39
+  },
+  {
+    "search_term": "baby cards",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 2786,
+    "clicks": 28,
+    "cost": 32.71,
+    "conversions": 0,
+    "ctr": 1.01
+  },
+  {
+    "search_term": "fast delivery blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 1598,
+    "clicks": 61,
+    "cost": 68.99,
+    "conversions": 1,
+    "ctr": 3.82
+  },
+  {
+    "search_term": "cheap personalized",
+    "match_type": "BROAD",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 3114,
+    "clicks": 64,
+    "cost": 132.78,
+    "conversions": 2,
+    "ctr": 2.06
+  },
+  {
+    "search_term": "custom quality",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1992,
+    "clicks": 20,
+    "cost": 32.45,
+    "conversions": 0,
+    "ctr": 1.0
+  },
+  {
+    "search_term": "quality gift",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 1817,
+    "clicks": 97,
+    "cost": 151.97,
+    "conversions": 1,
+    "ctr": 5.34
+  },
+  {
+    "search_term": "cheap canvas print",
+    "match_type": "BROAD",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 3057,
+    "clicks": 91,
+    "cost": 214.13,
+    "conversions": 2,
+    "ctr": 2.98
+  },
+  {
+    "search_term": "free shipping gift",
+    "match_type": "PHRASE",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 3986,
+    "clicks": 48,
+    "cost": 48.88,
+    "conversions": 1,
+    "ctr": 1.2
+  },
+  {
+    "search_term": "free shipping photo",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2416,
+    "clicks": 125,
+    "cost": 69.56,
+    "conversions": 4,
+    "ctr": 5.17
+  },
+  {
+    "search_term": "printerpix how to make",
+    "match_type": "EXACT",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 111,
+    "clicks": 2,
+    "cost": 4.71,
+    "conversions": 0,
+    "ctr": 1.8
+  },
+  {
+    "search_term": "review mug",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 1622,
+    "clicks": 47,
+    "cost": 37.82,
+    "conversions": 1,
+    "ctr": 2.9
+  },
+  {
+    "search_term": "blanket christmas",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 3028,
+    "clicks": 109,
+    "cost": 105.49,
+    "conversions": 2,
+    "ctr": 3.6
+  },
+  {
+    "search_term": "custom deal",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4107,
+    "clicks": 75,
+    "cost": 97.4,
+    "conversions": 4,
+    "ctr": 1.83
+  },
+  {
+    "search_term": "for dad mug",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3744,
+    "clicks": 49,
+    "cost": 118.06,
+    "conversions": 0,
+    "ctr": 1.31
+  },
+  {
+    "search_term": "canvas print near me",
+    "match_type": "PHRASE",
+    "campaign_name": "DSA - All Pages",
+    "impressions": 1310,
+    "clicks": 13,
+    "cost": 16.81,
+    "conversions": 0,
+    "ctr": 0.99
+  },
+  {
+    "search_term": "deal custom",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 3716,
+    "clicks": 72,
+    "cost": 48.12,
+    "conversions": 2,
+    "ctr": 1.94
+  },
+  {
+    "search_term": "blanket coupon",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 267,
+    "clicks": 9,
+    "cost": 13.18,
+    "conversions": 0,
+    "ctr": 3.37
+  },
+  {
+    "search_term": "uk canvas print",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 1791,
+    "clicks": 87,
+    "cost": 200.39,
+    "conversions": 4,
+    "ctr": 4.86
+  },
+  {
+    "search_term": "canvas print pet",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 1200,
+    "clicks": 59,
+    "cost": 28.3,
+    "conversions": 2,
+    "ctr": 4.92
+  },
+  {
+    "search_term": "photo book uk",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 4372,
+    "clicks": 169,
+    "cost": 205.9,
+    "conversions": 5,
+    "ctr": 3.87
+  },
+  {
+    "search_term": "cards birthday",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 4590,
+    "clicks": 265,
+    "cost": 169.35,
+    "conversions": 13,
+    "ctr": 5.77
+  },
+  {
+    "search_term": "mug deal",
+    "match_type": "BROAD",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 2591,
+    "clicks": 138,
+    "cost": 236.91,
+    "conversions": 8,
+    "ctr": 5.33
+  },
+  {
+    "search_term": "for mom printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4969,
+    "clicks": 87,
+    "cost": 31.21,
+    "conversions": 1,
+    "ctr": 1.75
+  },
+  {
+    "search_term": "coupon printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 4589,
+    "clicks": 217,
+    "cost": 302.24,
+    "conversions": 4,
+    "ctr": 4.73
+  },
+  {
+    "search_term": "baby custom",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Mugs & Gifts",
+    "impressions": 1122,
+    "clicks": 41,
+    "cost": 49.9,
+    "conversions": 2,
+    "ctr": 3.65
+  },
+  {
+    "search_term": "photo book free shipping",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 3901,
+    "clicks": 108,
+    "cost": 169.81,
+    "conversions": 6,
+    "ctr": 2.77
+  },
+  {
+    "search_term": "luxury gift",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 449,
+    "clicks": 12,
+    "cost": 5.64,
+    "conversions": 0,
+    "ctr": 2.67
+  },
+  {
+    "search_term": "baby printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Custom Blankets",
+    "impressions": 4501,
+    "clicks": 159,
+    "cost": 59.27,
+    "conversions": 8,
+    "ctr": 3.53
+  },
+  {
+    "search_term": "coupon personalized",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 382,
+    "clicks": 16,
+    "cost": 36.16,
+    "conversions": 0,
+    "ctr": 4.19
+  },
+  {
+    "search_term": "printerpix best",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 2588,
+    "clicks": 132,
+    "cost": 328.81,
+    "conversions": 1,
+    "ctr": 5.1
+  },
+  {
+    "search_term": "cards for dad",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 1797,
+    "clicks": 55,
+    "cost": 113.05,
+    "conversions": 1,
+    "ctr": 3.06
+  },
+  {
+    "search_term": "personalized free shipping",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Blankets",
+    "impressions": 3793,
+    "clicks": 166,
+    "cost": 386.11,
+    "conversions": 5,
+    "ctr": 4.38
+  },
+  {
+    "search_term": "photo premium",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 246,
+    "clicks": 10,
+    "cost": 21.72,
+    "conversions": 0,
+    "ctr": 4.07
+  },
+  {
+    "search_term": "printing deal",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 2232,
+    "clicks": 83,
+    "cost": 97.31,
+    "conversions": 1,
+    "ctr": 3.72
+  },
+  {
+    "search_term": "cheap printerpix",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Photo Books",
+    "impressions": 4171,
+    "clicks": 121,
+    "cost": 229.2,
+    "conversions": 6,
+    "ctr": 2.9
+  },
+  {
+    "search_term": "personalized fast delivery",
+    "match_type": "PHRASE",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3687,
+    "clicks": 121,
+    "cost": 173.52,
+    "conversions": 2,
+    "ctr": 3.28
+  },
+  {
+    "search_term": "cards for mom",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4240,
+    "clicks": 204,
+    "cost": 159.62,
+    "conversions": 8,
+    "ctr": 4.81
+  },
+  {
+    "search_term": "near me personalized",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1083,
+    "clicks": 54,
+    "cost": 39.92,
+    "conversions": 0,
+    "ctr": 4.99
+  },
+  {
+    "search_term": "coupon custom",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - All Products",
+    "impressions": 4853,
+    "clicks": 118,
+    "cost": 294.18,
+    "conversions": 1,
+    "ctr": 2.43
+  },
+  {
+    "search_term": "gift pet",
+    "match_type": "PHRASE",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 365,
+    "clicks": 7,
+    "cost": 5.11,
+    "conversions": 0,
+    "ctr": 1.92
+  },
+  {
+    "search_term": "mug how to make",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2458,
+    "clicks": 105,
+    "cost": 37.15,
+    "conversions": 1,
+    "ctr": 4.27
+  },
+  {
+    "search_term": "for mom mug",
+    "match_type": "BROAD",
+    "campaign_name": "PMax - Seasonal",
+    "impressions": 2199,
+    "clicks": 110,
+    "cost": 171.58,
+    "conversions": 5,
+    "ctr": 5.0
+  },
+  {
+    "search_term": "printing premium",
+    "match_type": "PHRASE",
+    "campaign_name": "Video - Product Demo",
+    "impressions": 3399,
+    "clicks": 135,
+    "cost": 67.45,
+    "conversions": 4,
+    "ctr": 3.97
+  },
+  {
+    "search_term": "personalized deal",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 4877,
+    "clicks": 108,
+    "cost": 172.31,
+    "conversions": 3,
+    "ctr": 2.21
+  },
+  {
+    "search_term": "free shipping photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Personalized Gifts",
+    "impressions": 58,
+    "clicks": 1,
+    "cost": 1.89,
+    "conversions": 0,
+    "ctr": 1.72
+  },
+  {
+    "search_term": "near me blanket",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4809,
+    "clicks": 138,
+    "cost": 184.79,
+    "conversions": 3,
+    "ctr": 2.87
+  },
+  {
+    "search_term": "gift best",
+    "match_type": "BROAD",
+    "campaign_name": "Shopping - Canvas & Prints",
+    "impressions": 3615,
+    "clicks": 193,
+    "cost": 58.94,
+    "conversions": 11,
+    "ctr": 5.34
+  },
+  {
+    "search_term": "wedding printing",
+    "match_type": "EXACT",
+    "campaign_name": "Display - Prospecting",
+    "impressions": 4715,
+    "clicks": 59,
+    "cost": 100.41,
+    "conversions": 1,
+    "ctr": 1.25
+  },
+  {
+    "search_term": "gift luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "PMax - All Products",
+    "impressions": 3687,
+    "clicks": 214,
+    "cost": 230.61,
+    "conversions": 4,
+    "ctr": 5.8
+  },
+  {
+    "search_term": "valentines photo book",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 3035,
+    "clicks": 161,
+    "cost": 374.02,
+    "conversions": 3,
+    "ctr": 5.3
+  },
+  {
+    "search_term": "near me mug",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 103,
+    "clicks": 4,
+    "cost": 7.7,
+    "conversions": 0,
+    "ctr": 3.88
+  },
+  {
+    "search_term": "photo luxury",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "NB - Photo Books",
+    "impressions": 3266,
+    "clicks": 120,
+    "cost": 185.58,
+    "conversions": 5,
+    "ctr": 3.67
+  },
+  {
+    "search_term": "valentines photo",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4623,
+    "clicks": 131,
+    "cost": 249.08,
+    "conversions": 3,
+    "ctr": 2.83
+  },
+  {
+    "search_term": "personalized premium",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Greeting Cards",
+    "impressions": 717,
+    "clicks": 27,
+    "cost": 62.93,
+    "conversions": 1,
+    "ctr": 3.77
+  },
+  {
+    "search_term": "custom sale",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 2784,
+    "clicks": 57,
+    "cost": 50.28,
+    "conversions": 1,
+    "ctr": 2.05
+  },
+  {
+    "search_term": "cards valentines",
+    "match_type": "BROAD",
+    "campaign_name": "Display - Retargeting",
+    "impressions": 3202,
+    "clicks": 35,
+    "cost": 27.6,
+    "conversions": 1,
+    "ctr": 1.09
+  },
+  {
+    "search_term": "canvas print cheap",
+    "match_type": "EXACT",
+    "campaign_name": "Shopping - Holiday Special",
+    "impressions": 3942,
+    "clicks": 200,
+    "cost": 297.63,
+    "conversions": 5,
+    "ctr": 5.07
+  },
+  {
+    "search_term": "birthday printing",
+    "match_type": "PHRASE",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 3336,
+    "clicks": 64,
+    "cost": 152.4,
+    "conversions": 3,
+    "ctr": 1.92
+  },
+  {
+    "search_term": "near me canvas print",
+    "match_type": "PHRASE",
+    "campaign_name": "Brand - Printerpix",
+    "impressions": 2922,
+    "clicks": 172,
+    "cost": 274.45,
+    "conversions": 8,
+    "ctr": 5.89
+  },
+  {
+    "search_term": "best printing",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Canvas Prints",
+    "impressions": 1202,
+    "clicks": 62,
+    "cost": 45.02,
+    "conversions": 2,
+    "ctr": 5.16
+  },
+  {
+    "search_term": "birthday photo",
+    "match_type": "EXACT",
+    "campaign_name": "Brand - Photo Gifts",
+    "impressions": 4107,
+    "clicks": 209,
+    "cost": 280.6,
+    "conversions": 8,
+    "ctr": 5.09
+  },
+  {
+    "search_term": "gift free shipping",
+    "match_type": "EXACT",
+    "campaign_name": "NB - Photo Mugs",
+    "impressions": 4407,
+    "clicks": 225,
+    "cost": 330.54,
+    "conversions": 3,
+    "ctr": 5.11
+  },
+  {
+    "search_term": "luxury blanket",
+    "match_type": "CLOSE_VARIANT",
+    "campaign_name": "Video - Brand Awareness",
+    "impressions": 1530,
+    "clicks": 30,
+    "cost": 28.9,
+    "conversions": 0,
+    "ctr": 1.96
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "audience_id": "AUD-594323",
+    "name": "Website Visitors - 30 Days",
+    "type": "custom",
+    "size": 182931,
+    "estimated_daily_reach": 2419,
+    "overlap_with_purchasers": 0.7,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.52,
+      "male": 0.45
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-874110",
+    "name": "Website Visitors - 7 Days",
+    "type": "custom",
+    "size": 55144,
+    "estimated_daily_reach": 1430,
+    "overlap_with_purchasers": 0.31,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.64,
+      "male": 0.42
+    },
+    "top_age_range": "35-54"
+  },
+  {
+    "audience_id": "AUD-941378",
+    "name": "Add to Cart - 14 Days",
+    "type": "custom",
+    "size": 29237,
+    "estimated_daily_reach": 681,
+    "overlap_with_purchasers": 0.48,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.56,
+      "male": 0.5
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-473637",
+    "name": "Purchasers - 180 Days",
+    "type": "custom",
+    "size": 43230,
+    "estimated_daily_reach": 1034,
+    "overlap_with_purchasers": 0.22,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.58,
+      "male": 0.48
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-226637",
+    "name": "Purchasers - 30 Days",
+    "type": "custom",
+    "size": 11935,
+    "estimated_daily_reach": 307,
+    "overlap_with_purchasers": 0.8,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.61,
+      "male": 0.37
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-223136",
+    "name": "High Value Customers",
+    "type": "custom",
+    "size": 8855,
+    "estimated_daily_reach": 193,
+    "overlap_with_purchasers": 0.79,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.54,
+      "male": 0.49
+    },
+    "top_age_range": "25-34"
+  },
+  {
+    "audience_id": "AUD-801598",
+    "name": "Email Subscribers",
+    "type": "custom",
+    "size": 91322,
+    "estimated_daily_reach": 1720,
+    "overlap_with_purchasers": 0.5,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.65,
+      "male": 0.4
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-605202",
+    "name": "Engaged Instagram",
+    "type": "custom",
+    "size": 63110,
+    "estimated_daily_reach": 1343,
+    "overlap_with_purchasers": 0.66,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.62,
+      "male": 0.4
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-830399",
+    "name": "Video Viewers 75%",
+    "type": "custom",
+    "size": 36007,
+    "estimated_daily_reach": 867,
+    "overlap_with_purchasers": 0.64,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.56,
+      "male": 0.44
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-719611",
+    "name": "Page Engagers",
+    "type": "custom",
+    "size": 49523,
+    "estimated_daily_reach": 1148,
+    "overlap_with_purchasers": 0.76,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.52,
+      "male": 0.44
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-291390",
+    "name": "Lookalike 1% - Purchasers US",
+    "type": "lookalike",
+    "size": 2074929,
+    "estimated_daily_reach": 43357,
+    "overlap_with_purchasers": 0.31,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.64,
+      "male": 0.47
+    },
+    "top_age_range": "25-34"
+  },
+  {
+    "audience_id": "AUD-923129",
+    "name": "Lookalike 2% - Purchasers US",
+    "type": "lookalike",
+    "size": 4287627,
+    "estimated_daily_reach": 63911,
+    "overlap_with_purchasers": 0.35,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.57,
+      "male": 0.42
+    },
+    "top_age_range": "35-54"
+  },
+  {
+    "audience_id": "AUD-854822",
+    "name": "Lookalike 1% - High LTV US",
+    "type": "lookalike",
+    "size": 2147973,
+    "estimated_daily_reach": 54620,
+    "overlap_with_purchasers": 0.26,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.51,
+      "male": 0.38
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-207680",
+    "name": "Lookalike 3% - Purchasers US",
+    "type": "lookalike",
+    "size": 6470886,
+    "estimated_daily_reach": 112394,
+    "overlap_with_purchasers": 0.64,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.55,
+      "male": 0.46
+    },
+    "top_age_range": "25-44"
+  },
+  {
+    "audience_id": "AUD-633054",
+    "name": "Lookalike 1% - Purchasers UK",
+    "type": "lookalike",
+    "size": 685290,
+    "estimated_daily_reach": 7587,
+    "overlap_with_purchasers": 0.56,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.62,
+      "male": 0.36
+    },
+    "top_age_range": "35-54"
+  },
+  {
+    "audience_id": "AUD-295507",
+    "name": "Lookalike 1% - Add to Cart US",
+    "type": "lookalike",
+    "size": 2197639,
+    "estimated_daily_reach": 27642,
+    "overlap_with_purchasers": 0.66,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.52,
+      "male": 0.43
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-191895",
+    "name": "Interest - Photography Enthusiasts",
+    "type": "saved",
+    "size": 15395076,
+    "estimated_daily_reach": 298811,
+    "overlap_with_purchasers": 0.07,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.6,
+      "male": 0.37
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-801011",
+    "name": "Interest - Home Decor Shoppers",
+    "type": "saved",
+    "size": 20922698,
+    "estimated_daily_reach": 521712,
+    "overlap_with_purchasers": 0.04,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.59,
+      "male": 0.41
+    },
+    "top_age_range": "35-54"
+  },
+  {
+    "audience_id": "AUD-815588",
+    "name": "Interest - Gift Givers",
+    "type": "saved",
+    "size": 17538242,
+    "estimated_daily_reach": 416193,
+    "overlap_with_purchasers": 0.1,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.55,
+      "male": 0.46
+    },
+    "top_age_range": "30-49"
+  },
+  {
+    "audience_id": "AUD-326354",
+    "name": "Interest - DIY & Crafts",
+    "type": "saved",
+    "size": 11556885,
+    "estimated_daily_reach": 209718,
+    "overlap_with_purchasers": 0.34,
+    "top_countries": [
+      {
+        "country": "US",
+        "pct": 0.7
+      },
+      {
+        "country": "GB",
+        "pct": 0.2
+      },
+      {
+        "country": "CA",
+        "pct": 0.05
+      }
+    ],
+    "gender_split": {
+      "female": 0.56,
+      "male": 0.41
+    },
+    "top_age_range": "35-54"
+  }
+]

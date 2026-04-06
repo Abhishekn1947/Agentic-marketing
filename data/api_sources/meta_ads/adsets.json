@@ -1,0 +1,1433 @@
+[
+  {
+    "adset_id": "AS-60001",
+    "campaign_id": "MC-50001",
+    "campaign_name": "Prospecting - Photo Books",
+    "adset_name": "Prospecting - Photo Books - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 45,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_reels",
+      "instagram_stories",
+      "facebook_feed",
+      "facebook_stories"
+    ],
+    "daily_budget": 75.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60002",
+    "campaign_id": "MC-50001",
+    "campaign_name": "Prospecting - Photo Books",
+    "adset_name": "Prospecting - Photo Books - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 50,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_reels",
+      "facebook_feed",
+      "instagram_stories",
+      "instagram_reels",
+      "facebook_stories",
+      "instagram_feed"
+    ],
+    "daily_budget": 75.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60003",
+    "campaign_id": "MC-50002",
+    "campaign_name": "Prospecting - Canvas Prints",
+    "adset_name": "Prospecting - Canvas Prints - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 55,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_feed",
+      "facebook_reels",
+      "instagram_reels"
+    ],
+    "daily_budget": 60.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60004",
+    "campaign_id": "MC-50002",
+    "campaign_name": "Prospecting - Canvas Prints",
+    "adset_name": "Prospecting - Canvas Prints - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 55,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_stories",
+      "instagram_reels",
+      "instagram_feed"
+    ],
+    "daily_budget": 60.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60005",
+    "campaign_id": "MC-50003",
+    "campaign_name": "Prospecting - Blankets & Gifts",
+    "adset_name": "Prospecting - Blankets & Gifts - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 60,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Photography",
+        "Photo editing",
+        "DSLR cameras"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "facebook_feed",
+      "facebook_stories",
+      "instagram_stories",
+      "instagram_reels",
+      "instagram_feed"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60006",
+    "campaign_id": "MC-50003",
+    "campaign_name": "Prospecting - Blankets & Gifts",
+    "adset_name": "Prospecting - Blankets & Gifts - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 55,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "facebook_feed",
+      "messenger"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60007",
+    "campaign_id": "MC-50003",
+    "campaign_name": "Prospecting - Blankets & Gifts",
+    "adset_name": "Prospecting - Blankets & Gifts - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 50,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "facebook_feed",
+      "instagram_stories",
+      "messenger"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60008",
+    "campaign_id": "MC-50004",
+    "campaign_name": "Retargeting - All Products",
+    "adset_name": "Retargeting - All Products - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-9161",
+          "name": "Viewed Product 7d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "audience_network",
+      "instagram_stories",
+      "instagram_reels",
+      "facebook_feed"
+    ],
+    "daily_budget": 66.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60009",
+    "campaign_id": "MC-50004",
+    "campaign_name": "Retargeting - All Products",
+    "adset_name": "Retargeting - All Products - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 60,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-1691",
+          "name": "Website Visitors 30d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_stories",
+      "facebook_reels",
+      "messenger",
+      "facebook_feed",
+      "facebook_stories"
+    ],
+    "daily_budget": 66.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60010",
+    "campaign_id": "MC-50004",
+    "campaign_name": "Retargeting - All Products",
+    "adset_name": "Retargeting - All Products - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 55,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Photography",
+        "Photo editing",
+        "DSLR cameras"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-9381",
+          "name": "Viewed Product 7d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "facebook_reels",
+      "messenger",
+      "facebook_feed",
+      "instagram_reels"
+    ],
+    "daily_budget": 66.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60011",
+    "campaign_id": "MC-50005",
+    "campaign_name": "Retargeting - Abandoned Cart",
+    "adset_name": "Retargeting - Abandoned Cart - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 50,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-2525",
+          "name": "Viewed Product 7d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_feed",
+      "messenger",
+      "facebook_stories"
+    ],
+    "daily_budget": 20.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60012",
+    "campaign_id": "MC-50005",
+    "campaign_name": "Retargeting - Abandoned Cart",
+    "adset_name": "Retargeting - Abandoned Cart - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 45,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-4684",
+          "name": "Website Visitors 30d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "facebook_stories",
+      "instagram_reels",
+      "audience_network",
+      "instagram_stories"
+    ],
+    "daily_budget": 20.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60013",
+    "campaign_id": "MC-50005",
+    "campaign_name": "Retargeting - Abandoned Cart",
+    "adset_name": "Retargeting - Abandoned Cart - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 55,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-1390",
+          "name": "Past Purchasers 180d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_feed",
+      "instagram_reels",
+      "instagram_stories",
+      "messenger",
+      "audience_network"
+    ],
+    "daily_budget": 20.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60014",
+    "campaign_id": "MC-50005",
+    "campaign_name": "Retargeting - Abandoned Cart",
+    "adset_name": "Retargeting - Abandoned Cart - Set 4",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 65,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "CA-1698",
+          "name": "Website Visitors 30d",
+          "type": "custom"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_feed",
+      "instagram_reels",
+      "messenger"
+    ],
+    "daily_budget": 20.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60015",
+    "campaign_id": "MC-50006",
+    "campaign_name": "DPA - All Products",
+    "adset_name": "DPA - All Products - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 55,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Photography",
+        "Photo editing",
+        "DSLR cameras"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "facebook_stories",
+      "facebook_feed",
+      "facebook_reels",
+      "instagram_reels"
+    ],
+    "daily_budget": 62.5,
+    "optimization_goal": "CATALOG_SALES"
+  },
+  {
+    "adset_id": "AS-60016",
+    "campaign_id": "MC-50006",
+    "campaign_name": "DPA - All Products",
+    "adset_name": "DPA - All Products - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 65,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_feed",
+      "messenger",
+      "facebook_reels",
+      "audience_network",
+      "instagram_stories"
+    ],
+    "daily_budget": 62.5,
+    "optimization_goal": "CATALOG_SALES"
+  },
+  {
+    "adset_id": "AS-60017",
+    "campaign_id": "MC-50006",
+    "campaign_name": "DPA - All Products",
+    "adset_name": "DPA - All Products - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 60,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_reels",
+      "instagram_feed",
+      "instagram_stories",
+      "facebook_feed"
+    ],
+    "daily_budget": 62.5,
+    "optimization_goal": "CATALOG_SALES"
+  },
+  {
+    "adset_id": "AS-60018",
+    "campaign_id": "MC-50006",
+    "campaign_name": "DPA - All Products",
+    "adset_name": "DPA - All Products - Set 4",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 60,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "facebook_stories",
+      "instagram_stories"
+    ],
+    "daily_budget": 62.5,
+    "optimization_goal": "CATALOG_SALES"
+  },
+  {
+    "adset_id": "AS-60019",
+    "campaign_id": "MC-50007",
+    "campaign_name": "Lookalike - Purchasers",
+    "adset_name": "Lookalike - Purchasers - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 60,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-2551",
+          "name": "Lookalike - Purchasers 3%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "audience_network",
+      "instagram_reels",
+      "facebook_feed",
+      "instagram_stories"
+    ],
+    "daily_budget": 60.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60020",
+    "campaign_id": "MC-50007",
+    "campaign_name": "Lookalike - Purchasers",
+    "adset_name": "Lookalike - Purchasers - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 45,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-8356",
+          "name": "Lookalike - Purchasers 1%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "facebook_feed",
+      "facebook_stories",
+      "audience_network",
+      "messenger",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "daily_budget": 60.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60021",
+    "campaign_id": "MC-50007",
+    "campaign_name": "Lookalike - Purchasers",
+    "adset_name": "Lookalike - Purchasers - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-1965",
+          "name": "Lookalike - Purchasers 1%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_reels",
+      "facebook_reels",
+      "facebook_feed",
+      "instagram_stories",
+      "instagram_feed",
+      "facebook_stories"
+    ],
+    "daily_budget": 60.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60022",
+    "campaign_id": "MC-50008",
+    "campaign_name": "Lookalike - High Value",
+    "adset_name": "Lookalike - High Value - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 65,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-5908",
+          "name": "Lookalike - High LTV 1%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_reels",
+      "audience_network",
+      "facebook_stories",
+      "facebook_reels",
+      "facebook_feed"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60023",
+    "campaign_id": "MC-50008",
+    "campaign_name": "Lookalike - High Value",
+    "adset_name": "Lookalike - High Value - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 60,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-3164",
+          "name": "Lookalike - High LTV 2%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "messenger",
+      "instagram_reels",
+      "audience_network"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60024",
+    "campaign_id": "MC-50008",
+    "campaign_name": "Lookalike - High Value",
+    "adset_name": "Lookalike - High Value - Set 3",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 45,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      },
+      "custom_audiences": [
+        {
+          "id": "LA-6823",
+          "name": "Lookalike - High LTV 1%",
+          "type": "lookalike"
+        }
+      ]
+    },
+    "placements": [
+      "instagram_reels",
+      "facebook_stories",
+      "facebook_feed",
+      "instagram_stories",
+      "audience_network"
+    ],
+    "daily_budget": 33.33,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60025",
+    "campaign_id": "MC-50009",
+    "campaign_name": "Brand Awareness - Video",
+    "adset_name": "Brand Awareness - Video - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 65,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Photography",
+        "Photo editing",
+        "DSLR cameras"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_stories",
+      "facebook_feed",
+      "messenger",
+      "audience_network",
+      "instagram_feed",
+      "instagram_stories"
+    ],
+    "daily_budget": 37.5,
+    "optimization_goal": "BRAND_AWARENESS"
+  },
+  {
+    "adset_id": "AS-60026",
+    "campaign_id": "MC-50009",
+    "campaign_name": "Brand Awareness - Video",
+    "adset_name": "Brand Awareness - Video - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 65,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_reels",
+      "facebook_feed",
+      "messenger"
+    ],
+    "daily_budget": 37.5,
+    "optimization_goal": "BRAND_AWARENESS"
+  },
+  {
+    "adset_id": "AS-60027",
+    "campaign_id": "MC-50010",
+    "campaign_name": "Engagement - UGC",
+    "adset_name": "Engagement - UGC - Set 1",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 50,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "DIY crafts",
+        "Scrapbooking",
+        "Art supplies"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_feed",
+      "facebook_feed",
+      "instagram_reels",
+      "messenger"
+    ],
+    "daily_budget": 25.0,
+    "optimization_goal": "POST_ENGAGEMENT"
+  },
+  {
+    "adset_id": "AS-60028",
+    "campaign_id": "MC-50010",
+    "campaign_name": "Engagement - UGC",
+    "adset_name": "Engagement - UGC - Set 2",
+    "status": "ACTIVE",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 55,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "audience_network",
+      "instagram_feed",
+      "instagram_reels",
+      "facebook_feed"
+    ],
+    "daily_budget": 25.0,
+    "optimization_goal": "POST_ENGAGEMENT"
+  },
+  {
+    "adset_id": "AS-60029",
+    "campaign_id": "MC-50011",
+    "campaign_name": "Valentines - Special",
+    "adset_name": "Valentines - Special - Set 1",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 30,
+      "age_max": 55,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "messenger",
+      "audience_network",
+      "facebook_stories",
+      "instagram_reels",
+      "instagram_feed",
+      "facebook_feed"
+    ],
+    "daily_budget": 1000.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60030",
+    "campaign_id": "MC-50011",
+    "campaign_name": "Valentines - Special",
+    "adset_name": "Valentines - Special - Set 2",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 65,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_feed",
+      "instagram_stories",
+      "facebook_reels"
+    ],
+    "daily_budget": 1000.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60031",
+    "campaign_id": "MC-50012",
+    "campaign_name": "Mothers Day - Gifts",
+    "adset_name": "Mothers Day - Gifts - Set 1",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 45,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "messenger",
+      "audience_network",
+      "facebook_feed",
+      "instagram_feed"
+    ],
+    "daily_budget": 375.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60032",
+    "campaign_id": "MC-50012",
+    "campaign_name": "Mothers Day - Gifts",
+    "adset_name": "Mothers Day - Gifts - Set 2",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 50,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US"
+        ]
+      }
+    },
+    "placements": [
+      "messenger",
+      "facebook_feed",
+      "instagram_reels",
+      "instagram_feed",
+      "facebook_stories",
+      "facebook_reels"
+    ],
+    "daily_budget": 375.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60033",
+    "campaign_id": "MC-50012",
+    "campaign_name": "Mothers Day - Gifts",
+    "adset_name": "Mothers Day - Gifts - Set 3",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 60,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "messenger",
+      "instagram_stories",
+      "facebook_reels",
+      "audience_network"
+    ],
+    "daily_budget": 375.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60034",
+    "campaign_id": "MC-50012",
+    "campaign_name": "Mothers Day - Gifts",
+    "adset_name": "Mothers Day - Gifts - Set 4",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 18,
+      "age_max": 45,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Home decor",
+        "Interior design",
+        "Wall art"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_stories",
+      "instagram_feed",
+      "instagram_reels",
+      "messenger",
+      "facebook_reels"
+    ],
+    "daily_budget": 375.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60035",
+    "campaign_id": "MC-50013",
+    "campaign_name": "BFCM - All Products",
+    "adset_name": "BFCM - All Products - Set 1",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 45,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_stories",
+      "instagram_feed",
+      "instagram_reels"
+    ],
+    "daily_budget": 1666.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60036",
+    "campaign_id": "MC-50013",
+    "campaign_name": "BFCM - All Products",
+    "adset_name": "BFCM - All Products - Set 2",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 25,
+      "age_max": 60,
+      "genders": [
+        "female"
+      ],
+      "interests": [
+        "Pet owners",
+        "Dog lovers",
+        "Cat lovers"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_stories",
+      "instagram_feed",
+      "facebook_reels"
+    ],
+    "daily_budget": 1666.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60037",
+    "campaign_id": "MC-50013",
+    "campaign_name": "BFCM - All Products",
+    "adset_name": "BFCM - All Products - Set 3",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 50,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Parenting",
+        "Family",
+        "Newborn photography"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_feed",
+      "instagram_stories",
+      "audience_network"
+    ],
+    "daily_budget": 1666.67,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60038",
+    "campaign_id": "MC-50014",
+    "campaign_name": "Holiday - Gift Guide",
+    "adset_name": "Holiday - Gift Guide - Set 1",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 55,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Weddings",
+        "Wedding planning",
+        "Bridal"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "facebook_stories",
+      "audience_network",
+      "instagram_stories",
+      "instagram_feed",
+      "instagram_reels",
+      "messenger"
+    ],
+    "daily_budget": 750.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60039",
+    "campaign_id": "MC-50014",
+    "campaign_name": "Holiday - Gift Guide",
+    "adset_name": "Holiday - Gift Guide - Set 2",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 35,
+      "age_max": 50,
+      "genders": [
+        "all"
+      ],
+      "interests": [
+        "Photography",
+        "Photo editing",
+        "DSLR cameras"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_stories",
+      "facebook_reels",
+      "messenger",
+      "instagram_reels",
+      "facebook_feed"
+    ],
+    "daily_budget": 750.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  },
+  {
+    "adset_id": "AS-60040",
+    "campaign_id": "MC-50014",
+    "campaign_name": "Holiday - Gift Guide",
+    "adset_name": "Holiday - Gift Guide - Set 3",
+    "status": "PAUSED",
+    "targeting": {
+      "age_min": 21,
+      "age_max": 55,
+      "genders": [
+        "male"
+      ],
+      "interests": [
+        "Gift giving",
+        "Holidays",
+        "Special occasions"
+      ],
+      "geo_locations": {
+        "countries": [
+          "US",
+          "GB",
+          "CA"
+        ]
+      }
+    },
+    "placements": [
+      "instagram_stories",
+      "audience_network",
+      "facebook_stories",
+      "messenger",
+      "facebook_feed",
+      "facebook_reels"
+    ],
+    "daily_budget": 750.0,
+    "optimization_goal": "OFFSITE_CONVERSIONS"
+  }
+]

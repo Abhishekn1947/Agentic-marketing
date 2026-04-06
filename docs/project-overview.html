@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Marketing Intelligence Platform — Technical Documentation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #4f46e5;
+    --primary-dark: #3730a3;
+    --primary-light: #eef2ff;
+    --primary-50: #f5f3ff;
+    --indigo-900: #312e81;
+    --emerald: #059669;
+    --emerald-light: #ecfdf5;
+    --emerald-dark: #047857;
+    --amber: #d97706;
+    --amber-light: #fffbeb;
+    --red: #dc2626;
+    --red-light: #fef2f2;
+    --blue: #2563eb;
+    --blue-light: #eff6ff;
+    --violet: #7c3aed;
+    --violet-light: #f5f3ff;
+    --pink: #db2777;
+    --pink-light: #fdf2f8;
+    --slate-50: #f8fafc;
+    --slate-100: #f1f5f9;
+    --slate-200: #e2e8f0;
+    --slate-300: #cbd5e1;
+    --slate-400: #94a3b8;
+    --slate-500: #64748b;
+    --slate-600: #475569;
+    --slate-700: #334155;
+    --slate-800: #1e293b;
+    --slate-900: #0f172a;
+    --radius: 12px;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+    --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.08), 0 2px 4px -2px rgba(0,0,0,0.04);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -4px rgba(0,0,0,0.04);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--slate-50);
+    color: var(--slate-800);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ── Sticky Nav ── */
+  .topnav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 0 24px;
+  }
+  .topnav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 56px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .topnav-inner::-webkit-scrollbar { display: none; }
+  .topnav a {
+    color: var(--slate-400);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .topnav a:hover { color: #fff; background: rgba(255,255,255,0.08); }
+  .topnav .nav-brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-right: 12px;
+    letter-spacing: -0.3px;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 35%, #312e81 65%, #4338ca 100%);
+    color: white;
+    padding: 80px 0 72px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at 30% 50%, rgba(99,102,241,0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 20%, rgba(139,92,246,0.1) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .hero-content { position: relative; z-index: 1; }
+  .hero-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    backdrop-filter: blur(8px);
+  }
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .hero h1 span { background: linear-gradient(135deg, #a78bfa, #818cf8, #6ee7b7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero .subtitle {
+    font-size: 1.15rem;
+    opacity: 0.8;
+    max-width: 720px;
+    margin: 0 auto 32px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+  .hero .badges {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .hero .badge {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.12);
+    padding: 7px 18px;
+    border-radius: 24px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+  }
+
+  /* ── Container ── */
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+  /* ── Section ── */
+  section { padding: 64px 0; }
+  .section-white { background: #fff; border-top: 1px solid var(--slate-200); border-bottom: 1px solid var(--slate-200); }
+  .section-tinted { background: var(--slate-50); }
+
+  /* ── Section Header ── */
+  .section-header { margin-bottom: 32px; }
+  .section-header .section-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--primary);
+    margin-bottom: 8px;
+  }
+  .section-header h2 {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .section-header p {
+    color: var(--slate-500);
+    font-size: 1rem;
+    max-width: 680px;
+    line-height: 1.6;
+  }
+
+  /* ── Stats Strip ── */
+  .stats-strip {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-top: -40px;
+    position: relative;
+    z-index: 2;
+  }
+  .stat-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 24px 16px;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--slate-200);
+  }
+  .stat-value { font-size: 1.9rem; font-weight: 800; color: var(--primary); line-height: 1; }
+  .stat-label {
+    font-size: 0.72rem;
+    color: var(--slate-400);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+
+  /* ── Grids ── */
+  .grid { display: grid; gap: 20px; }
+  .grid-2 { grid-template-columns: 1fr 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+
+  /* ── Cards ── */
+  .card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--slate-200);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); }
+  .card h3 { font-size: 1.05rem; font-weight: 700; color: var(--slate-800); margin-bottom: 8px; }
+  .card p { color: var(--slate-600); font-size: 0.9rem; margin-bottom: 8px; }
+
+  /* ── Agent Cards ── */
+  .agent-card { position: relative; overflow: hidden; padding-top: 32px; }
+  .agent-card .agent-stripe { position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+  .agent-card .agent-icon {
+    width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center;
+    justify-content: center; font-size: 1.1rem; margin-bottom: 12px; font-weight: 700;
+  }
+  .agent-card .tool-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .agent-card .tool-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    background: var(--slate-100);
+    color: var(--slate-600);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+
+  /* ── Tags ── */
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  .tag-haiku { background: #dbeafe; color: #1d4ed8; }
+  .tag-sonnet { background: #fce7f3; color: #be185d; }
+  .tag-cost { background: #ecfdf5; color: #047857; }
+
+  /* ── Tables ── */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--slate-200);
+    box-shadow: var(--shadow-sm);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th {
+    background: var(--slate-800);
+    color: #fff;
+    text-align: left;
+    padding: 12px 16px;
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  td { padding: 11px 16px; border-bottom: 1px solid var(--slate-100); color: var(--slate-700); }
+  tr:nth-child(even) td { background: var(--slate-50); }
+  tr:hover td { background: var(--primary-50); }
+
+  /* ── Code ── */
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    background: var(--slate-100);
+    padding: 2px 7px;
+    border-radius: 5px;
+    font-size: 0.82em;
+    color: var(--violet);
+    font-weight: 500;
+  }
+  pre {
+    background: var(--slate-900);
+    color: #e2e8f0;
+    padding: 24px;
+    border-radius: var(--radius);
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    margin: 16px 0;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  pre .kw { color: #c084fc; }
+  pre .fn { color: #67e8f9; }
+  pre .str { color: #86efac; }
+  pre .cm { color: #64748b; font-style: italic; }
+  pre .num { color: #fbbf24; }
+  pre .op { color: #94a3b8; }
+
+  /* ── Callouts ── */
+  .callout {
+    padding: 20px 24px;
+    border-radius: var(--radius);
+    margin: 20px 0;
+    border-left: 4px solid;
+  }
+  .callout-info { background: var(--blue-light); border-color: var(--blue); }
+  .callout-success { background: var(--emerald-light); border-color: var(--emerald); }
+  .callout-warn { background: var(--amber-light); border-color: var(--amber); }
+  .callout-info .callout-title { color: var(--blue); }
+  .callout-success .callout-title { color: var(--emerald-dark); }
+  .callout-warn .callout-title { color: var(--amber); }
+  .callout-title { font-weight: 700; font-size: 0.85rem; margin-bottom: 4px; }
+  .callout p { font-size: 0.88rem; color: var(--slate-700); margin: 0; }
+
+  /* ── Collapsible ── */
+  details {
+    background: #fff;
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius);
+    margin: 12px 0;
+    box-shadow: var(--shadow-sm);
+  }
+  details[open] { box-shadow: var(--shadow-md); }
+  summary {
+    padding: 16px 24px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--slate-800);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    user-select: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before {
+    content: '\25B6';
+    font-size: 0.65rem;
+    color: var(--slate-400);
+    transition: transform 0.2s;
+  }
+  details[open] summary::before { transform: rotate(90deg); }
+  .details-body { padding: 0 24px 20px; }
+
+  /* ── Comparison Box ── */
+  .comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--slate-200);
+    box-shadow: var(--shadow);
+  }
+  .comparison-col { padding: 28px; }
+  .comparison-col h3 { font-size: 1rem; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  .comparison-col ul { list-style: none; padding: 0; }
+  .comparison-col ul li { padding: 6px 0; font-size: 0.9rem; color: var(--slate-600); padding-left: 20px; position: relative; }
+  .comparison-col ul li::before { position: absolute; left: 0; }
+  .comparison-bad { background: #fff5f5; }
+  .comparison-bad h3 { color: var(--red); }
+  .comparison-bad ul li::before { content: '\2717'; color: var(--red); }
+  .comparison-good { background: #f0fdf4; }
+  .comparison-good h3 { color: var(--emerald-dark); }
+  .comparison-good ul li::before { content: '\2713'; color: var(--emerald); }
+
+  /* ── Steps ── */
+  .step { display: flex; gap: 16px; margin: 16px 0; align-items: flex-start; }
+  .step-num {
+    width: 36px; height: 36px; min-width: 36px;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+  }
+  .step-content { flex: 1; }
+  .step-content strong { color: var(--slate-800); }
+  .step-content p { margin-top: 4px; color: var(--slate-500); font-size: 0.88rem; }
+
+  /* ── SVG Diagram ── */
+  .diagram-wrap {
+    background: #fff;
+    border-radius: var(--radius);
+    border: 1px solid var(--slate-200);
+    padding: 32px;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+  }
+
+  /* ── Footer ── */
+  footer {
+    background: var(--slate-900);
+    color: var(--slate-400);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 48px;
+  }
+  footer a { color: var(--slate-300); text-decoration: none; }
+  footer a:hover { color: #fff; }
+
+  /* ── Metric Card ── */
+  .metric-card { text-align: center; padding: 20px; }
+  .metric-card .metric-abbr { font-size: 1.1rem; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+  .metric-card .metric-name { font-size: 0.78rem; font-weight: 600; color: var(--slate-500); margin-bottom: 8px; }
+  .metric-card .metric-desc { font-size: 0.82rem; color: var(--slate-600); line-height: 1.5; }
+
+  /* ── Responsive ── */
+  @media (max-width: 900px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .stats-strip { grid-template-columns: repeat(3, 1fr); }
+    .comparison { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2rem; }
+    .hero { padding: 60px 0 52px; }
+    .container { padding: 0 20px; }
+    section { padding: 48px 0; }
+  }
+  @media (max-width: 600px) {
+    .stats-strip { grid-template-columns: repeat(2, 1fr); }
+    .topnav-inner { gap: 4px; }
+  }
+
+  /* ── Workflow card ── */
+  .workflow-card { display: flex; gap: 20px; align-items: flex-start; }
+  .workflow-num {
+    width: 44px; height: 44px; min-width: 44px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1.1rem; color: #fff;
+  }
+  .workflow-info { flex: 1; }
+  .workflow-trigger {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 4px;
+  }
+
+  /* ── Governance ── */
+  .gov-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .gov-card { position: relative; padding-left: 52px; }
+  .gov-icon {
+    position: absolute; left: 20px; top: 28px;
+    width: 24px; height: 24px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+  }
+
+  /* ── API Method Tags ── */
+  .method {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+    min-width: 42px;
+    text-align: center;
+  }
+  .method-get { background: #dbeafe; color: #1d4ed8; }
+  .method-post { background: #dcfce7; color: #15803d; }
+  .method-put { background: #fef3c7; color: #92400e; }
+  .method-ws { background: #f3e8ff; color: #7e22ce; }
+
+  .span-2 { grid-column: span 2; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ NAV ═══════════════════════════════════════════ -->
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="#top" class="nav-brand">AI Marketing Platform</a>
+    <a href="#overview">Overview</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#tech-stack">Tech Stack</a>
+    <a href="#agents">AI Agents</a>
+    <a href="#supervisor">Supervisor</a>
+    <a href="#data-sources">Data Sources</a>
+    <a href="#schema">Database</a>
+    <a href="#api">API</a>
+    <a href="#n8n">n8n Workflows</a>
+    <a href="#governance">Governance</a>
+    <a href="#cost">Cost</a>
+    <a href="#quickstart">Quick Start</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════ HERO ═══════════════════════════════════════════ -->
+<div class="hero" id="top">
+  <div class="container hero-content">
+    <div class="hero-label">Multi-Agent AI System</div>
+    <h1>AI Marketing <span>Intelligence Platform</span></h1>
+    <p class="subtitle">A production-grade multi-agent system for B2C eCommerce marketing optimization. Five specialized AI agents autonomously analyze campaigns, detect anomalies, optimize budgets, forecast demand, and personalize customer experiences.</p>
+    <div class="badges">
+      <span class="badge">LangGraph StateGraph</span>
+      <span class="badge">AWS Bedrock Claude</span>
+      <span class="badge">FastAPI + React 19</span>
+      <span class="badge">PostgreSQL 16</span>
+      <span class="badge">ChromaDB RAG</span>
+      <span class="badge">n8n Automation</span>
+      <span class="badge">AI Governance</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ STATS STRIP ═══════════════════════════════════════ -->
+<section style="padding-top: 0; padding-bottom: 48px;">
+  <div class="container">
+    <div class="stats-strip">
+      <div class="stat-card"><div class="stat-value">5</div><div class="stat-label">AI Agents</div></div>
+      <div class="stat-card"><div class="stat-value">25+</div><div class="stat-label">API Endpoints</div></div>
+      <div class="stat-card"><div class="stat-value">50K+</div><div class="stat-label">Data Records</div></div>
+      <div class="stat-card"><div class="stat-value">$0.03</div><div class="stat-label">Per Session</div></div>
+      <div class="stat-card"><div class="stat-value">10</div><div class="stat-label">DB Tables</div></div>
+      <div class="stat-card"><div class="stat-value">3</div><div class="stat-label">n8n Workflows</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ OVERVIEW ═══════════════════════════════════════════ -->
+<section id="overview" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Overview</div>
+      <h2>What Problem Does This Solve?</h2>
+      <p>Marketing teams drown in dashboards that show what happened, but never why. This platform replaces reactive analysis with proactive AI intelligence.</p>
+    </div>
+
+    <div class="comparison">
+      <div class="comparison-col comparison-bad">
+        <h3>Traditional Marketing Analytics</h3>
+        <ul>
+          <li>Shows CPA spiked, but detected hours late</li>
+          <li>One channel at a time — misses cross-channel effects</li>
+          <li>Dashboards show <em>what</em> happened, never <em>why</em></li>
+          <li>Manual budget meetings weekly — too slow to react</li>
+          <li>A/B test results take 2+ weeks to materialize</li>
+          <li>Customer segmentation is static and manual</li>
+        </ul>
+      </div>
+      <div class="comparison-col comparison-good">
+        <h3>AI-Powered Platform (This System)</h3>
+        <ul>
+          <li>Real-time anomaly detection with root cause analysis</li>
+          <li>Cross-channel budget optimization via ROAS analysis</li>
+          <li>Agents reason through data and explain the "why"</li>
+          <li>Continuous marginal return calculation for budgets</li>
+          <li>Bayesian analysis detects winners in days, not weeks</li>
+          <li>RAG-powered personalization per customer profile</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ ARCHITECTURE ══════════════════════════════════════ -->
+<section id="architecture" class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Architecture</div>
+      <h2>Three-Layer System Architecture</h2>
+      <p>React dashboard communicates with a FastAPI backend that orchestrates five AI agents through LangGraph, backed by PostgreSQL and ChromaDB.</p>
+    </div>
+
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 960 620" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Inter',sans-serif;">
+        <!-- Layer 1: React Dashboard -->
+        <rect x="40" y="20" width="880" height="100" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+        <text x="480" y="48" text-anchor="middle" font-size="13" font-weight="800" fill="#312e81">REACT 19 DASHBOARD</text>
+        <text x="480" y="66" text-anchor="middle" font-size="11" fill="#64748b">TypeScript + Vite + Tailwind v4 + Recharts</text>
+        <!-- Page boxes -->
+        <rect x="72" y="78" width="130" height="30" rx="6" fill="#fff" stroke="#c7d2fe" stroke-width="1.5"/>
+        <text x="137" y="97" text-anchor="middle" font-size="10" font-weight="600" fill="#4f46e5">Dashboard</text>
+        <rect x="218" y="78" width="130" height="30" rx="6" fill="#fff" stroke="#c7d2fe" stroke-width="1.5"/>
+        <text x="283" y="97" text-anchor="middle" font-size="10" font-weight="600" fill="#4f46e5">Campaigns</text>
+        <rect x="364" y="78" width="130" height="30" rx="6" fill="#fff" stroke="#c7d2fe" stroke-width="1.5"/>
+        <text x="429" y="97" text-anchor="middle" font-size="10" font-weight="600" fill="#4f46e5">AI Agents Chat</text>
+        <rect x="510" y="78" width="130" height="30" rx="6" fill="#fff" stroke="#c7d2fe" stroke-width="1.5"/>
+        <text x="575" y="97" text-anchor="middle" font-size="10" font-weight="600" fill="#4f46e5">Funnel</text>
+        <rect x="656" y="78" width="130" height="30" rx="6" fill="#fff" stroke="#c7d2fe" stroke-width="1.5"/>
+        <text x="721" y="97" text-anchor="middle" font-size="10" font-weight="600" fill="#4f46e5">Customers</text>
+
+        <!-- Arrow down: REST + WS -->
+        <line x1="480" y1="120" x2="480" y2="160" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowGray)"/>
+        <rect x="370" y="130" width="220" height="22" rx="4" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="480" y="145" text-anchor="middle" font-size="9" font-weight="600" fill="#64748b">REST API + WebSocket (Vite proxy)</text>
+
+        <!-- Layer 2: FastAPI -->
+        <rect x="40" y="160" width="880" height="280" rx="12" fill="#fff" stroke="#4f46e5" stroke-width="2"/>
+        <text x="480" y="188" text-anchor="middle" font-size="13" font-weight="800" fill="#312e81">FASTAPI ORCHESTRATION LAYER</text>
+        <text x="480" y="205" text-anchor="middle" font-size="11" fill="#64748b">Python 3.12 + SQLAlchemy 2.0 (async) + LangGraph Supervisor</text>
+
+        <!-- Endpoints box -->
+        <rect x="60" y="218" width="200" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="160" y="238" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">25+ REST Endpoints</text>
+        <text x="72" y="258" font-size="9" fill="#64748b">/api/dashboard/*</text>
+        <text x="72" y="274" font-size="9" fill="#64748b">/api/campaigns/*</text>
+        <text x="72" y="290" font-size="9" fill="#64748b">/api/channels/*</text>
+        <text x="72" y="306" font-size="9" fill="#64748b">/api/funnel/*</text>
+        <text x="72" y="322" font-size="9" fill="#64748b">/api/customers/*</text>
+        <text x="72" y="338" font-size="9" fill="#64748b">/api/agents/*</text>
+        <text x="72" y="354" font-size="9" fill="#64748b">/api/n8n/*</text>
+        <text x="72" y="370" font-size="9" fill="#64748b">/api/governance/*</text>
+        <text x="72" y="386" font-size="9" fill="#64748b">/ws/agent-activity</text>
+
+        <!-- Supervisor / Router -->
+        <rect x="290" y="218" width="180" height="52" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+        <text x="380" y="241" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">Supervisor Router</text>
+        <text x="380" y="258" text-anchor="middle" font-size="9" fill="#b45309">Haiku classification ~$0.0002</text>
+
+        <!-- Arrows from router to agents -->
+        <line x1="320" y1="270" x2="320" y2="295" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrowAmber)"/>
+        <line x1="380" y1="270" x2="380" y2="295" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrowAmber)"/>
+        <line x1="440" y1="270" x2="440" y2="295" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrowAmber)"/>
+        <line x1="502" y1="252" x2="560" y2="295" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrowAmber)"/>
+        <line x1="502" y1="244" x2="680" y2="295" stroke="#d97706" stroke-width="1.5" marker-end="url(#arrowAmber)"/>
+
+        <!-- Agent boxes -->
+        <!-- Budget -->
+        <rect x="280" y="298" width="100" height="56" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+        <text x="330" y="318" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Budget</text>
+        <text x="330" y="332" text-anchor="middle" font-size="8" fill="#b45309">Optimization</text>
+        <text x="330" y="347" text-anchor="middle" font-size="8" font-weight="600" fill="#d97706">Haiku</text>
+        <!-- Health -->
+        <rect x="340" y="298" width="100" height="56" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8" transform="translate(40,0)"/>
+        <text x="430" y="318" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">Campaign</text>
+        <text x="430" y="332" text-anchor="middle" font-size="8" fill="#b91c1c">Health</text>
+        <text x="430" y="347" text-anchor="middle" font-size="8" font-weight="600" fill="#ef4444">Haiku</text>
+        <!-- Customer -->
+        <rect x="510" y="298" width="110" height="56" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+        <text x="565" y="318" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">Customer</text>
+        <text x="565" y="332" text-anchor="middle" font-size="8" fill="#047857">Intelligence</text>
+        <text x="565" y="347" text-anchor="middle" font-size="8" font-weight="600" fill="#10b981">Sonnet + RAG</text>
+        <!-- Funnel -->
+        <rect x="640" y="298" width="100" height="56" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.8"/>
+        <text x="690" y="318" text-anchor="middle" font-size="9" font-weight="700" fill="#4c1d95">Funnel</text>
+        <text x="690" y="332" text-anchor="middle" font-size="8" fill="#6d28d9">Analysis</text>
+        <text x="690" y="347" text-anchor="middle" font-size="8" font-weight="600" fill="#8b5cf6">Haiku</text>
+        <!-- Forecast -->
+        <rect x="760" y="298" width="100" height="56" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+        <text x="810" y="318" text-anchor="middle" font-size="9" font-weight="700" fill="#1e3a8a">Forecasting</text>
+        <text x="810" y="332" text-anchor="middle" font-size="8" fill="#1d4ed8">& Planning</text>
+        <text x="810" y="347" text-anchor="middle" font-size="8" font-weight="600" fill="#3b82f6">Haiku</text>
+
+        <!-- Tools bar -->
+        <rect x="280" y="370" width="580" height="30" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="570" y="390" text-anchor="middle" font-size="9" font-weight="600" fill="#64748b">17 Agent Tools (SQL queries, ChromaDB vector search, campaign actions)</text>
+
+        <!-- n8n box -->
+        <rect x="790" y="218" width="110" height="70" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+        <text x="845" y="243" text-anchor="middle" font-size="10" font-weight="700" fill="#9a3412">n8n</text>
+        <text x="845" y="258" text-anchor="middle" font-size="8" fill="#c2410c">3 Workflows</text>
+        <text x="845" y="273" text-anchor="middle" font-size="8" fill="#c2410c">Automation</text>
+
+        <!-- Arrows down to data layer -->
+        <line x1="360" y1="440" x2="280" y2="480" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowGray)"/>
+        <line x1="600" y1="440" x2="700" y2="480" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowGray)"/>
+
+        <!-- Layer 3: Data -->
+        <!-- PostgreSQL -->
+        <rect x="100" y="480" width="340" height="110" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+        <text x="270" y="510" text-anchor="middle" font-size="13" font-weight="800" fill="#065f46">PostgreSQL 16</text>
+        <text x="270" y="528" text-anchor="middle" font-size="11" fill="#047857">10 tables | 30,000+ records</text>
+        <text x="270" y="550" text-anchor="middle" font-size="9" fill="#64748b">campaigns, metrics, customers, orders</text>
+        <text x="270" y="566" text-anchor="middle" font-size="9" fill="#64748b">events, audit_logs, conversations</text>
+        <text x="270" y="582" text-anchor="middle" font-size="9" fill="#64748b">SQLAlchemy 2.0 (async) + psycopg2 (sync)</text>
+
+        <!-- ChromaDB -->
+        <rect x="520" y="480" width="340" height="110" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+        <text x="690" y="510" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">ChromaDB</text>
+        <text x="690" y="528" text-anchor="middle" font-size="11" fill="#6d28d9">30 product embeddings</text>
+        <text x="690" y="550" text-anchor="middle" font-size="9" fill="#64748b">Vector similarity search for RAG</text>
+        <text x="690" y="566" text-anchor="middle" font-size="9" fill="#64748b">Used by Customer Intelligence Agent</text>
+        <text x="690" y="582" text-anchor="middle" font-size="9" fill="#64748b">Embedded mode (no server needed)</text>
+
+        <!-- Arrow markers -->
+        <defs>
+          <marker id="arrowGray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#94a3b8"/></marker>
+          <marker id="arrowAmber" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#d97706"/></marker>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ TECH STACK ════════════════════════════════════════ -->
+<section id="tech-stack" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Technology</div>
+      <h2>Tech Stack &amp; Design Decisions</h2>
+      <p>Every technology was chosen for a specific reason. Here is the full stack with rationale for each choice.</p>
+    </div>
+
+    <div class="grid grid-2" style="gap: 16px;">
+      <!-- Python + FastAPI -->
+      <div class="card">
+        <h3>Python 3.12 + FastAPI</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#dbeafe;color:#1d4ed8;">Backend</span></div>
+        <p>Async-first web framework with automatic OpenAPI documentation generation. Chosen for native async/await support, Pydantic validation, and production-grade performance. Auto-generated Swagger UI at <code>/docs</code> means zero documentation overhead.</p>
+      </div>
+
+      <!-- LangGraph -->
+      <div class="card">
+        <h3>LangGraph (StateGraph + Supervisor)</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#f3e8ff;color:#7e22ce;">Agent Orchestration</span></div>
+        <p>Chosen over CrewAI because LangGraph provides fine-grained control over state transitions, conditional routing, and tool calling. CrewAI is higher-level but less flexible for our conditional supervisor-to-agent routing. StateGraph enables explicit state management across agent invocations.</p>
+      </div>
+
+      <!-- AWS Bedrock -->
+      <div class="card">
+        <h3>AWS Bedrock — Claude Haiku 4.5 + Sonnet 4.5</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#fce7f3;color:#be185d;">LLM Provider</span></div>
+        <p>Haiku powers 4 agents + the router at <strong>$0.003/query</strong>. Sonnet is reserved for the Customer Agent that needs RAG reasoning at <strong>$0.016/query</strong>. Chose Bedrock over direct Anthropic API for enterprise reliability, no rate limits, and IAM integration for access control.</p>
+      </div>
+
+      <!-- PostgreSQL -->
+      <div class="card">
+        <h3>PostgreSQL 16</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#dcfce7;color:#15803d;">Database</span></div>
+        <p>10 tables with 30,000+ records. Chosen over SQLite for production realism: concurrent access from multiple agents, JSONB column support for flexible metadata, and window functions for time-series analytics. Accessed via SQLAlchemy 2.0 (async for API) and psycopg2 (sync for agent tools).</p>
+      </div>
+
+      <!-- ChromaDB -->
+      <div class="card">
+        <h3>ChromaDB — Vector Store</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#f3e8ff;color:#7e22ce;">RAG</span></div>
+        <p>Stores 30 product embeddings for semantic search in the Customer Intelligence Agent. Chosen over Pinecone and Weaviate for simplicity: runs embedded (no separate server process), zero configuration, and sufficient for our product catalog scale. Powers natural-language product matching.</p>
+      </div>
+
+      <!-- React -->
+      <div class="card">
+        <h3>React 19 + TypeScript + Vite + Tailwind v4 + Recharts</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#dbeafe;color:#1d4ed8;">Frontend</span></div>
+        <p>Type-safe React with Vite for fast HMR during development. Tailwind v4 for utility-first CSS that keeps the bundle lean. Recharts for responsive, composable chart components. Five pages: Dashboard, Campaigns, AI Agents, Funnel, and Customers.</p>
+      </div>
+
+      <!-- n8n -->
+      <div class="card">
+        <h3>n8n — Workflow Automation</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#fff7ed;color:#9a3412;">Automation</span></div>
+        <p>3 active workflows handling campaign execution, health monitoring, and alert routing. Chosen over Zapier for self-hosting capability, open-source flexibility, and seamless Python backend integration via webhooks. Supports cron scheduling and HTTP request nodes.</p>
+      </div>
+
+      <!-- SQLAlchemy -->
+      <div class="card">
+        <h3>SQLAlchemy 2.0 + psycopg2</h3>
+        <div style="margin-bottom:8px;"><span class="tag" style="background:#dcfce7;color:#15803d;">ORM / DB Access</span></div>
+        <p>Dual access strategy: SQLAlchemy 2.0 with async engine for FastAPI endpoint handlers (non-blocking I/O), and psycopg2 in synchronous mode for agent tool functions (simpler within LangGraph's execution context). Both share the same connection config.</p>
+      </div>
+    </div>
+
+    <!-- LangGraph vs CrewAI comparison -->
+    <div style="margin-top: 32px;">
+      <h3 style="font-size:1.05rem;font-weight:700;margin-bottom:16px;color:var(--slate-800);">Why LangGraph over CrewAI?</h3>
+      <div class="comparison">
+        <div class="comparison-col" style="background:#f5f3ff;">
+          <h3 style="color:var(--violet);">LangGraph (Chosen)</h3>
+          <ul>
+            <li style="color:var(--slate-600);">Explicit StateGraph with typed state schema</li>
+            <li style="color:var(--slate-600);">Conditional edges for dynamic routing</li>
+            <li style="color:var(--slate-600);">Fine-grained tool calling control</li>
+            <li style="color:var(--slate-600);">State carries messages, agent name, tools called</li>
+            <li style="color:var(--slate-600);">Supervisor pattern with router classification</li>
+          </ul>
+        </div>
+        <div class="comparison-col" style="background:var(--slate-50);">
+          <h3 style="color:var(--slate-500);">CrewAI (Evaluated)</h3>
+          <ul>
+            <li style="color:var(--slate-500);">Higher-level abstraction, less state control</li>
+            <li style="color:var(--slate-500);">Fixed delegation patterns</li>
+            <li style="color:var(--slate-500);">Opinionated tool integration</li>
+            <li style="color:var(--slate-500);">Role-based agents (less flexible)</li>
+            <li style="color:var(--slate-500);">Better for simple sequential workflows</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ AI AGENTS ═════════════════════════════════════════ -->
+<section id="agents" class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">AI Agents</div>
+      <h2>Five Specialized AI Agents</h2>
+      <p>Each agent is a LangGraph <code>create_react_agent</code> with its own tools, system prompt, and LLM. The supervisor router classifies queries using Haiku (~$0.0002) and routes to the optimal agent.</p>
+    </div>
+
+    <div class="grid grid-2" style="gap: 16px;">
+      <!-- Budget Optimization -->
+      <div class="card agent-card">
+        <div class="agent-stripe" style="background: linear-gradient(90deg, #f59e0b, #d97706);"></div>
+        <div class="agent-icon" style="background:#fffbeb; color:#d97706;">B</div>
+        <h3>1. Budget Optimization Agent</h3>
+        <div style="margin-bottom:10px;"><span class="tag tag-haiku">Claude Haiku 4.5</span> <span class="tag tag-cost">$0.003/query</span></div>
+        <p>Analyzes ROAS across all channels, identifies diminishing returns, and recommends specific dollar-amount budget reallocations between campaigns.</p>
+        <p style="font-size:0.82rem; color:var(--slate-500); font-style:italic;">"Shift $200/day from Meta Prospecting (ROAS 1.75x) to Google Shopping (ROAS 4.0x). Expected: +$800/day revenue."</p>
+        <div class="tool-list">
+          <span class="tool-tag">query_channel_summary</span>
+          <span class="tool-tag">query_campaign_metrics</span>
+          <span class="tool-tag">query_all_campaigns_performance</span>
+          <span class="tool-tag">adjust_campaign_budget</span>
+        </div>
+      </div>
+
+      <!-- Campaign Health -->
+      <div class="card agent-card">
+        <div class="agent-stripe" style="background: linear-gradient(90deg, #ef4444, #dc2626);"></div>
+        <div class="agent-icon" style="background:#fef2f2; color:#dc2626;">H</div>
+        <h3>2. Campaign Health Agent</h3>
+        <div style="margin-bottom:10px;"><span class="tag tag-haiku">Claude Haiku 4.5</span> <span class="tag tag-cost">$0.003/query</span></div>
+        <p>Compares recent metrics against 30-day baselines. Detects CPA spikes, CTR drops, and creative fatigue. Provides root cause analysis and can pause underperforming campaigns.</p>
+        <p style="font-size:0.82rem; color:var(--slate-500); font-style:italic;">"ALERT: Meta Prospecting CPA up 255% (from $41 to $145). Root cause: audience saturation + creative fatigue."</p>
+        <div class="tool-list">
+          <span class="tool-tag">detect_anomalies</span>
+          <span class="tool-tag">query_campaign_metrics</span>
+          <span class="tool-tag">query_all_campaigns_performance</span>
+          <span class="tool-tag">pause_campaign</span>
+        </div>
+      </div>
+
+      <!-- Customer Intelligence -->
+      <div class="card agent-card">
+        <div class="agent-stripe" style="background: linear-gradient(90deg, #10b981, #059669);"></div>
+        <div class="agent-icon" style="background:#ecfdf5; color:#059669;">C</div>
+        <h3>3. Customer Intelligence Agent</h3>
+        <div style="margin-bottom:10px;"><span class="tag tag-sonnet">Claude Sonnet 4.5</span> <span class="tag tag-cost">$0.016/query</span></div>
+        <p>The most capable agent, using Sonnet for complex RAG reasoning. Queries ChromaDB vector store to match customer profiles with semantically relevant products. Analyzes purchase history, gift-buying patterns, and predicts preferences.</p>
+        <p style="font-size:0.82rem; color:var(--slate-500); font-style:italic;">"Customer 4521 is a gift buyer (3 orders, all gifts). Approaching Father's Day — recommend canvas prints. Preferred channel: email."</p>
+        <div class="tool-list">
+          <span class="tool-tag">get_customer_profile</span>
+          <span class="tool-tag">search_customers_by_segment</span>
+          <span class="tool-tag">get_customer_purchase_history</span>
+          <span class="tool-tag">search_products</span>
+        </div>
+      </div>
+
+      <!-- Funnel Analysis -->
+      <div class="card agent-card">
+        <div class="agent-stripe" style="background: linear-gradient(90deg, #8b5cf6, #7c3aed);"></div>
+        <div class="agent-icon" style="background:#f5f3ff; color:#7c3aed;">F</div>
+        <h3>4. Funnel Analysis Agent</h3>
+        <div style="margin-bottom:10px;"><span class="tag tag-haiku">Claude Haiku 4.5</span> <span class="tag tag-cost">$0.002/query</span></div>
+        <p>Analyzes the 5-step conversion funnel (view &rarr; product &rarr; cart &rarr; checkout &rarr; purchase). Segments by device type and traffic source to identify friction points and drop-off causes.</p>
+        <p style="font-size:0.82rem; color:var(--slate-500); font-style:italic;">"Mobile users drop off 2x more at checkout. Cause: page load 2.3s on mobile vs 0.8s desktop."</p>
+        <div class="tool-list">
+          <span class="tool-tag">get_funnel_steps</span>
+          <span class="tool-tag">get_funnel_by_dimension</span>
+          <span class="tool-tag">get_dropoff_details</span>
+        </div>
+      </div>
+
+      <!-- Forecasting -->
+      <div class="card agent-card span-2">
+        <div class="agent-stripe" style="background: linear-gradient(90deg, #3b82f6, #2563eb);"></div>
+        <div class="agent-icon" style="background:#eff6ff; color:#2563eb;">P</div>
+        <h3>5. Forecasting &amp; Planning Agent</h3>
+        <div style="margin-bottom:10px;"><span class="tag tag-haiku">Claude Haiku 4.5</span> <span class="tag tag-cost">$0.003/query</span></div>
+        <p>Pulls historical seasonal data, calculates year-over-year growth rates, and models demand curves. Recommends budget allocations and timing for seasonal peaks including Mother's Day, Christmas, and Black Friday campaigns.</p>
+        <p style="font-size:0.82rem; color:var(--slate-500); font-style:italic;">"Mother's Day week drives 3.2x baseline revenue. Recommend $45K over 14 days, front-loaded. Expected ROAS: 4.1x."</p>
+        <div class="tool-list">
+          <span class="tool-tag">get_historical_seasonal_data</span>
+          <span class="tool-tag">get_seasonal_comparison</span>
+          <span class="tool-tag">get_channel_growth_trends</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ SUPERVISOR PATTERN ════════════════════════════════════ -->
+<section id="supervisor" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Orchestration</div>
+      <h2>LangGraph Supervisor Pattern</h2>
+      <p>A StateGraph orchestrates the entire multi-agent system. The router node classifies incoming queries and conditionally routes to the appropriate agent.</p>
+    </div>
+
+    <!-- Flow diagram -->
+    <div class="diagram-wrap" style="margin-bottom: 24px;">
+      <svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Inter',sans-serif;">
+        <defs>
+          <marker id="arrowFlow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#4f46e5"/></marker>
+          <marker id="arrowReturn" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#059669"/></marker>
+        </defs>
+
+        <!-- User Query -->
+        <rect x="20" y="110" width="130" height="50" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+        <text x="85" y="132" text-anchor="middle" font-size="10" font-weight="700" fill="#312e81">User Query</text>
+        <text x="85" y="148" text-anchor="middle" font-size="8" fill="#64748b">/api/agents/chat</text>
+
+        <!-- Arrow to Router -->
+        <line x1="150" y1="135" x2="200" y2="135" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrowFlow)"/>
+
+        <!-- Router -->
+        <rect x="204" y="100" width="150" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+        <text x="279" y="127" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">Router Node</text>
+        <text x="279" y="143" text-anchor="middle" font-size="8" fill="#b45309">Haiku classifies query</text>
+        <text x="279" y="157" text-anchor="middle" font-size="8" fill="#b45309">~$0.0002 per routing</text>
+
+        <!-- Conditional Edge Label -->
+        <text x="440" y="88" text-anchor="middle" font-size="8" font-weight="600" fill="#94a3b8">CONDITIONAL EDGE</text>
+
+        <!-- Arrow to agents spread -->
+        <line x1="354" y1="115" x2="480" y2="40" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowFlow)"/>
+        <line x1="354" y1="125" x2="480" y2="95" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowFlow)"/>
+        <line x1="354" y1="135" x2="480" y2="145" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowFlow)"/>
+        <line x1="354" y1="145" x2="480" y2="195" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowFlow)"/>
+        <line x1="354" y1="155" x2="480" y2="250" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowFlow)"/>
+
+        <!-- Agent boxes -->
+        <rect x="484" y="18" width="155" height="40" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+        <text x="561" y="43" text-anchor="middle" font-size="9" font-weight="600" fill="#92400e">Budget Optimization</text>
+
+        <rect x="484" y="75" width="155" height="40" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="561" y="100" text-anchor="middle" font-size="9" font-weight="600" fill="#991b1b">Campaign Health</text>
+
+        <rect x="484" y="128" width="155" height="40" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+        <text x="561" y="153" text-anchor="middle" font-size="9" font-weight="600" fill="#065f46">Customer Intelligence</text>
+
+        <rect x="484" y="180" width="155" height="40" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5"/>
+        <text x="561" y="205" text-anchor="middle" font-size="9" font-weight="600" fill="#4c1d95">Funnel Analysis</text>
+
+        <rect x="484" y="233" width="155" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+        <text x="561" y="258" text-anchor="middle" font-size="9" font-weight="600" fill="#1e3a8a">Forecasting</text>
+
+        <!-- Tool execution arrows -->
+        <line x1="639" y1="38" x2="690" y2="38" stroke="#94a3b8" stroke-width="1.2"/>
+        <line x1="639" y1="95" x2="690" y2="95" stroke="#94a3b8" stroke-width="1.2"/>
+        <line x1="639" y1="148" x2="690" y2="148" stroke="#94a3b8" stroke-width="1.2"/>
+        <line x1="639" y1="200" x2="690" y2="200" stroke="#94a3b8" stroke-width="1.2"/>
+        <line x1="639" y1="253" x2="690" y2="253" stroke="#94a3b8" stroke-width="1.2"/>
+
+        <!-- Tools box -->
+        <rect x="694" y="18" width="100" height="255" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="744" y="80" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">SQL</text>
+        <text x="744" y="95" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Queries</text>
+        <text x="744" y="120" text-anchor="middle" font-size="8" fill="#64748b">+</text>
+        <text x="744" y="140" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">ChromaDB</text>
+        <text x="744" y="155" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Search</text>
+        <text x="744" y="180" text-anchor="middle" font-size="8" fill="#64748b">+</text>
+        <text x="744" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Campaign</text>
+        <text x="744" y="215" text-anchor="middle" font-size="9" font-weight="700" fill="#334155">Actions</text>
+
+        <!-- Return arrow -->
+        <path d="M 744 273 L 744 288 L 85 288 L 85 165" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrowReturn)"/>
+        <text x="414" y="284" text-anchor="middle" font-size="8" font-weight="600" fill="#059669">Response with reasoning + data</text>
+      </svg>
+    </div>
+
+    <!-- State schema -->
+    <details>
+      <summary>StateGraph State Schema</summary>
+      <div class="details-body">
+        <p style="font-size:0.88rem; color:var(--slate-600);">The LangGraph StateGraph carries the following typed state through every node transition:</p>
+        <pre><span class="kw">class</span> <span class="fn">SupervisorState</span>(<span class="fn">TypedDict</span>):
+    messages: <span class="fn">Annotated</span>[<span class="fn">list</span>, add_messages]  <span class="cm"># Full conversation history</span>
+    next_agent: <span class="fn">str</span>                             <span class="cm"># Router's classification result</span>
+    agent_name: <span class="fn">str</span>                             <span class="cm"># Currently executing agent</span>
+    tools_called: <span class="fn">list</span>[<span class="fn">str</span>]                    <span class="cm"># Audit trail of tool invocations</span></pre>
+        <div class="callout callout-info">
+          <div class="callout-title">How Routing Works</div>
+          <p>The router node sends the user query to Haiku with a classification prompt. Haiku returns the agent name (e.g., <code>budget_agent</code>). A conditional edge function reads <code>state["next_agent"]</code> and routes to the matching node. Each agent node is a <code>create_react_agent</code> that executes tools, reasons over results, and appends its response to the message state.</p>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ DATA SOURCES ══════════════════════════════════════ -->
+<section id="data-sources" class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Data</div>
+      <h2>Data Sources &amp; Integration</h2>
+      <p>The platform ingests data from four marketing APIs, normalizes it into a unified schema, and makes it queryable by AI agents through SQL tools.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>API</th>
+            <th>Data Types</th>
+            <th>Tables Fed</th>
+            <th>Records</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Analytics</strong></td>
+            <td>GA4 Data API</td>
+            <td>Traffic, sessions, conversions, ecommerce purchases, audiences</td>
+            <td><code>customer_events</code>, <code>channel_daily_summary</code></td>
+            <td>35,720</td>
+          </tr>
+          <tr>
+            <td><strong>Google Ads</strong></td>
+            <td>Google Ads API</td>
+            <td>Campaigns, ad groups, keywords, search terms</td>
+            <td><code>campaigns</code>, <code>daily_campaign_metrics</code>, <code>ad_creatives</code></td>
+            <td>2,435</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Marketing</strong></td>
+            <td>Meta Marketing API</td>
+            <td>Campaigns, ad sets, ads, audience insights</td>
+            <td><code>campaigns</code>, <code>daily_campaign_metrics</code>, <code>ad_creatives</code></td>
+            <td>4,875</td>
+          </tr>
+          <tr>
+            <td><strong>Klaviyo</strong></td>
+            <td>Klaviyo API</td>
+            <td>Email flows, campaigns, segments, metrics</td>
+            <td><code>campaigns</code>, <code>channel_daily_summary</code></td>
+            <td>143</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-info" style="margin-top: 20px;">
+      <div class="callout-title">50,000+ API-format Records</div>
+      <p>All data is generated to mimic real API responses with realistic seasonal patterns. Christmas drives 5x baseline, Mother's Day 3x, and Black Friday 4x revenue multipliers. Records stored in <code>data/api_sources/</code> and normalized into PostgreSQL during seeding.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ DATABASE SCHEMA ═══════════════════════════════════ -->
+<section id="schema" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Database</div>
+      <h2>PostgreSQL Schema — 10 Tables</h2>
+      <p>Normalized relational schema with 30,000+ records supporting all five agents and the dashboard API layer.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Table</th>
+            <th>Records</th>
+            <th>Key Columns</th>
+            <th>Used By</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>products</code></td>
+            <td>30</td>
+            <td>name, category, base_price, avg_margin, seasonal_peak</td>
+            <td>Customer Agent (RAG via ChromaDB)</td>
+          </tr>
+          <tr>
+            <td><code>campaigns</code></td>
+            <td>20</td>
+            <td>platform, campaign_name, type, status, daily_budget</td>
+            <td>Budget Agent, Health Agent</td>
+          </tr>
+          <tr>
+            <td><code>daily_campaign_metrics</code></td>
+            <td>6,985</td>
+            <td>date, spend, revenue, roas, cpa, ctr, conversions</td>
+            <td>Budget, Health, Forecast Agents</td>
+          </tr>
+          <tr>
+            <td><code>ad_creatives</code></td>
+            <td>18</td>
+            <td>creative_name, format, headline, status</td>
+            <td>Health Agent</td>
+          </tr>
+          <tr>
+            <td><code>customers</code></td>
+            <td>500</td>
+            <td>segment, total_orders, ltv, preferred_channel</td>
+            <td>Customer Agent</td>
+          </tr>
+          <tr>
+            <td><code>orders</code></td>
+            <td>1,579</td>
+            <td>product_id, total, source, shipping_address_differs</td>
+            <td>Customer Agent</td>
+          </tr>
+          <tr>
+            <td><code>customer_events</code></td>
+            <td>15,806</td>
+            <td>event_type, page, device, source</td>
+            <td>Funnel Agent</td>
+          </tr>
+          <tr>
+            <td><code>channel_daily_summary</code></td>
+            <td>1,830</td>
+            <td>channel, spend, revenue, roas, orders</td>
+            <td>Dashboard, Budget Agent</td>
+          </tr>
+          <tr>
+            <td><code>conversations</code></td>
+            <td>Dynamic</td>
+            <td>session_id, role, content, agent_used, tools_called</td>
+            <td>Chat History</td>
+          </tr>
+          <tr>
+            <td><code>recommendations</code></td>
+            <td>Dynamic</td>
+            <td>agent, type, action, status, approved_by</td>
+            <td>Agent Recommendations</td>
+          </tr>
+          <tr>
+            <td><code>agent_activity_log</code></td>
+            <td>Dynamic</td>
+            <td>agent, action, details, timestamp</td>
+            <td>WebSocket Activity Feed</td>
+          </tr>
+          <tr>
+            <td><code>audit_logs</code></td>
+            <td>Dynamic</td>
+            <td>actor, action, risk_level, cost, pii_detected</td>
+            <td>AI Governance</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ API REFERENCE ═════════════════════════════════════ -->
+<section id="api" class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">API</div>
+      <h2>API Reference — 25+ Endpoints</h2>
+      <p>Full REST API with automatic OpenAPI documentation. All endpoints are grouped by domain and accessible at <code>/docs</code> via Swagger UI.</p>
+    </div>
+
+    <!-- Dashboard -->
+    <details open>
+      <summary>Dashboard Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/dashboard/kpis</code></td><td>Aggregated KPIs: total spend, revenue, ROAS, CPA, AOV across all channels</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/dashboard/revenue-timeseries</code></td><td>Daily revenue and spend time series for dashboard charts</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Campaigns -->
+    <details>
+      <summary>Campaign Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/campaigns</code></td><td>List all campaigns with 7-day aggregate metrics</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/campaigns/{id}</code></td><td>Campaign detail with daily metrics and ad creatives</td></tr>
+              <tr><td><span class="method method-put">PUT</span></td><td><code>/api/campaigns/{id}/status</code></td><td>Pause or resume a campaign</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Channels -->
+    <details>
+      <summary>Channel Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/channels/summary</code></td><td>Per-channel totals: spend, revenue, ROAS, orders</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/channels/timeseries</code></td><td>Daily metrics by channel for trend charts</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Funnel -->
+    <details>
+      <summary>Funnel Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/funnel/overview</code></td><td>5-step funnel with conversion rates and drop-off percentages</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/funnel/breakdown</code></td><td>Funnel segmented by device type or traffic source</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Customers -->
+    <details>
+      <summary>Customer Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/customers/segments</code></td><td>Segment breakdown with LTV, AOV, and customer counts</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/customers/{id}</code></td><td>Full customer profile with order history and events</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Agents -->
+    <details>
+      <summary>Agent Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/agents/chat</code></td><td>Send a query to the LangGraph supervisor for AI agent processing</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/agents/conversations</code></td><td>List all past conversation sessions</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/agents/recommendations</code></td><td>Pending AI-generated recommendations awaiting approval</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/agents/recommendations/generate</code></td><td>Trigger batch recommendation generation from all agents</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/agents/activity</code></td><td>Recent agent activity log entries</td></tr>
+              <tr><td><span class="method method-ws">WS</span></td><td><code>/ws/agent-activity</code></td><td>Real-time WebSocket stream of agent events</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- n8n -->
+    <details>
+      <summary>n8n Integration Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/n8n/status</code></td><td>Check n8n connection and active workflow status</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/n8n/trigger</code></td><td>Manually trigger an n8n workflow by ID</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/n8n/webhook/result</code></td><td>Receive webhook callback from n8n workflow execution</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/n8n/activate-all</code></td><td>Activate all registered n8n workflows</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <!-- Governance -->
+    <details>
+      <summary>Governance Endpoints</summary>
+      <div class="details-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:60px;">Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/governance/summary</code></td><td>AI governance dashboard: PII events, guardrail triggers, compliance status</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/governance/audit-logs</code></td><td>Full audit trail of all AI interactions</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/governance/check-pii</code></td><td>Scan input text for PII patterns</td></tr>
+              <tr><td><span class="method method-post">POST</span></td><td><code>/api/governance/check-guardrails</code></td><td>Validate action against guardrail rules</td></tr>
+              <tr><td><span class="method method-get">GET</span></td><td><code>/api/governance/guardrails</code></td><td>List all active guardrail configurations</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ N8N WORKFLOWS ═════════════════════════════════════ -->
+<section id="n8n" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Automation</div>
+      <h2>n8n Workflow Automation</h2>
+      <p>Three active workflows handle campaign execution, scheduled monitoring, and alert routing. Self-hosted n8n was chosen over Zapier for open-source flexibility and seamless Python backend integration.</p>
+    </div>
+
+    <div class="grid" style="gap: 16px;">
+      <!-- Workflow 1 -->
+      <div class="card">
+        <div class="workflow-card">
+          <div class="workflow-num" style="background: linear-gradient(135deg, #4f46e5, #7c3aed);">1</div>
+          <div class="workflow-info">
+            <h3 style="margin-bottom: 4px;">Marketing Campaign Action Handler</h3>
+            <span class="workflow-trigger" style="background:#eef2ff;color:#4f46e5;">Webhook Trigger</span>
+            <p style="margin-top: 8px;">Receives campaign action requests (pause, budget adjustment) via webhook, executes them on ad platform APIs (Google Ads, Meta, Klaviyo), and reports results back to the FastAPI backend. Enables the AI agents to take real actions on campaigns.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workflow 2 -->
+      <div class="card">
+        <div class="workflow-card">
+          <div class="workflow-num" style="background: linear-gradient(135deg, #059669, #10b981);">2</div>
+          <div class="workflow-info">
+            <h3 style="margin-bottom: 4px;">Scheduled Campaign Health Monitor</h3>
+            <span class="workflow-trigger" style="background:#ecfdf5;color:#059669;">Cron: Every Hour</span>
+            <p style="margin-top: 8px;">Runs on a cron schedule every hour. Calls the Campaign Health Agent to scan all active campaigns for anomalies, then logs results and triggers alerts if issues are detected. Ensures continuous monitoring without manual intervention.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workflow 3 -->
+      <div class="card">
+        <div class="workflow-card">
+          <div class="workflow-num" style="background: linear-gradient(135deg, #d97706, #f59e0b);">3</div>
+          <div class="workflow-info">
+            <h3 style="margin-bottom: 4px;">Marketing Alert Pipeline</h3>
+            <span class="workflow-trigger" style="background:#fffbeb;color:#d97706;">Webhook Trigger</span>
+            <p style="margin-top: 8px;">Routes alerts by severity level: critical alerts go immediately to Slack, medium-severity alerts are batched into email digests, and low-priority items are logged for dashboard review. Ensures the right people see the right alerts at the right time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- n8n flow diagram -->
+    <div class="diagram-wrap" style="margin-top: 24px;">
+      <svg viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Inter',sans-serif;">
+        <defs>
+          <marker id="arrowN8n" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#ea580c"/></marker>
+        </defs>
+
+        <!-- FastAPI -->
+        <rect x="20" y="60" width="120" height="50" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+        <text x="80" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#312e81">FastAPI</text>
+        <text x="80" y="98" text-anchor="middle" font-size="8" fill="#64748b">Backend</text>
+
+        <!-- Arrow -->
+        <line x1="140" y1="85" x2="190" y2="85" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowN8n)"/>
+        <text x="165" y="78" text-anchor="middle" font-size="7" fill="#94a3b8">webhook</text>
+
+        <!-- n8n -->
+        <rect x="194" y="50" width="130" height="70" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+        <text x="259" y="78" text-anchor="middle" font-size="11" font-weight="700" fill="#9a3412">n8n</text>
+        <text x="259" y="95" text-anchor="middle" font-size="8" fill="#c2410c">Workflow Engine</text>
+        <text x="259" y="110" text-anchor="middle" font-size="8" fill="#c2410c">3 Active Workflows</text>
+
+        <!-- Arrows out -->
+        <line x1="324" y1="68" x2="400" y2="35" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arrowN8n)"/>
+        <line x1="324" y1="85" x2="400" y2="85" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arrowN8n)"/>
+        <line x1="324" y1="102" x2="400" y2="140" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arrowN8n)"/>
+
+        <!-- Targets -->
+        <rect x="404" y="14" width="150" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="479" y="30" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">Google Ads API</text>
+        <text x="479" y="44" text-anchor="middle" font-size="8" fill="#64748b">Campaign actions</text>
+
+        <rect x="404" y="66" width="150" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="479" y="82" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">Meta Marketing API</text>
+        <text x="479" y="96" text-anchor="middle" font-size="8" fill="#64748b">Budget adjustments</text>
+
+        <rect x="404" y="122" width="150" height="38" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+        <text x="479" y="138" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">Slack / Email</text>
+        <text x="479" y="152" text-anchor="middle" font-size="8" fill="#64748b">Alert routing</text>
+
+        <!-- Return arrow -->
+        <path d="M 554 85 L 600 85 L 600 160 L 80 160 L 80 115" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowReturn)"/>
+        <text x="340" y="174" text-anchor="middle" font-size="8" font-weight="500" fill="#059669">Webhook callback with execution results</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ GOVERNANCE ════════════════════════════════════════ -->
+<section id="governance" class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">AI Governance</div>
+      <h2>AI Safety, Privacy &amp; Compliance</h2>
+      <p>Enterprise-grade governance layer ensuring responsible AI usage with PII protection, guardrails, full audit trails, and regulatory compliance.</p>
+    </div>
+
+    <div class="grid grid-2" style="gap: 16px;">
+      <!-- PII Detection -->
+      <div class="card" style="border-top: 3px solid var(--red);">
+        <h3>PII Detection &amp; Redaction</h3>
+        <p>All user input is scanned before LLM processing for sensitive patterns: email addresses, phone numbers, Social Security Numbers, and credit card numbers. Detected PII is redacted with tokens like <code>[EMAIL_REDACTED]</code> before any data reaches AWS Bedrock.</p>
+      </div>
+
+      <!-- Guardrails -->
+      <div class="card" style="border-top: 3px solid var(--amber);">
+        <h3>Action Guardrails</h3>
+        <p>Budget changes capped at <strong>$5,000 maximum</strong>. Any adjustment above <strong>$1,000 requires human approval</strong>. Destructive actions (e.g., deleting campaigns) are blocked entirely. All guardrail triggers are logged with context.</p>
+      </div>
+
+      <!-- Audit Trail -->
+      <div class="card" style="border-top: 3px solid var(--primary);">
+        <h3>Full Audit Trail</h3>
+        <p>Every AI interaction is logged: query text, agent response, PII detection events, guardrail triggers, tools called, token usage, cost, risk level, and timestamp. The <code>audit_logs</code> table provides a complete forensic record of all AI system activity.</p>
+      </div>
+
+      <!-- Compliance -->
+      <div class="card" style="border-top: 3px solid var(--emerald);">
+        <h3>Regulatory Compliance</h3>
+        <p>Designed to align with <strong>GDPR</strong> (data minimization, right to explanation), <strong>CCPA</strong> (consumer data protection), <strong>EU AI Act Article 14</strong> (human oversight for high-risk AI), and <strong>Dubai AI Ethics Principles</strong> (transparency and accountability).</p>
+      </div>
+    </div>
+
+    <!-- Cost controls -->
+    <div class="callout callout-warn" style="margin-top: 20px;">
+      <div class="callout-title">Cost Control Limits</div>
+      <p>Daily AI spend is capped at <strong>$5.00</strong> across all agents. Individual session spend is limited to <strong>$0.50</strong>. These limits prevent runaway costs and are enforced at the orchestration layer before any LLM call.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ COST ANALYSIS ═════════════════════════════════════ -->
+<section id="cost" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Cost</div>
+      <h2>Cost Breakdown Per Session</h2>
+      <p>A typical demo session involves 5 agent queries (one per agent). Total cost: approximately $0.03.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>Model</th>
+            <th>Cost Per Query</th>
+            <th>Queries/Session</th>
+            <th>Session Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Supervisor Router</td>
+            <td>Haiku 4.5</td>
+            <td>$0.0002</td>
+            <td>5</td>
+            <td>$0.001</td>
+          </tr>
+          <tr>
+            <td>Budget Optimization Agent</td>
+            <td>Haiku 4.5</td>
+            <td>$0.003</td>
+            <td>1</td>
+            <td>$0.003</td>
+          </tr>
+          <tr>
+            <td>Campaign Health Agent</td>
+            <td>Haiku 4.5</td>
+            <td>$0.003</td>
+            <td>1</td>
+            <td>$0.003</td>
+          </tr>
+          <tr>
+            <td>Customer Intelligence Agent</td>
+            <td>Sonnet 4.5</td>
+            <td>$0.016</td>
+            <td>1</td>
+            <td>$0.016</td>
+          </tr>
+          <tr>
+            <td>Funnel Analysis Agent</td>
+            <td>Haiku 4.5</td>
+            <td>$0.002</td>
+            <td>1</td>
+            <td>$0.002</td>
+          </tr>
+          <tr>
+            <td>Forecasting Agent</td>
+            <td>Haiku 4.5</td>
+            <td>$0.003</td>
+            <td>1</td>
+            <td>$0.003</td>
+          </tr>
+          <tr style="font-weight:700; background: var(--primary-50);">
+            <td colspan="4" style="text-align: right; font-weight: 800;">Total Per Demo Session</td>
+            <td style="font-weight: 800; color: var(--primary); font-size: 1.1rem;">~$0.03</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-success" style="margin-top: 20px;">
+      <div class="callout-title">Cost-Optimized Model Selection</div>
+      <p>Four out of five agents use Haiku 4.5, which is 5x cheaper than Sonnet. Only the Customer Intelligence Agent requires Sonnet due to the complexity of RAG reasoning over product embeddings. This selective model assignment keeps the total session cost under $0.03 while maintaining quality where it matters.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ MARKETING METRICS ═════════════════════════════════════ -->
+<section class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Reference</div>
+      <h2>Marketing Metrics Glossary</h2>
+      <p>Key performance indicators used throughout the platform by AI agents and dashboard views.</p>
+    </div>
+
+    <div class="grid grid-3" style="gap: 14px;">
+      <div class="card metric-card">
+        <div class="metric-abbr">ROAS</div>
+        <div class="metric-name">Return on Ad Spend</div>
+        <div class="metric-desc">Revenue / Ad Spend. Target: >3.0x. Example: $5 revenue per $1 spent = 5.0x ROAS.</div>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-abbr">CPA</div>
+        <div class="metric-name">Cost Per Acquisition</div>
+        <div class="metric-desc">Spend / Conversions. Lower is better. $15 CPA means each customer costs $15 to acquire.</div>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-abbr">CTR</div>
+        <div class="metric-name">Click-Through Rate</div>
+        <div class="metric-desc">Clicks / Impressions x 100%. Search: 2-5%, Display: 0.3-0.8%.</div>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-abbr">AOV</div>
+        <div class="metric-name">Average Order Value</div>
+        <div class="metric-desc">Revenue / Orders. Increasing AOV is often easier than acquiring new customers.</div>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-abbr">LTV</div>
+        <div class="metric-name">Lifetime Value</div>
+        <div class="metric-desc">Total revenue from a customer over their lifetime. AOV x Purchase Frequency x Lifespan.</div>
+      </div>
+      <div class="card metric-card">
+        <div class="metric-abbr">CVR</div>
+        <div class="metric-name">Conversion Rate</div>
+        <div class="metric-desc">Conversions / Visitors x 100%. eCommerce average: 2-4%.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ QUICK START ═══════════════════════════════════════ -->
+<section id="quickstart" class="section-white">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Getting Started</div>
+      <h2>Quick Start Guide</h2>
+      <p>Four steps to run the entire platform locally.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <strong>Seed the Database</strong>
+        <p>Load all 30,000+ records into PostgreSQL and initialize ChromaDB embeddings.</p>
+        <pre>source venv/bin/activate && python -m backend.app.seed.seed_all</pre>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <strong>Start the Backend</strong>
+        <p>Launch FastAPI server on port 8000 with auto-reload.</p>
+        <pre>python -m uvicorn backend.app.main:app --port <span class="num">8000</span> --reload</pre>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <strong>Start the Frontend</strong>
+        <p>Launch React dev server on port 5173 with Vite HMR.</p>
+        <pre><span class="kw">cd</span> frontend && npm run dev</pre>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <strong>Start n8n (Optional)</strong>
+        <p>Launch the n8n workflow automation engine on port 5678.</p>
+        <pre>n8n start</pre>
+      </div>
+    </div>
+
+    <div class="callout callout-info" style="margin-top: 28px;">
+      <div class="callout-title">Application URLs</div>
+      <p>
+        <strong>Dashboard:</strong> <code>http://localhost:5173</code><br>
+        <strong>Swagger API Docs:</strong> <code>http://localhost:8000/docs</code><br>
+        <strong>ReDoc API Reference:</strong> <code>http://localhost:8000/redoc</code><br>
+        <strong>n8n Workflow Editor:</strong> <code>http://localhost:5678</code>
+      </p>
+    </div>
+
+    <!-- Environment variables -->
+    <details style="margin-top: 16px;">
+      <summary>Required Environment Variables</summary>
+      <div class="details-body">
+        <pre><span class="cm"># AWS Bedrock (required for AI agents)</span>
+AWS_ACCESS_KEY_ID=<span class="str">your-access-key</span>
+AWS_SECRET_ACCESS_KEY=<span class="str">your-secret-key</span>
+AWS_DEFAULT_REGION=<span class="str">us-east-1</span>
+
+<span class="cm"># PostgreSQL</span>
+DATABASE_URL=<span class="str">postgresql://user:pass@localhost:5432/marketing_ai</span>
+
+<span class="cm"># n8n (optional)</span>
+N8N_BASE_URL=<span class="str">http://localhost:5678</span>
+N8N_API_KEY=<span class="str">your-n8n-api-key</span></pre>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ FRONTEND PAGES ════════════════════════════════════════ -->
+<section class="section-tinted">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Frontend</div>
+      <h2>React Dashboard — 5 Pages</h2>
+      <p>A responsive single-page application providing visual access to all platform capabilities.</p>
+    </div>
+
+    <div class="grid grid-3" style="gap: 14px;">
+      <div class="card">
+        <h3>Dashboard</h3>
+        <p>KPI cards (revenue, spend, ROAS, CPA, AOV), revenue time-series chart, channel performance breakdown, and top campaigns leaderboard.</p>
+      </div>
+      <div class="card">
+        <h3>Campaigns</h3>
+        <p>Full campaign list with status badges, 7-day metrics, filtering by platform. Campaign detail view with daily metric charts and ad creative gallery.</p>
+      </div>
+      <div class="card">
+        <h3>AI Agents</h3>
+        <p>Chat interface for natural-language queries to AI agents. Real-time activity feed via WebSocket. Recommendation cards with approve/reject actions.</p>
+      </div>
+      <div class="card">
+        <h3>Funnel</h3>
+        <p>Visual conversion funnel with step-by-step drop-off analysis. Segmentation by device type and traffic source. Identifies optimization opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>Customers</h3>
+        <p>Customer segment overview with LTV and AOV metrics. Individual customer profiles with order history, event timeline, and AI-generated insights.</p>
+      </div>
+      <div class="card" style="border: 2px dashed var(--slate-300); background: var(--slate-50);">
+        <h3>AI Governance</h3>
+        <p>PII detection log, guardrail trigger history, compliance dashboard, and full audit trail viewer with filtering by risk level and agent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <p style="font-size: 1rem; color: var(--slate-300); font-weight: 600; margin-bottom: 12px;">AI Marketing Intelligence Platform</p>
+    <p>Built with LangGraph, AWS Bedrock (Claude), FastAPI, React 19, PostgreSQL 16, ChromaDB, and n8n</p>
+    <p style="margin-top: 12px; font-size: 0.78rem; color: var(--slate-500);">
+      5 AI Agents &middot; 25+ API Endpoints &middot; 50K+ Data Records &middot; 10 Database Tables &middot; 3 n8n Workflows &middot; ~$0.03 Per Session
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Hardcover Photo Book 8x8",
+    "category": "photo_books",
+    "base_price": 39.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 1,
+    "seasonal_peak": "christmas",
+    "description": "Premium hardcover photo book, 8x8 inches, 20-100 pages. Perfect for preserving memories."
+  },
+  {
+    "id": 2,
+    "name": "Softcover Photo Book 6x6",
+    "category": "photo_books",
+    "base_price": 19.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 4,
+    "seasonal_peak": "christmas",
+    "description": "Affordable softcover photo book, 6x6 inches, great for everyday memories."
+  },
+  {
+    "id": 3,
+    "name": "Lay Flat Photo Book 11x14",
+    "category": "photo_books",
+    "base_price": 69.99,
+    "avg_margin": 0.68,
+    "bestseller_rank": 6,
+    "seasonal_peak": "christmas",
+    "description": "Premium lay-flat binding, large format. Ideal for wedding and travel albums."
+  },
+  {
+    "id": 4,
+    "name": "Mini Photo Book 4x4",
+    "category": "photo_books",
+    "base_price": 9.99,
+    "avg_margin": 0.55,
+    "bestseller_rank": 12,
+    "seasonal_peak": "valentines",
+    "description": "Cute mini photo book, fits in a pocket. Great stocking stuffer."
+  },
+  {
+    "id": 5,
+    "name": "Leather Photo Book 10x10",
+    "category": "photo_books",
+    "base_price": 89.99,
+    "avg_margin": 0.72,
+    "bestseller_rank": 9,
+    "seasonal_peak": "christmas",
+    "description": "Luxury leather-bound photo book with gilded edges."
+  },
+  {
+    "id": 6,
+    "name": "Photo Blanket 50x60",
+    "category": "blankets",
+    "base_price": 59.99,
+    "avg_margin": 0.7,
+    "bestseller_rank": 3,
+    "seasonal_peak": "mothers_day",
+    "description": "Cozy fleece blanket with your favorite photos. 50x60 inches."
+  },
+  {
+    "id": 7,
+    "name": "Photo Blanket 60x80",
+    "category": "blankets",
+    "base_price": 79.99,
+    "avg_margin": 0.7,
+    "bestseller_rank": 7,
+    "seasonal_peak": "mothers_day",
+    "description": "Large sherpa blanket with photo collage. Queen-size 60x80."
+  },
+  {
+    "id": 8,
+    "name": "Baby Photo Blanket 30x40",
+    "category": "blankets",
+    "base_price": 34.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 11,
+    "seasonal_peak": "christmas",
+    "description": "Soft baby blanket with newborn photos. Perfect baby shower gift."
+  },
+  {
+    "id": 9,
+    "name": "Woven Photo Blanket 50x60",
+    "category": "blankets",
+    "base_price": 69.99,
+    "avg_margin": 0.68,
+    "bestseller_rank": 14,
+    "seasonal_peak": "christmas",
+    "description": "Woven tapestry-style blanket with photo design."
+  },
+  {
+    "id": 10,
+    "name": "Canvas Print 16x20",
+    "category": "wall_art",
+    "base_price": 39.99,
+    "avg_margin": 0.72,
+    "bestseller_rank": 5,
+    "seasonal_peak": "valentines",
+    "description": "Gallery-wrapped canvas print, ready to hang."
+  },
+  {
+    "id": 11,
+    "name": "Canvas Print 24x36",
+    "category": "wall_art",
+    "base_price": 59.99,
+    "avg_margin": 0.72,
+    "bestseller_rank": 8,
+    "seasonal_peak": "valentines",
+    "description": "Large statement canvas for living rooms."
+  },
+  {
+    "id": 12,
+    "name": "Framed Print 11x14",
+    "category": "wall_art",
+    "base_price": 29.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 10,
+    "seasonal_peak": "christmas",
+    "description": "Classic framed photo print with white mat."
+  },
+  {
+    "id": 13,
+    "name": "Metal Print 12x16",
+    "category": "wall_art",
+    "base_price": 49.99,
+    "avg_margin": 0.7,
+    "bestseller_rank": 15,
+    "seasonal_peak": "fathers_day",
+    "description": "Modern HD metal print with vibrant colors."
+  },
+  {
+    "id": 14,
+    "name": "Acrylic Print 16x20",
+    "category": "wall_art",
+    "base_price": 54.99,
+    "avg_margin": 0.7,
+    "bestseller_rank": 18,
+    "seasonal_peak": "valentines",
+    "description": "Stunning acrylic glass print with depth effect."
+  },
+  {
+    "id": 15,
+    "name": "Classic Photo Mug 11oz",
+    "category": "mugs",
+    "base_price": 14.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 2,
+    "seasonal_peak": "christmas",
+    "description": "Ceramic mug with wraparound photo print."
+  },
+  {
+    "id": 16,
+    "name": "Magic Color Changing Mug",
+    "category": "mugs",
+    "base_price": 19.99,
+    "avg_margin": 0.62,
+    "bestseller_rank": 13,
+    "seasonal_peak": "christmas",
+    "description": "Heat-activated mug that reveals your photo with hot liquid."
+  },
+  {
+    "id": 17,
+    "name": "Travel Photo Mug 15oz",
+    "category": "mugs",
+    "base_price": 24.99,
+    "avg_margin": 0.58,
+    "bestseller_rank": 16,
+    "seasonal_peak": "fathers_day",
+    "description": "Insulated travel mug with lid and photo."
+  },
+  {
+    "id": 18,
+    "name": "Latte Mug Set (2)",
+    "category": "mugs",
+    "base_price": 29.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 19,
+    "seasonal_peak": "valentines",
+    "description": "Set of 2 tall latte mugs with matching photos."
+  },
+  {
+    "id": 19,
+    "name": "Greeting Card Pack (20)",
+    "category": "cards",
+    "base_price": 24.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 17,
+    "seasonal_peak": "christmas",
+    "description": "20 personalized greeting cards with envelopes."
+  },
+  {
+    "id": 20,
+    "name": "Thank You Cards (10)",
+    "category": "cards",
+    "base_price": 14.99,
+    "avg_margin": 0.62,
+    "bestseller_rank": 20,
+    "seasonal_peak": "christmas",
+    "description": "Elegant thank you cards with your photo."
+  },
+  {
+    "id": 21,
+    "name": "Holiday Card Set (25)",
+    "category": "cards",
+    "base_price": 29.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 22,
+    "seasonal_peak": "christmas",
+    "description": "Christmas/holiday photo cards with red envelopes."
+  },
+  {
+    "id": 22,
+    "name": "Invitation Cards (50)",
+    "category": "cards",
+    "base_price": 39.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 24,
+    "seasonal_peak": "christmas",
+    "description": "Custom invitation cards for any occasion."
+  },
+  {
+    "id": 23,
+    "name": "Wall Calendar 12x12",
+    "category": "calendars",
+    "base_price": 24.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 21,
+    "seasonal_peak": "christmas",
+    "description": "12-month wall calendar with your photos."
+  },
+  {
+    "id": 24,
+    "name": "Desk Calendar 6x4",
+    "category": "calendars",
+    "base_price": 14.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 23,
+    "seasonal_peak": "christmas",
+    "description": "Flip desk calendar with monthly photos."
+  },
+  {
+    "id": 25,
+    "name": "Poster Calendar 18x24",
+    "category": "calendars",
+    "base_price": 19.99,
+    "avg_margin": 0.62,
+    "bestseller_rank": 25,
+    "seasonal_peak": "christmas",
+    "description": "Single-sheet poster calendar with large photo."
+  },
+  {
+    "id": 26,
+    "name": "Photo Puzzle 500pc",
+    "category": "gifts",
+    "base_price": 29.99,
+    "avg_margin": 0.65,
+    "bestseller_rank": 26,
+    "seasonal_peak": "christmas",
+    "description": "500-piece jigsaw puzzle made from your photo."
+  },
+  {
+    "id": 27,
+    "name": "Photo Keychain",
+    "category": "gifts",
+    "base_price": 9.99,
+    "avg_margin": 0.55,
+    "bestseller_rank": 27,
+    "seasonal_peak": "valentines",
+    "description": "Custom metal keychain with your photo."
+  },
+  {
+    "id": 28,
+    "name": "Photo Phone Case",
+    "category": "gifts",
+    "base_price": 19.99,
+    "avg_margin": 0.6,
+    "bestseller_rank": 28,
+    "seasonal_peak": "christmas",
+    "description": "Custom phone case with your photo for iPhone/Samsung."
+  },
+  {
+    "id": 29,
+    "name": "Photo Coaster Set (4)",
+    "category": "gifts",
+    "base_price": 24.99,
+    "avg_margin": 0.62,
+    "bestseller_rank": 29,
+    "seasonal_peak": "christmas",
+    "description": "Set of 4 ceramic coasters with photos."
+  },
+  {
+    "id": 30,
+    "name": "Photo Ornament",
+    "category": "gifts",
+    "base_price": 12.99,
+    "avg_margin": 0.58,
+    "bestseller_rank": 30,
+    "seasonal_peak": "christmas",
+    "description": "Custom Christmas ornament with your photo."
+  }
+]

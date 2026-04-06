@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "platform": "google",
+    "campaign_name": "US_Search_PhotoBooks_Brand",
+    "type": "search",
+    "status": "active",
+    "daily_budget": 500.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "brand_searchers"
+  },
+  {
+    "id": 2,
+    "platform": "google",
+    "campaign_name": "US_Shopping_AllProducts",
+    "type": "shopping",
+    "status": "active",
+    "daily_budget": 1200.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "shopping_intenders"
+  },
+  {
+    "id": 3,
+    "platform": "google",
+    "campaign_name": "US_Search_Blankets_Generic",
+    "type": "search",
+    "status": "active",
+    "daily_budget": 400.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "blanket_gift_searchers"
+  },
+  {
+    "id": 4,
+    "platform": "google",
+    "campaign_name": "US_Display_Retargeting",
+    "type": "display",
+    "status": "active",
+    "daily_budget": 300.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "site_visitors_30d"
+  },
+  {
+    "id": 5,
+    "platform": "google",
+    "campaign_name": "UK_Shopping_AllProducts",
+    "type": "shopping",
+    "status": "active",
+    "daily_budget": 600.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "uk_shoppers"
+  },
+  {
+    "id": 6,
+    "platform": "meta",
+    "campaign_name": "US_Prospecting_Blankets",
+    "type": "prospecting",
+    "status": "active",
+    "daily_budget": 800.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "lookalike_purchasers_1pct"
+  },
+  {
+    "id": 7,
+    "platform": "meta",
+    "campaign_name": "US_Retargeting_CartAbandoners",
+    "type": "retarget",
+    "status": "active",
+    "daily_budget": 300.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "cart_abandon_7d"
+  },
+  {
+    "id": 8,
+    "platform": "meta",
+    "campaign_name": "US_Prospecting_PhotoBooks",
+    "type": "prospecting",
+    "status": "active",
+    "daily_budget": 600.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "interest_photography"
+  },
+  {
+    "id": 9,
+    "platform": "meta",
+    "campaign_name": "UK_Mothers_Day_Push",
+    "type": "seasonal",
+    "status": "ended",
+    "daily_budget": 1500.0,
+    "start_date": "2025-04-05",
+    "end_date": "2025-06-04",
+    "target_audience": "women_25_54_uk"
+  },
+  {
+    "id": 10,
+    "platform": "meta",
+    "campaign_name": "US_Holiday_Gift_Guide",
+    "type": "seasonal",
+    "status": "active",
+    "daily_budget": 2000.0,
+    "start_date": "2025-10-22",
+    "end_date": null,
+    "target_audience": "gift_buyers_holiday"
+  },
+  {
+    "id": 11,
+    "platform": "meta",
+    "campaign_name": "US_Retargeting_Viewers",
+    "type": "retarget",
+    "status": "active",
+    "daily_budget": 250.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "product_viewers_14d"
+  },
+  {
+    "id": 12,
+    "platform": "email",
+    "campaign_name": "Welcome_Series_Flow",
+    "type": "automation",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "new_subscribers"
+  },
+  {
+    "id": 13,
+    "platform": "email",
+    "campaign_name": "Abandoned_Cart_Recovery",
+    "type": "automation",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "cart_abandoners"
+  },
+  {
+    "id": 14,
+    "platform": "email",
+    "campaign_name": "Post_Purchase_CrossSell",
+    "type": "automation",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "recent_buyers"
+  },
+  {
+    "id": 15,
+    "platform": "email",
+    "campaign_name": "Win_Back_Lapsed",
+    "type": "automation",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "lapsed_90d"
+  },
+  {
+    "id": 16,
+    "platform": "affiliate",
+    "campaign_name": "ShareASale_US_General",
+    "type": "affiliate",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "affiliate_audiences"
+  },
+  {
+    "id": 17,
+    "platform": "affiliate",
+    "campaign_name": "Influencer_Instagram",
+    "type": "influencer",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "influencer_followers"
+  },
+  {
+    "id": 18,
+    "platform": "affiliate",
+    "campaign_name": "CouponSites_US",
+    "type": "affiliate",
+    "status": "paused",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "coupon_seekers"
+  },
+  {
+    "id": 19,
+    "platform": "direct",
+    "campaign_name": "Organic_Search_Traffic",
+    "type": "organic",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "organic_visitors"
+  },
+  {
+    "id": 20,
+    "platform": "direct",
+    "campaign_name": "Direct_Type_In_Traffic",
+    "type": "direct",
+    "status": "active",
+    "daily_budget": 0.0,
+    "start_date": "2025-04-05",
+    "end_date": null,
+    "target_audience": "direct_visitors"
+  }
+]

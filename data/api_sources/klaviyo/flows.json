@@ -1,0 +1,178 @@
+[
+  {
+    "id": "FL-001",
+    "name": "Welcome Series",
+    "trigger": "list_subscribe",
+    "status": "live",
+    "emails": 5,
+    "sms": 1,
+    "metrics": {
+      "total_recipients": 29394,
+      "total_sent": 146970,
+      "total_delivered": 141803,
+      "total_opened": 84801,
+      "total_clicked": 5681,
+      "total_conversions": 2039,
+      "open_rate": 57.7,
+      "click_rate": 3.87,
+      "conversion_rate": 6.94,
+      "revenue": 86719.53,
+      "revenue_per_recipient": 2.95,
+      "unsubscribe_rate": 0.35
+    }
+  },
+  {
+    "id": "FL-002",
+    "name": "Abandoned Cart",
+    "trigger": "checkout_started",
+    "status": "live",
+    "emails": 3,
+    "sms": 1,
+    "metrics": {
+      "total_recipients": 68156,
+      "total_sent": 204468,
+      "total_delivered": 198268,
+      "total_opened": 97680,
+      "total_clicked": 7549,
+      "total_conversions": 8359,
+      "open_rate": 47.77,
+      "click_rate": 3.69,
+      "conversion_rate": 12.26,
+      "revenue": 86564.83,
+      "revenue_per_recipient": 1.27,
+      "unsubscribe_rate": 0.37
+    }
+  },
+  {
+    "id": "FL-003",
+    "name": "Post Purchase",
+    "trigger": "order_placed",
+    "status": "live",
+    "emails": 4,
+    "sms": 0,
+    "metrics": {
+      "total_recipients": 67656,
+      "total_sent": 270624,
+      "total_delivered": 266940,
+      "total_opened": 79938,
+      "total_clicked": 16739,
+      "total_conversions": 3681,
+      "open_rate": 29.54,
+      "click_rate": 6.19,
+      "conversion_rate": 5.44,
+      "revenue": 132720.42,
+      "revenue_per_recipient": 1.96,
+      "unsubscribe_rate": 0.37
+    }
+  },
+  {
+    "id": "FL-004",
+    "name": "Win-Back",
+    "trigger": "inactive_90_days",
+    "status": "live",
+    "emails": 3,
+    "sms": 1,
+    "metrics": {
+      "total_recipients": 15215,
+      "total_sent": 45645,
+      "total_delivered": 44796,
+      "total_opened": 12485,
+      "total_clicked": 2054,
+      "total_conversions": 805,
+      "open_rate": 27.35,
+      "click_rate": 4.5,
+      "conversion_rate": 5.29,
+      "revenue": 9396.86,
+      "revenue_per_recipient": 0.62,
+      "unsubscribe_rate": 0.1
+    }
+  },
+  {
+    "id": "FL-005",
+    "name": "Browse Abandonment",
+    "trigger": "viewed_product",
+    "status": "live",
+    "emails": 2,
+    "sms": 0,
+    "metrics": {
+      "total_recipients": 50468,
+      "total_sent": 100936,
+      "total_delivered": 99762,
+      "total_opened": 34627,
+      "total_clicked": 7535,
+      "total_conversions": 1598,
+      "open_rate": 34.31,
+      "click_rate": 7.47,
+      "conversion_rate": 3.17,
+      "revenue": 164333.22,
+      "revenue_per_recipient": 3.26,
+      "unsubscribe_rate": 0.32
+    }
+  },
+  {
+    "id": "FL-006",
+    "name": "Birthday",
+    "trigger": "birthday_property",
+    "status": "live",
+    "emails": 1,
+    "sms": 1,
+    "metrics": {
+      "total_recipients": 27444,
+      "total_sent": 27444,
+      "total_delivered": 26480,
+      "total_opened": 7842,
+      "total_clicked": 2112,
+      "total_conversions": 915,
+      "open_rate": 28.58,
+      "click_rate": 7.7,
+      "conversion_rate": 3.34,
+      "revenue": 74655.11,
+      "revenue_per_recipient": 2.72,
+      "unsubscribe_rate": 0.18
+    }
+  },
+  {
+    "id": "FL-007",
+    "name": "VIP Rewards",
+    "trigger": "total_spent_over_200",
+    "status": "live",
+    "emails": 3,
+    "sms": 0,
+    "metrics": {
+      "total_recipients": 21316,
+      "total_sent": 63948,
+      "total_delivered": 63202,
+      "total_opened": 24296,
+      "total_clicked": 4578,
+      "total_conversions": 1228,
+      "open_rate": 37.99,
+      "click_rate": 7.16,
+      "conversion_rate": 5.76,
+      "revenue": 49353.78,
+      "revenue_per_recipient": 2.32,
+      "unsubscribe_rate": 0.23
+    }
+  },
+  {
+    "id": "FL-008",
+    "name": "Re-Engagement",
+    "trigger": "inactive_180_days",
+    "status": "live",
+    "emails": 4,
+    "sms": 1,
+    "metrics": {
+      "total_recipients": 78939,
+      "total_sent": 315756,
+      "total_delivered": 309186,
+      "total_opened": 98269,
+      "total_clicked": 24723,
+      "total_conversions": 1024,
+      "open_rate": 31.12,
+      "click_rate": 7.83,
+      "conversion_rate": 1.3,
+      "revenue": 364559.37,
+      "revenue_per_recipient": 4.62,
+      "unsubscribe_rate": 0.28
+    }
+  }
+]

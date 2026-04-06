@@ -1,0 +1,142 @@
+{
+  "name": "Marketing Agent Health Monitor",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{"field": "hours", "hoursInterval": 1}]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Every Hour",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/agents/chat",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {"name": "message", "value": "Check all campaigns for performance issues, anomalies, and budget waste. Provide a summary."}
+          ]
+        },
+        "options": {}
+      },
+      "id": "campaign-health-check",
+      "name": "Campaign Health Check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.response }}",
+              "operation": "contains",
+              "value2": "CRITICAL"
+            }
+          ]
+        }
+      },
+      "id": "check-critical",
+      "name": "Is Critical?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [660, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/agents/chat",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {"name": "message", "value": "Based on current performance issues, how should we reallocate our budget to maximize ROAS?"}
+          ]
+        },
+        "options": {}
+      },
+      "id": "budget-reallocation",
+      "name": "Get Budget Advice",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [880, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/api/agents/chat",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [{"name": "Content-Type", "value": "application/json"}]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {"name": "message", "value": "What is the conversion funnel looking like? Any drop-off points we should address?"}
+          ]
+        },
+        "options": {}
+      },
+      "id": "funnel-check",
+      "name": "Funnel Analysis",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [880, 400]
+    },
+    {
+      "parameters": {
+        "functionCode": "const healthResponse = $('Campaign Health Check').first().json.response;\nconst agent = $('Campaign Health Check').first().json.agent_used;\nconst tools = $('Campaign Health Check').first().json.tools_called;\n\nreturn [{\n  json: {\n    timestamp: new Date().toISOString(),\n    agent: agent,\n    tools_called: tools,\n    summary: healthResponse.substring(0, 500),\n    status: healthResponse.includes('CRITICAL') ? 'critical' : 'healthy'\n  }\n}];"
+      },
+      "id": "log-results",
+      "name": "Log Results",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 300]
+    }
+  ],
+  "connections": {
+    "Every Hour": {
+      "main": [
+        [{"node": "Campaign Health Check", "type": "main", "index": 0}]
+      ]
+    },
+    "Campaign Health Check": {
+      "main": [
+        [{"node": "Is Critical?", "type": "main", "index": 0}]
+      ]
+    },
+    "Is Critical?": {
+      "main": [
+        [{"node": "Get Budget Advice", "type": "main", "index": 0}],
+        [{"node": "Funnel Analysis", "type": "main", "index": 0}]
+      ]
+    },
+    "Get Budget Advice": {
+      "main": [
+        [{"node": "Log Results", "type": "main", "index": 0}]
+      ]
+    },
+    "Funnel Analysis": {
+      "main": [
+        [{"node": "Log Results", "type": "main", "index": 0}]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

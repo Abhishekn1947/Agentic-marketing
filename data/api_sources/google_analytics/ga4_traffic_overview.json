@@ -1,0 +1,7202 @@
+[
+  {
+    "date": "2026-01-01",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 707,
+    "totalUsers": 569,
+    "screenPageViews": 1808,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 181.81
+  },
+  {
+    "date": "2026-01-01",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2105,
+    "totalUsers": 1615,
+    "screenPageViews": 6430,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 99.35
+  },
+  {
+    "date": "2026-01-01",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 583,
+    "totalUsers": 440,
+    "screenPageViews": 1455,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 158.09
+  },
+  {
+    "date": "2026-01-01",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 258,
+    "totalUsers": 223,
+    "screenPageViews": 1038,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 205.05
+  },
+  {
+    "date": "2026-01-01",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 157,
+    "totalUsers": 128,
+    "screenPageViews": 375,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 120.59
+  },
+  {
+    "date": "2026-01-01",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 365,
+    "totalUsers": 280,
+    "screenPageViews": 1503,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 205.28
+  },
+  {
+    "date": "2026-01-01",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1192,
+    "totalUsers": 1021,
+    "screenPageViews": 5283,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 159.37
+  },
+  {
+    "date": "2026-01-01",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 123,
+    "totalUsers": 107,
+    "screenPageViews": 510,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 186.82
+  },
+  {
+    "date": "2026-01-02",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 651,
+    "totalUsers": 525,
+    "screenPageViews": 1431,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 78.18
+  },
+  {
+    "date": "2026-01-02",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1387,
+    "totalUsers": 1216,
+    "screenPageViews": 4039,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 97.71
+  },
+  {
+    "date": "2026-01-02",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 441,
+    "totalUsers": 413,
+    "screenPageViews": 1596,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 90.8
+  },
+  {
+    "date": "2026-01-02",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 265,
+    "totalUsers": 207,
+    "screenPageViews": 781,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 175.2
+  },
+  {
+    "date": "2026-01-02",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 124,
+    "totalUsers": 109,
+    "screenPageViews": 509,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 101.23
+  },
+  {
+    "date": "2026-01-02",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 297,
+    "totalUsers": 241,
+    "screenPageViews": 792,
+    "bounceRate": 0.37,
+    "averageSessionDuration": 229.72
+  },
+  {
+    "date": "2026-01-02",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1051,
+    "totalUsers": 854,
+    "screenPageViews": 3824,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 224.62
+  },
+  {
+    "date": "2026-01-02",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 89,
+    "totalUsers": 71,
+    "screenPageViews": 232,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 107.29
+  },
+  {
+    "date": "2026-01-03",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 997,
+    "totalUsers": 827,
+    "screenPageViews": 2540,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 151.71
+  },
+  {
+    "date": "2026-01-03",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1499,
+    "totalUsers": 1138,
+    "screenPageViews": 3408,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 202.57
+  },
+  {
+    "date": "2026-01-03",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 555,
+    "totalUsers": 423,
+    "screenPageViews": 1639,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 155.24
+  },
+  {
+    "date": "2026-01-03",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 340,
+    "totalUsers": 313,
+    "screenPageViews": 689,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 182.71
+  },
+  {
+    "date": "2026-01-03",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 145,
+    "totalUsers": 116,
+    "screenPageViews": 522,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 138.26
+  },
+  {
+    "date": "2026-01-03",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 422,
+    "totalUsers": 397,
+    "screenPageViews": 1768,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 150.11
+  },
+  {
+    "date": "2026-01-03",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 937,
+    "totalUsers": 873,
+    "screenPageViews": 3913,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 175.01
+  },
+  {
+    "date": "2026-01-03",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 112,
+    "totalUsers": 87,
+    "screenPageViews": 437,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 200.15
+  },
+  {
+    "date": "2026-01-04",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 678,
+    "totalUsers": 552,
+    "screenPageViews": 1389,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 218.17
+  },
+  {
+    "date": "2026-01-04",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1999,
+    "totalUsers": 1622,
+    "screenPageViews": 4287,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 230.45
+  },
+  {
+    "date": "2026-01-04",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 471,
+    "totalUsers": 399,
+    "screenPageViews": 1023,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 197.85
+  },
+  {
+    "date": "2026-01-04",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 240,
+    "totalUsers": 202,
+    "screenPageViews": 809,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 217.04
+  },
+  {
+    "date": "2026-01-04",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 136,
+    "totalUsers": 107,
+    "screenPageViews": 455,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 96.21
+  },
+  {
+    "date": "2026-01-04",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 391,
+    "totalUsers": 371,
+    "screenPageViews": 1417,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 153.16
+  },
+  {
+    "date": "2026-01-04",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 898,
+    "totalUsers": 713,
+    "screenPageViews": 2555,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 101.42
+  },
+  {
+    "date": "2026-01-04",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 94,
+    "totalUsers": 71,
+    "screenPageViews": 336,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 222.98
+  },
+  {
+    "date": "2026-01-05",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 767,
+    "totalUsers": 611,
+    "screenPageViews": 2816,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 83.82
+  },
+  {
+    "date": "2026-01-05",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2266,
+    "totalUsers": 1958,
+    "screenPageViews": 7209,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 205.35
+  },
+  {
+    "date": "2026-01-05",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 541,
+    "totalUsers": 416,
+    "screenPageViews": 1664,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 144.06
+  },
+  {
+    "date": "2026-01-05",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 337,
+    "totalUsers": 298,
+    "screenPageViews": 1503,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 132.47
+  },
+  {
+    "date": "2026-01-05",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 144,
+    "totalUsers": 132,
+    "screenPageViews": 377,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 140.75
+  },
+  {
+    "date": "2026-01-05",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 448,
+    "totalUsers": 360,
+    "screenPageViews": 1175,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 139.76
+  },
+  {
+    "date": "2026-01-05",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1325,
+    "totalUsers": 1139,
+    "screenPageViews": 2817,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 210.48
+  },
+  {
+    "date": "2026-01-05",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 137,
+    "totalUsers": 128,
+    "screenPageViews": 564,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 147.42
+  },
+  {
+    "date": "2026-01-06",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 740,
+    "totalUsers": 563,
+    "screenPageViews": 2181,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 107.74
+  },
+  {
+    "date": "2026-01-06",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1789,
+    "totalUsers": 1504,
+    "screenPageViews": 5469,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 239.18
+  },
+  {
+    "date": "2026-01-06",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 525,
+    "totalUsers": 469,
+    "screenPageViews": 1253,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 234.37
+  },
+  {
+    "date": "2026-01-06",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 265,
+    "totalUsers": 227,
+    "screenPageViews": 1025,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 165.15
+  },
+  {
+    "date": "2026-01-06",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 128,
+    "totalUsers": 117,
+    "screenPageViews": 306,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 74.42
+  },
+  {
+    "date": "2026-01-06",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 337,
+    "totalUsers": 292,
+    "screenPageViews": 1242,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 81.58
+  },
+  {
+    "date": "2026-01-06",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1114,
+    "totalUsers": 890,
+    "screenPageViews": 3883,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 135.46
+  },
+  {
+    "date": "2026-01-06",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 99,
+    "totalUsers": 84,
+    "screenPageViews": 429,
+    "bounceRate": 0.37,
+    "averageSessionDuration": 188.91
+  },
+  {
+    "date": "2026-01-07",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 744,
+    "totalUsers": 657,
+    "screenPageViews": 2045,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 195.34
+  },
+  {
+    "date": "2026-01-07",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1342,
+    "totalUsers": 1129,
+    "screenPageViews": 6033,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 73.19
+  },
+  {
+    "date": "2026-01-07",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 458,
+    "totalUsers": 367,
+    "screenPageViews": 1984,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 218.27
+  },
+  {
+    "date": "2026-01-07",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 245,
+    "totalUsers": 191,
+    "screenPageViews": 1000,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 170.1
+  },
+  {
+    "date": "2026-01-07",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 154,
+    "totalUsers": 135,
+    "screenPageViews": 311,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 113.89
+  },
+  {
+    "date": "2026-01-07",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 414,
+    "totalUsers": 388,
+    "screenPageViews": 966,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 79.27
+  },
+  {
+    "date": "2026-01-07",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 992,
+    "totalUsers": 798,
+    "screenPageViews": 3483,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 96.65
+  },
+  {
+    "date": "2026-01-07",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 102,
+    "totalUsers": 81,
+    "screenPageViews": 328,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 212.3
+  },
+  {
+    "date": "2026-01-08",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 719,
+    "totalUsers": 579,
+    "screenPageViews": 1444,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 174.68
+  },
+  {
+    "date": "2026-01-08",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1398,
+    "totalUsers": 1255,
+    "screenPageViews": 4724,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 61.74
+  },
+  {
+    "date": "2026-01-08",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 410,
+    "totalUsers": 379,
+    "screenPageViews": 1746,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 210.23
+  },
+  {
+    "date": "2026-01-08",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 255,
+    "totalUsers": 198,
+    "screenPageViews": 591,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 221.82
+  },
+  {
+    "date": "2026-01-08",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 138,
+    "totalUsers": 127,
+    "screenPageViews": 586,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 104.92
+  },
+  {
+    "date": "2026-01-08",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 312,
+    "totalUsers": 282,
+    "screenPageViews": 1313,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 171.72
+  },
+  {
+    "date": "2026-01-08",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 799,
+    "totalUsers": 747,
+    "screenPageViews": 3325,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 205.94
+  },
+  {
+    "date": "2026-01-08",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 106,
+    "totalUsers": 80,
+    "screenPageViews": 407,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 227.55
+  },
+  {
+    "date": "2026-01-09",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1045,
+    "totalUsers": 953,
+    "screenPageViews": 2787,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 79.46
+  },
+  {
+    "date": "2026-01-09",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2184,
+    "totalUsers": 2013,
+    "screenPageViews": 5582,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 142.85
+  },
+  {
+    "date": "2026-01-09",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 560,
+    "totalUsers": 509,
+    "screenPageViews": 1438,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 94.76
+  },
+  {
+    "date": "2026-01-09",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 283,
+    "totalUsers": 261,
+    "screenPageViews": 1250,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 175.47
+  },
+  {
+    "date": "2026-01-09",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 145,
+    "totalUsers": 137,
+    "screenPageViews": 484,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 80.76
+  },
+  {
+    "date": "2026-01-09",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 542,
+    "totalUsers": 425,
+    "screenPageViews": 2388,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 79.51
+  },
+  {
+    "date": "2026-01-09",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1110,
+    "totalUsers": 994,
+    "screenPageViews": 3090,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 152.06
+  },
+  {
+    "date": "2026-01-09",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 108,
+    "totalUsers": 93,
+    "screenPageViews": 284,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 60.3
+  },
+  {
+    "date": "2026-01-10",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 956,
+    "totalUsers": 854,
+    "screenPageViews": 3685,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 125.56
+  },
+  {
+    "date": "2026-01-10",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1625,
+    "totalUsers": 1434,
+    "screenPageViews": 4591,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 212.64
+  },
+  {
+    "date": "2026-01-10",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 683,
+    "totalUsers": 553,
+    "screenPageViews": 1894,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 132.43
+  },
+  {
+    "date": "2026-01-10",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 288,
+    "totalUsers": 223,
+    "screenPageViews": 878,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 181.92
+  },
+  {
+    "date": "2026-01-10",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 182,
+    "totalUsers": 158,
+    "screenPageViews": 500,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 60.07
+  },
+  {
+    "date": "2026-01-10",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 430,
+    "totalUsers": 359,
+    "screenPageViews": 1483,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 143.7
+  },
+  {
+    "date": "2026-01-10",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1150,
+    "totalUsers": 911,
+    "screenPageViews": 3660,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 203.28
+  },
+  {
+    "date": "2026-01-10",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 102,
+    "totalUsers": 78,
+    "screenPageViews": 335,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 120.33
+  },
+  {
+    "date": "2026-01-11",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1008,
+    "totalUsers": 891,
+    "screenPageViews": 2582,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 64.4
+  },
+  {
+    "date": "2026-01-11",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1714,
+    "totalUsers": 1448,
+    "screenPageViews": 7069,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 134.6
+  },
+  {
+    "date": "2026-01-11",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 642,
+    "totalUsers": 506,
+    "screenPageViews": 2401,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 103.92
+  },
+  {
+    "date": "2026-01-11",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 324,
+    "totalUsers": 243,
+    "screenPageViews": 1256,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 79.19
+  },
+  {
+    "date": "2026-01-11",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 148,
+    "totalUsers": 116,
+    "screenPageViews": 650,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 69.04
+  },
+  {
+    "date": "2026-01-11",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 412,
+    "totalUsers": 378,
+    "screenPageViews": 1294,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 180.16
+  },
+  {
+    "date": "2026-01-11",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1369,
+    "totalUsers": 1189,
+    "screenPageViews": 5989,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 170.28
+  },
+  {
+    "date": "2026-01-11",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 124,
+    "totalUsers": 105,
+    "screenPageViews": 505,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 221.5
+  },
+  {
+    "date": "2026-01-12",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 889,
+    "totalUsers": 712,
+    "screenPageViews": 2327,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 197.85
+  },
+  {
+    "date": "2026-01-12",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1887,
+    "totalUsers": 1651,
+    "screenPageViews": 5069,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 111.43
+  },
+  {
+    "date": "2026-01-12",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 544,
+    "totalUsers": 442,
+    "screenPageViews": 1822,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 101.63
+  },
+  {
+    "date": "2026-01-12",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 322,
+    "totalUsers": 286,
+    "screenPageViews": 695,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 157.67
+  },
+  {
+    "date": "2026-01-12",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 144,
+    "totalUsers": 113,
+    "screenPageViews": 439,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 165.13
+  },
+  {
+    "date": "2026-01-12",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 484,
+    "totalUsers": 445,
+    "screenPageViews": 1894,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 61.06
+  },
+  {
+    "date": "2026-01-12",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1056,
+    "totalUsers": 951,
+    "screenPageViews": 4365,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 135.42
+  },
+  {
+    "date": "2026-01-12",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 123,
+    "totalUsers": 105,
+    "screenPageViews": 431,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 99.5
+  },
+  {
+    "date": "2026-01-13",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 669,
+    "totalUsers": 546,
+    "screenPageViews": 2473,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 89.71
+  },
+  {
+    "date": "2026-01-13",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1695,
+    "totalUsers": 1314,
+    "screenPageViews": 6026,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 130.92
+  },
+  {
+    "date": "2026-01-13",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 563,
+    "totalUsers": 425,
+    "screenPageViews": 2030,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 143.11
+  },
+  {
+    "date": "2026-01-13",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 225,
+    "totalUsers": 185,
+    "screenPageViews": 569,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 197.02
+  },
+  {
+    "date": "2026-01-13",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 130,
+    "totalUsers": 117,
+    "screenPageViews": 530,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 74.74
+  },
+  {
+    "date": "2026-01-13",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 333,
+    "totalUsers": 285,
+    "screenPageViews": 1498,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 177.03
+  },
+  {
+    "date": "2026-01-13",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1146,
+    "totalUsers": 1008,
+    "screenPageViews": 4452,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 95.88
+  },
+  {
+    "date": "2026-01-13",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 83,
+    "totalUsers": 64,
+    "screenPageViews": 192,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 161.51
+  },
+  {
+    "date": "2026-01-14",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 833,
+    "totalUsers": 752,
+    "screenPageViews": 2015,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 194.63
+  },
+  {
+    "date": "2026-01-14",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1360,
+    "totalUsers": 1242,
+    "screenPageViews": 6000,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 64.62
+  },
+  {
+    "date": "2026-01-14",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 476,
+    "totalUsers": 421,
+    "screenPageViews": 2092,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 188.7
+  },
+  {
+    "date": "2026-01-14",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 213,
+    "totalUsers": 189,
+    "screenPageViews": 760,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 199.05
+  },
+  {
+    "date": "2026-01-14",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 146,
+    "totalUsers": 127,
+    "screenPageViews": 336,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 200.87
+  },
+  {
+    "date": "2026-01-14",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 362,
+    "totalUsers": 302,
+    "screenPageViews": 1059,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 121.42
+  },
+  {
+    "date": "2026-01-14",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1100,
+    "totalUsers": 1005,
+    "screenPageViews": 2490,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 174.41
+  },
+  {
+    "date": "2026-01-14",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 109,
+    "totalUsers": 97,
+    "screenPageViews": 336,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 233.79
+  },
+  {
+    "date": "2026-01-15",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 881,
+    "totalUsers": 755,
+    "screenPageViews": 2826,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 191.58
+  },
+  {
+    "date": "2026-01-15",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1483,
+    "totalUsers": 1364,
+    "screenPageViews": 6045,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 218.69
+  },
+  {
+    "date": "2026-01-15",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 469,
+    "totalUsers": 395,
+    "screenPageViews": 1653,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 65.17
+  },
+  {
+    "date": "2026-01-15",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 298,
+    "totalUsers": 234,
+    "screenPageViews": 754,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 121.26
+  },
+  {
+    "date": "2026-01-15",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 150,
+    "totalUsers": 133,
+    "screenPageViews": 403,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 230.65
+  },
+  {
+    "date": "2026-01-15",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 327,
+    "totalUsers": 292,
+    "screenPageViews": 1053,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 184.31
+  },
+  {
+    "date": "2026-01-15",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1038,
+    "totalUsers": 880,
+    "screenPageViews": 4133,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 99.89
+  },
+  {
+    "date": "2026-01-15",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 105,
+    "totalUsers": 85,
+    "screenPageViews": 362,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 155.57
+  },
+  {
+    "date": "2026-01-16",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 902,
+    "totalUsers": 736,
+    "screenPageViews": 3388,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 105.25
+  },
+  {
+    "date": "2026-01-16",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1452,
+    "totalUsers": 1144,
+    "screenPageViews": 3337,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 197.19
+  },
+  {
+    "date": "2026-01-16",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 479,
+    "totalUsers": 379,
+    "screenPageViews": 1537,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 235.79
+  },
+  {
+    "date": "2026-01-16",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 276,
+    "totalUsers": 222,
+    "screenPageViews": 621,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 100.95
+  },
+  {
+    "date": "2026-01-16",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 119,
+    "totalUsers": 89,
+    "screenPageViews": 396,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 235.37
+  },
+  {
+    "date": "2026-01-16",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 419,
+    "totalUsers": 372,
+    "screenPageViews": 970,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 148.36
+  },
+  {
+    "date": "2026-01-16",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1180,
+    "totalUsers": 1020,
+    "screenPageViews": 3744,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 93.19
+  },
+  {
+    "date": "2026-01-16",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 84,
+    "totalUsers": 78,
+    "screenPageViews": 268,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 132.13
+  },
+  {
+    "date": "2026-01-17",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 775,
+    "totalUsers": 589,
+    "screenPageViews": 1839,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 114.69
+  },
+  {
+    "date": "2026-01-17",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1840,
+    "totalUsers": 1423,
+    "screenPageViews": 7196,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 202.33
+  },
+  {
+    "date": "2026-01-17",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 437,
+    "totalUsers": 373,
+    "screenPageViews": 1366,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 214.83
+  },
+  {
+    "date": "2026-01-17",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 294,
+    "totalUsers": 238,
+    "screenPageViews": 1044,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 193.22
+  },
+  {
+    "date": "2026-01-17",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 144,
+    "totalUsers": 113,
+    "screenPageViews": 363,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 88.27
+  },
+  {
+    "date": "2026-01-17",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 320,
+    "totalUsers": 244,
+    "screenPageViews": 642,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 166.89
+  },
+  {
+    "date": "2026-01-17",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 845,
+    "totalUsers": 672,
+    "screenPageViews": 3183,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 141.73
+  },
+  {
+    "date": "2026-01-17",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 99,
+    "totalUsers": 92,
+    "screenPageViews": 392,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 179.01
+  },
+  {
+    "date": "2026-01-18",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 915,
+    "totalUsers": 785,
+    "screenPageViews": 3311,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 208.79
+  },
+  {
+    "date": "2026-01-18",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1629,
+    "totalUsers": 1275,
+    "screenPageViews": 4510,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 162.46
+  },
+  {
+    "date": "2026-01-18",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 576,
+    "totalUsers": 446,
+    "screenPageViews": 2143,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 229.68
+  },
+  {
+    "date": "2026-01-18",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 314,
+    "totalUsers": 266,
+    "screenPageViews": 691,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 137.77
+  },
+  {
+    "date": "2026-01-18",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 146,
+    "totalUsers": 116,
+    "screenPageViews": 325,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 210.47
+  },
+  {
+    "date": "2026-01-18",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 486,
+    "totalUsers": 456,
+    "screenPageViews": 2186,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 108.51
+  },
+  {
+    "date": "2026-01-18",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 963,
+    "totalUsers": 867,
+    "screenPageViews": 3058,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 224.89
+  },
+  {
+    "date": "2026-01-18",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 102,
+    "totalUsers": 88,
+    "screenPageViews": 365,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 76.42
+  },
+  {
+    "date": "2026-01-19",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 749,
+    "totalUsers": 662,
+    "screenPageViews": 3104,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 184.86
+  },
+  {
+    "date": "2026-01-19",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1532,
+    "totalUsers": 1438,
+    "screenPageViews": 6179,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 141.87
+  },
+  {
+    "date": "2026-01-19",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 495,
+    "totalUsers": 403,
+    "screenPageViews": 2190,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 152.63
+  },
+  {
+    "date": "2026-01-19",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 320,
+    "totalUsers": 282,
+    "screenPageViews": 1074,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 93.76
+  },
+  {
+    "date": "2026-01-19",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 126,
+    "totalUsers": 113,
+    "screenPageViews": 449,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 96.64
+  },
+  {
+    "date": "2026-01-19",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 409,
+    "totalUsers": 382,
+    "screenPageViews": 1265,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 81.86
+  },
+  {
+    "date": "2026-01-19",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1194,
+    "totalUsers": 1040,
+    "screenPageViews": 3102,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 159.15
+  },
+  {
+    "date": "2026-01-19",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 102,
+    "totalUsers": 78,
+    "screenPageViews": 457,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 143.06
+  },
+  {
+    "date": "2026-01-20",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 847,
+    "totalUsers": 719,
+    "screenPageViews": 3211,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 109.22
+  },
+  {
+    "date": "2026-01-20",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1767,
+    "totalUsers": 1671,
+    "screenPageViews": 4610,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 129.05
+  },
+  {
+    "date": "2026-01-20",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 582,
+    "totalUsers": 495,
+    "screenPageViews": 2443,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 109.72
+  },
+  {
+    "date": "2026-01-20",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 278,
+    "totalUsers": 231,
+    "screenPageViews": 1205,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 207.7
+  },
+  {
+    "date": "2026-01-20",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 113,
+    "totalUsers": 91,
+    "screenPageViews": 391,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 148.14
+  },
+  {
+    "date": "2026-01-20",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 321,
+    "totalUsers": 275,
+    "screenPageViews": 918,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 157.82
+  },
+  {
+    "date": "2026-01-20",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 918,
+    "totalUsers": 747,
+    "screenPageViews": 2268,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 162.92
+  },
+  {
+    "date": "2026-01-20",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 83,
+    "totalUsers": 75,
+    "screenPageViews": 175,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 186.94
+  },
+  {
+    "date": "2026-01-21",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 873,
+    "totalUsers": 770,
+    "screenPageViews": 3537,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 149.16
+  },
+  {
+    "date": "2026-01-21",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1552,
+    "totalUsers": 1319,
+    "screenPageViews": 5393,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 217.35
+  },
+  {
+    "date": "2026-01-21",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 595,
+    "totalUsers": 508,
+    "screenPageViews": 1869,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 133.8
+  },
+  {
+    "date": "2026-01-21",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 323,
+    "totalUsers": 252,
+    "screenPageViews": 1025,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 120.94
+  },
+  {
+    "date": "2026-01-21",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 164,
+    "totalUsers": 144,
+    "screenPageViews": 677,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 214.68
+  },
+  {
+    "date": "2026-01-21",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 435,
+    "totalUsers": 353,
+    "screenPageViews": 1651,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 217.03
+  },
+  {
+    "date": "2026-01-21",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 931,
+    "totalUsers": 710,
+    "screenPageViews": 3331,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 239.54
+  },
+  {
+    "date": "2026-01-21",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 125,
+    "totalUsers": 104,
+    "screenPageViews": 280,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 217.06
+  },
+  {
+    "date": "2026-01-22",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 890,
+    "totalUsers": 828,
+    "screenPageViews": 1882,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 112.81
+  },
+  {
+    "date": "2026-01-22",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1635,
+    "totalUsers": 1273,
+    "screenPageViews": 5441,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 202.65
+  },
+  {
+    "date": "2026-01-22",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 478,
+    "totalUsers": 366,
+    "screenPageViews": 1996,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 103.35
+  },
+  {
+    "date": "2026-01-22",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 320,
+    "totalUsers": 249,
+    "screenPageViews": 1008,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 105.96
+  },
+  {
+    "date": "2026-01-22",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 110,
+    "totalUsers": 100,
+    "screenPageViews": 467,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 88.44
+  },
+  {
+    "date": "2026-01-22",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 403,
+    "totalUsers": 330,
+    "screenPageViews": 1397,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 136.38
+  },
+  {
+    "date": "2026-01-22",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 929,
+    "totalUsers": 853,
+    "screenPageViews": 2320,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 146.98
+  },
+  {
+    "date": "2026-01-22",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 92,
+    "totalUsers": 79,
+    "screenPageViews": 316,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 113.14
+  },
+  {
+    "date": "2026-01-23",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1015,
+    "totalUsers": 816,
+    "screenPageViews": 3466,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 194.04
+  },
+  {
+    "date": "2026-01-23",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1630,
+    "totalUsers": 1420,
+    "screenPageViews": 5284,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 111.51
+  },
+  {
+    "date": "2026-01-23",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 712,
+    "totalUsers": 620,
+    "screenPageViews": 2051,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 171.76
+  },
+  {
+    "date": "2026-01-23",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 340,
+    "totalUsers": 304,
+    "screenPageViews": 1240,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 173.08
+  },
+  {
+    "date": "2026-01-23",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 184,
+    "totalUsers": 161,
+    "screenPageViews": 510,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 164.32
+  },
+  {
+    "date": "2026-01-23",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 521,
+    "totalUsers": 400,
+    "screenPageViews": 1426,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 91.62
+  },
+  {
+    "date": "2026-01-23",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1017,
+    "totalUsers": 872,
+    "screenPageViews": 4504,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 224.43
+  },
+  {
+    "date": "2026-01-23",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 135,
+    "totalUsers": 108,
+    "screenPageViews": 548,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 205.17
+  },
+  {
+    "date": "2026-01-24",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 841,
+    "totalUsers": 650,
+    "screenPageViews": 3706,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 233.97
+  },
+  {
+    "date": "2026-01-24",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2143,
+    "totalUsers": 1917,
+    "screenPageViews": 9536,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 204.83
+  },
+  {
+    "date": "2026-01-24",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 567,
+    "totalUsers": 514,
+    "screenPageViews": 1153,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 141.86
+  },
+  {
+    "date": "2026-01-24",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 320,
+    "totalUsers": 283,
+    "screenPageViews": 1107,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 229.25
+  },
+  {
+    "date": "2026-01-24",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 126,
+    "totalUsers": 100,
+    "screenPageViews": 259,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 161.05
+  },
+  {
+    "date": "2026-01-24",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 524,
+    "totalUsers": 416,
+    "screenPageViews": 1130,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 223.69
+  },
+  {
+    "date": "2026-01-24",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1035,
+    "totalUsers": 860,
+    "screenPageViews": 2431,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 114.79
+  },
+  {
+    "date": "2026-01-24",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 112,
+    "totalUsers": 86,
+    "screenPageViews": 472,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 141.66
+  },
+  {
+    "date": "2026-01-25",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 966,
+    "totalUsers": 907,
+    "screenPageViews": 2944,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 87.81
+  },
+  {
+    "date": "2026-01-25",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1772,
+    "totalUsers": 1364,
+    "screenPageViews": 5711,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 231.27
+  },
+  {
+    "date": "2026-01-25",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 477,
+    "totalUsers": 393,
+    "screenPageViews": 1482,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 213.98
+  },
+  {
+    "date": "2026-01-25",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 246,
+    "totalUsers": 218,
+    "screenPageViews": 826,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 124.56
+  },
+  {
+    "date": "2026-01-25",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 140,
+    "totalUsers": 110,
+    "screenPageViews": 322,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 141.85
+  },
+  {
+    "date": "2026-01-25",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 469,
+    "totalUsers": 411,
+    "screenPageViews": 1638,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 201.62
+  },
+  {
+    "date": "2026-01-25",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 988,
+    "totalUsers": 765,
+    "screenPageViews": 3370,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 197.73
+  },
+  {
+    "date": "2026-01-25",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 97,
+    "totalUsers": 76,
+    "screenPageViews": 404,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 86.56
+  },
+  {
+    "date": "2026-01-26",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 749,
+    "totalUsers": 690,
+    "screenPageViews": 1768,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 105.12
+  },
+  {
+    "date": "2026-01-26",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1696,
+    "totalUsers": 1496,
+    "screenPageViews": 3501,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 202.2
+  },
+  {
+    "date": "2026-01-26",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 558,
+    "totalUsers": 454,
+    "screenPageViews": 1359,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 193.51
+  },
+  {
+    "date": "2026-01-26",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 315,
+    "totalUsers": 283,
+    "screenPageViews": 1005,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 152.38
+  },
+  {
+    "date": "2026-01-26",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 131,
+    "totalUsers": 111,
+    "screenPageViews": 571,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 200.98
+  },
+  {
+    "date": "2026-01-26",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 536,
+    "totalUsers": 457,
+    "screenPageViews": 1685,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 70.95
+  },
+  {
+    "date": "2026-01-26",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1160,
+    "totalUsers": 963,
+    "screenPageViews": 4309,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 223.75
+  },
+  {
+    "date": "2026-01-26",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 97,
+    "totalUsers": 74,
+    "screenPageViews": 341,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 109.5
+  },
+  {
+    "date": "2026-01-27",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 888,
+    "totalUsers": 723,
+    "screenPageViews": 3984,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 141.67
+  },
+  {
+    "date": "2026-01-27",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1893,
+    "totalUsers": 1457,
+    "screenPageViews": 7107,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 177.16
+  },
+  {
+    "date": "2026-01-27",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 643,
+    "totalUsers": 574,
+    "screenPageViews": 1631,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 101.13
+  },
+  {
+    "date": "2026-01-27",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 271,
+    "totalUsers": 227,
+    "screenPageViews": 823,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 136.82
+  },
+  {
+    "date": "2026-01-27",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 154,
+    "totalUsers": 127,
+    "screenPageViews": 366,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 72.08
+  },
+  {
+    "date": "2026-01-27",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 493,
+    "totalUsers": 378,
+    "screenPageViews": 1105,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 206.12
+  },
+  {
+    "date": "2026-01-27",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1114,
+    "totalUsers": 966,
+    "screenPageViews": 3792,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 82.0
+  },
+  {
+    "date": "2026-01-27",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 102,
+    "totalUsers": 90,
+    "screenPageViews": 395,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 189.79
+  },
+  {
+    "date": "2026-01-28",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 990,
+    "totalUsers": 812,
+    "screenPageViews": 3410,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 178.21
+  },
+  {
+    "date": "2026-01-28",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1765,
+    "totalUsers": 1361,
+    "screenPageViews": 7260,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 197.27
+  },
+  {
+    "date": "2026-01-28",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 653,
+    "totalUsers": 595,
+    "screenPageViews": 2685,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 207.32
+  },
+  {
+    "date": "2026-01-28",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 331,
+    "totalUsers": 290,
+    "screenPageViews": 683,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 209.3
+  },
+  {
+    "date": "2026-01-28",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 143,
+    "totalUsers": 112,
+    "screenPageViews": 537,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 121.17
+  },
+  {
+    "date": "2026-01-28",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 382,
+    "totalUsers": 352,
+    "screenPageViews": 1304,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 85.54
+  },
+  {
+    "date": "2026-01-28",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1253,
+    "totalUsers": 947,
+    "screenPageViews": 4843,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 135.57
+  },
+  {
+    "date": "2026-01-28",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 111,
+    "totalUsers": 91,
+    "screenPageViews": 422,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 162.17
+  },
+  {
+    "date": "2026-01-29",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 607,
+    "totalUsers": 474,
+    "screenPageViews": 2151,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 108.98
+  },
+  {
+    "date": "2026-01-29",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1642,
+    "totalUsers": 1390,
+    "screenPageViews": 5098,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 195.89
+  },
+  {
+    "date": "2026-01-29",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 417,
+    "totalUsers": 348,
+    "screenPageViews": 1129,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 147.59
+  },
+  {
+    "date": "2026-01-29",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 263,
+    "totalUsers": 199,
+    "screenPageViews": 785,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 61.38
+  },
+  {
+    "date": "2026-01-29",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 113,
+    "totalUsers": 89,
+    "screenPageViews": 264,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 119.06
+  },
+  {
+    "date": "2026-01-29",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 297,
+    "totalUsers": 267,
+    "screenPageViews": 724,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 186.66
+  },
+  {
+    "date": "2026-01-29",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 925,
+    "totalUsers": 847,
+    "screenPageViews": 3714,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 215.12
+  },
+  {
+    "date": "2026-01-29",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 75,
+    "totalUsers": 56,
+    "screenPageViews": 322,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 163.64
+  },
+  {
+    "date": "2026-01-30",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 929,
+    "totalUsers": 774,
+    "screenPageViews": 2125,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 118.46
+  },
+  {
+    "date": "2026-01-30",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2002,
+    "totalUsers": 1748,
+    "screenPageViews": 8168,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 75.86
+  },
+  {
+    "date": "2026-01-30",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 650,
+    "totalUsers": 519,
+    "screenPageViews": 2256,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 131.24
+  },
+  {
+    "date": "2026-01-30",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 264,
+    "totalUsers": 215,
+    "screenPageViews": 747,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 151.89
+  },
+  {
+    "date": "2026-01-30",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 120,
+    "totalUsers": 102,
+    "screenPageViews": 511,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 190.93
+  },
+  {
+    "date": "2026-01-30",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 483,
+    "totalUsers": 440,
+    "screenPageViews": 1251,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 95.51
+  },
+  {
+    "date": "2026-01-30",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1115,
+    "totalUsers": 1005,
+    "screenPageViews": 4057,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 199.11
+  },
+  {
+    "date": "2026-01-30",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 106,
+    "totalUsers": 95,
+    "screenPageViews": 413,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 226.35
+  },
+  {
+    "date": "2026-01-31",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 901,
+    "totalUsers": 788,
+    "screenPageViews": 3748,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 87.17
+  },
+  {
+    "date": "2026-01-31",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1474,
+    "totalUsers": 1235,
+    "screenPageViews": 4063,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 70.11
+  },
+  {
+    "date": "2026-01-31",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 571,
+    "totalUsers": 463,
+    "screenPageViews": 1787,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 209.71
+  },
+  {
+    "date": "2026-01-31",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 236,
+    "totalUsers": 217,
+    "screenPageViews": 976,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 151.27
+  },
+  {
+    "date": "2026-01-31",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 140,
+    "totalUsers": 120,
+    "screenPageViews": 557,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 140.95
+  },
+  {
+    "date": "2026-01-31",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 480,
+    "totalUsers": 422,
+    "screenPageViews": 1345,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 87.15
+  },
+  {
+    "date": "2026-01-31",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 881,
+    "totalUsers": 678,
+    "screenPageViews": 3742,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 188.58
+  },
+  {
+    "date": "2026-01-31",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 107,
+    "totalUsers": 83,
+    "screenPageViews": 280,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 139.1
+  },
+  {
+    "date": "2026-02-01",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1933,
+    "totalUsers": 1593,
+    "screenPageViews": 5233,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 120.91
+  },
+  {
+    "date": "2026-02-01",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4847,
+    "totalUsers": 4400,
+    "screenPageViews": 17537,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 77.01
+  },
+  {
+    "date": "2026-02-01",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1599,
+    "totalUsers": 1290,
+    "screenPageViews": 6091,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 223.14
+  },
+  {
+    "date": "2026-02-01",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 857,
+    "totalUsers": 699,
+    "screenPageViews": 2962,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 122.97
+  },
+  {
+    "date": "2026-02-01",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 442,
+    "totalUsers": 393,
+    "screenPageViews": 1317,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 228.84
+  },
+  {
+    "date": "2026-02-01",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1034,
+    "totalUsers": 853,
+    "screenPageViews": 4114,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 180.62
+  },
+  {
+    "date": "2026-02-01",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3167,
+    "totalUsers": 2843,
+    "screenPageViews": 11760,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 176.28
+  },
+  {
+    "date": "2026-02-01",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 271,
+    "totalUsers": 222,
+    "screenPageViews": 787,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 98.55
+  },
+  {
+    "date": "2026-02-02",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2581,
+    "totalUsers": 2052,
+    "screenPageViews": 6049,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 212.0
+  },
+  {
+    "date": "2026-02-02",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4545,
+    "totalUsers": 4109,
+    "screenPageViews": 18579,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 66.79
+  },
+  {
+    "date": "2026-02-02",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1617,
+    "totalUsers": 1460,
+    "screenPageViews": 3763,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 89.2
+  },
+  {
+    "date": "2026-02-02",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 980,
+    "totalUsers": 886,
+    "screenPageViews": 3942,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 138.78
+  },
+  {
+    "date": "2026-02-02",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 417,
+    "totalUsers": 369,
+    "screenPageViews": 1081,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 111.29
+  },
+  {
+    "date": "2026-02-02",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1427,
+    "totalUsers": 1198,
+    "screenPageViews": 4759,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 205.55
+  },
+  {
+    "date": "2026-02-02",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3204,
+    "totalUsers": 2938,
+    "screenPageViews": 9354,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 237.2
+  },
+  {
+    "date": "2026-02-02",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 319,
+    "totalUsers": 257,
+    "screenPageViews": 942,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 233.93
+  },
+  {
+    "date": "2026-02-03",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2785,
+    "totalUsers": 2165,
+    "screenPageViews": 7310,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 217.34
+  },
+  {
+    "date": "2026-02-03",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 5292,
+    "totalUsers": 4077,
+    "screenPageViews": 21775,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 111.31
+  },
+  {
+    "date": "2026-02-03",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1831,
+    "totalUsers": 1473,
+    "screenPageViews": 7806,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 138.75
+  },
+  {
+    "date": "2026-02-03",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 976,
+    "totalUsers": 775,
+    "screenPageViews": 3052,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 64.8
+  },
+  {
+    "date": "2026-02-03",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 340,
+    "totalUsers": 289,
+    "screenPageViews": 880,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 127.48
+  },
+  {
+    "date": "2026-02-03",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1008,
+    "totalUsers": 943,
+    "screenPageViews": 4130,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 202.45
+  },
+  {
+    "date": "2026-02-03",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2657,
+    "totalUsers": 2145,
+    "screenPageViews": 10825,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 84.98
+  },
+  {
+    "date": "2026-02-03",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 336,
+    "totalUsers": 282,
+    "screenPageViews": 676,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 106.07
+  },
+  {
+    "date": "2026-02-04",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2550,
+    "totalUsers": 2283,
+    "screenPageViews": 8464,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 111.86
+  },
+  {
+    "date": "2026-02-04",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4796,
+    "totalUsers": 3642,
+    "screenPageViews": 14625,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 142.28
+  },
+  {
+    "date": "2026-02-04",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1408,
+    "totalUsers": 1310,
+    "screenPageViews": 4916,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 152.77
+  },
+  {
+    "date": "2026-02-04",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 747,
+    "totalUsers": 581,
+    "screenPageViews": 2295,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 103.3
+  },
+  {
+    "date": "2026-02-04",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 402,
+    "totalUsers": 354,
+    "screenPageViews": 890,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 72.18
+  },
+  {
+    "date": "2026-02-04",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1263,
+    "totalUsers": 1075,
+    "screenPageViews": 5646,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 130.28
+  },
+  {
+    "date": "2026-02-04",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3089,
+    "totalUsers": 2709,
+    "screenPageViews": 13754,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 62.92
+  },
+  {
+    "date": "2026-02-04",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 348,
+    "totalUsers": 284,
+    "screenPageViews": 1333,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 198.87
+  },
+  {
+    "date": "2026-02-05",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2255,
+    "totalUsers": 1711,
+    "screenPageViews": 7588,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 91.52
+  },
+  {
+    "date": "2026-02-05",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 5598,
+    "totalUsers": 4718,
+    "screenPageViews": 20927,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 206.07
+  },
+  {
+    "date": "2026-02-05",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1330,
+    "totalUsers": 1203,
+    "screenPageViews": 4181,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 67.89
+  },
+  {
+    "date": "2026-02-05",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 708,
+    "totalUsers": 536,
+    "screenPageViews": 3068,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 238.04
+  },
+  {
+    "date": "2026-02-05",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 409,
+    "totalUsers": 327,
+    "screenPageViews": 1588,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 124.26
+  },
+  {
+    "date": "2026-02-05",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1344,
+    "totalUsers": 1240,
+    "screenPageViews": 3803,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 126.24
+  },
+  {
+    "date": "2026-02-05",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3492,
+    "totalUsers": 3138,
+    "screenPageViews": 14794,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 235.27
+  },
+  {
+    "date": "2026-02-05",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 301,
+    "totalUsers": 255,
+    "screenPageViews": 1297,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 204.21
+  },
+  {
+    "date": "2026-02-06",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2004,
+    "totalUsers": 1744,
+    "screenPageViews": 8127,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 117.82
+  },
+  {
+    "date": "2026-02-06",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4178,
+    "totalUsers": 3685,
+    "screenPageViews": 11557,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 136.7
+  },
+  {
+    "date": "2026-02-06",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1729,
+    "totalUsers": 1418,
+    "screenPageViews": 3641,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 123.46
+  },
+  {
+    "date": "2026-02-06",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 963,
+    "totalUsers": 775,
+    "screenPageViews": 4285,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 73.51
+  },
+  {
+    "date": "2026-02-06",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 423,
+    "totalUsers": 347,
+    "screenPageViews": 1693,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 231.5
+  },
+  {
+    "date": "2026-02-06",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1033,
+    "totalUsers": 900,
+    "screenPageViews": 4083,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 72.1
+  },
+  {
+    "date": "2026-02-06",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3349,
+    "totalUsers": 2757,
+    "screenPageViews": 9903,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 168.92
+  },
+  {
+    "date": "2026-02-06",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 322,
+    "totalUsers": 302,
+    "screenPageViews": 943,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 163.31
+  },
+  {
+    "date": "2026-02-07",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2153,
+    "totalUsers": 1894,
+    "screenPageViews": 5649,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 192.42
+  },
+  {
+    "date": "2026-02-07",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4674,
+    "totalUsers": 3867,
+    "screenPageViews": 15911,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 106.85
+  },
+  {
+    "date": "2026-02-07",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1464,
+    "totalUsers": 1389,
+    "screenPageViews": 3973,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 148.42
+  },
+  {
+    "date": "2026-02-07",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 635,
+    "totalUsers": 584,
+    "screenPageViews": 1987,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 140.12
+  },
+  {
+    "date": "2026-02-07",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 312,
+    "totalUsers": 276,
+    "screenPageViews": 1283,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 122.54
+  },
+  {
+    "date": "2026-02-07",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 927,
+    "totalUsers": 795,
+    "screenPageViews": 3919,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 188.13
+  },
+  {
+    "date": "2026-02-07",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3285,
+    "totalUsers": 2882,
+    "screenPageViews": 13088,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 81.85
+  },
+  {
+    "date": "2026-02-07",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 247,
+    "totalUsers": 192,
+    "screenPageViews": 982,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 159.72
+  },
+  {
+    "date": "2026-02-08",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2366,
+    "totalUsers": 2035,
+    "screenPageViews": 8351,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 115.67
+  },
+  {
+    "date": "2026-02-08",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 5274,
+    "totalUsers": 4713,
+    "screenPageViews": 17479,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 208.2
+  },
+  {
+    "date": "2026-02-08",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1166,
+    "totalUsers": 1101,
+    "screenPageViews": 4204,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 182.42
+  },
+  {
+    "date": "2026-02-08",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 659,
+    "totalUsers": 609,
+    "screenPageViews": 2603,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 92.75
+  },
+  {
+    "date": "2026-02-08",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 417,
+    "totalUsers": 348,
+    "screenPageViews": 1783,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 82.35
+  },
+  {
+    "date": "2026-02-08",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 908,
+    "totalUsers": 710,
+    "screenPageViews": 2548,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 122.28
+  },
+  {
+    "date": "2026-02-08",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3102,
+    "totalUsers": 2881,
+    "screenPageViews": 12764,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 174.31
+  },
+  {
+    "date": "2026-02-08",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 269,
+    "totalUsers": 208,
+    "screenPageViews": 741,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 150.46
+  },
+  {
+    "date": "2026-02-09",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2284,
+    "totalUsers": 1783,
+    "screenPageViews": 8329,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 168.93
+  },
+  {
+    "date": "2026-02-09",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4599,
+    "totalUsers": 3967,
+    "screenPageViews": 18686,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 68.18
+  },
+  {
+    "date": "2026-02-09",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1367,
+    "totalUsers": 1182,
+    "screenPageViews": 4959,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 134.99
+  },
+  {
+    "date": "2026-02-09",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 683,
+    "totalUsers": 580,
+    "screenPageViews": 2436,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 232.2
+  },
+  {
+    "date": "2026-02-09",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 321,
+    "totalUsers": 292,
+    "screenPageViews": 1191,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 73.14
+  },
+  {
+    "date": "2026-02-09",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 799,
+    "totalUsers": 669,
+    "screenPageViews": 2565,
+    "bounceRate": 0.37,
+    "averageSessionDuration": 169.2
+  },
+  {
+    "date": "2026-02-09",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2245,
+    "totalUsers": 2006,
+    "screenPageViews": 8610,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 235.57
+  },
+  {
+    "date": "2026-02-09",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 206,
+    "totalUsers": 169,
+    "screenPageViews": 701,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 143.97
+  },
+  {
+    "date": "2026-02-10",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1820,
+    "totalUsers": 1400,
+    "screenPageViews": 4960,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 170.77
+  },
+  {
+    "date": "2026-02-10",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 3793,
+    "totalUsers": 3501,
+    "screenPageViews": 9100,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 163.98
+  },
+  {
+    "date": "2026-02-10",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1248,
+    "totalUsers": 1126,
+    "screenPageViews": 4050,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 149.78
+  },
+  {
+    "date": "2026-02-10",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 623,
+    "totalUsers": 470,
+    "screenPageViews": 2718,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 234.0
+  },
+  {
+    "date": "2026-02-10",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 298,
+    "totalUsers": 244,
+    "screenPageViews": 633,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 218.82
+  },
+  {
+    "date": "2026-02-10",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1074,
+    "totalUsers": 906,
+    "screenPageViews": 3589,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 137.57
+  },
+  {
+    "date": "2026-02-10",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2918,
+    "totalUsers": 2613,
+    "screenPageViews": 11408,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 132.1
+  },
+  {
+    "date": "2026-02-10",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 260,
+    "totalUsers": 205,
+    "screenPageViews": 879,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 150.77
+  },
+  {
+    "date": "2026-02-11",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2226,
+    "totalUsers": 2109,
+    "screenPageViews": 8238,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 235.51
+  },
+  {
+    "date": "2026-02-11",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4871,
+    "totalUsers": 4427,
+    "screenPageViews": 13871,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 195.89
+  },
+  {
+    "date": "2026-02-11",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1432,
+    "totalUsers": 1219,
+    "screenPageViews": 4654,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 84.67
+  },
+  {
+    "date": "2026-02-11",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 759,
+    "totalUsers": 641,
+    "screenPageViews": 2385,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 152.79
+  },
+  {
+    "date": "2026-02-11",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 379,
+    "totalUsers": 330,
+    "screenPageViews": 911,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 193.08
+  },
+  {
+    "date": "2026-02-11",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1122,
+    "totalUsers": 916,
+    "screenPageViews": 4567,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 187.57
+  },
+  {
+    "date": "2026-02-11",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2808,
+    "totalUsers": 2564,
+    "screenPageViews": 8201,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 236.38
+  },
+  {
+    "date": "2026-02-11",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 315,
+    "totalUsers": 286,
+    "screenPageViews": 1201,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 64.8
+  },
+  {
+    "date": "2026-02-12",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2609,
+    "totalUsers": 2365,
+    "screenPageViews": 10280,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 189.85
+  },
+  {
+    "date": "2026-02-12",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4733,
+    "totalUsers": 3711,
+    "screenPageViews": 16908,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 211.41
+  },
+  {
+    "date": "2026-02-12",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1259,
+    "totalUsers": 1115,
+    "screenPageViews": 2617,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 79.78
+  },
+  {
+    "date": "2026-02-12",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 591,
+    "totalUsers": 480,
+    "screenPageViews": 1405,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 133.87
+  },
+  {
+    "date": "2026-02-12",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 406,
+    "totalUsers": 379,
+    "screenPageViews": 1697,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 71.21
+  },
+  {
+    "date": "2026-02-12",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 940,
+    "totalUsers": 743,
+    "screenPageViews": 2643,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 154.59
+  },
+  {
+    "date": "2026-02-12",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2543,
+    "totalUsers": 1995,
+    "screenPageViews": 10884,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 123.77
+  },
+  {
+    "date": "2026-02-12",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 304,
+    "totalUsers": 271,
+    "screenPageViews": 1096,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 169.81
+  },
+  {
+    "date": "2026-02-13",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1762,
+    "totalUsers": 1518,
+    "screenPageViews": 4514,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 113.57
+  },
+  {
+    "date": "2026-02-13",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 3741,
+    "totalUsers": 2960,
+    "screenPageViews": 14075,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 122.78
+  },
+  {
+    "date": "2026-02-13",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1534,
+    "totalUsers": 1394,
+    "screenPageViews": 4116,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 181.79
+  },
+  {
+    "date": "2026-02-13",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 622,
+    "totalUsers": 588,
+    "screenPageViews": 2516,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 204.83
+  },
+  {
+    "date": "2026-02-13",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 299,
+    "totalUsers": 241,
+    "screenPageViews": 1131,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 139.63
+  },
+  {
+    "date": "2026-02-13",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 885,
+    "totalUsers": 748,
+    "screenPageViews": 2217,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 227.94
+  },
+  {
+    "date": "2026-02-13",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 2644,
+    "totalUsers": 2055,
+    "screenPageViews": 9357,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 103.64
+  },
+  {
+    "date": "2026-02-13",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 261,
+    "totalUsers": 223,
+    "screenPageViews": 938,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 134.39
+  },
+  {
+    "date": "2026-02-14",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 2018,
+    "totalUsers": 1824,
+    "screenPageViews": 4062,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 227.24
+  },
+  {
+    "date": "2026-02-14",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 4818,
+    "totalUsers": 4514,
+    "screenPageViews": 20216,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 95.9
+  },
+  {
+    "date": "2026-02-14",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 1898,
+    "totalUsers": 1545,
+    "screenPageViews": 6860,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 76.1
+  },
+  {
+    "date": "2026-02-14",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 824,
+    "totalUsers": 706,
+    "screenPageViews": 3137,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 224.38
+  },
+  {
+    "date": "2026-02-14",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 348,
+    "totalUsers": 322,
+    "screenPageViews": 848,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 239.49
+  },
+  {
+    "date": "2026-02-14",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 1151,
+    "totalUsers": 977,
+    "screenPageViews": 4997,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 226.69
+  },
+  {
+    "date": "2026-02-14",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 3455,
+    "totalUsers": 2597,
+    "screenPageViews": 11815,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 236.94
+  },
+  {
+    "date": "2026-02-14",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 274,
+    "totalUsers": 259,
+    "screenPageViews": 920,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 228.94
+  },
+  {
+    "date": "2026-02-15",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1267,
+    "totalUsers": 999,
+    "screenPageViews": 2890,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 142.6
+  },
+  {
+    "date": "2026-02-15",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2415,
+    "totalUsers": 1901,
+    "screenPageViews": 9277,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 162.2
+  },
+  {
+    "date": "2026-02-15",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 944,
+    "totalUsers": 741,
+    "screenPageViews": 3908,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 208.86
+  },
+  {
+    "date": "2026-02-15",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 430,
+    "totalUsers": 329,
+    "screenPageViews": 1579,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 85.31
+  },
+  {
+    "date": "2026-02-15",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 198,
+    "totalUsers": 158,
+    "screenPageViews": 525,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 195.68
+  },
+  {
+    "date": "2026-02-15",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 758,
+    "totalUsers": 614,
+    "screenPageViews": 2885,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 177.66
+  },
+  {
+    "date": "2026-02-15",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1729,
+    "totalUsers": 1318,
+    "screenPageViews": 3969,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 132.97
+  },
+  {
+    "date": "2026-02-15",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 160,
+    "totalUsers": 148,
+    "screenPageViews": 601,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 81.13
+  },
+  {
+    "date": "2026-02-16",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1193,
+    "totalUsers": 1041,
+    "screenPageViews": 3039,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 87.57
+  },
+  {
+    "date": "2026-02-16",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2976,
+    "totalUsers": 2592,
+    "screenPageViews": 9045,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 144.75
+  },
+  {
+    "date": "2026-02-16",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 879,
+    "totalUsers": 775,
+    "screenPageViews": 2237,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 195.85
+  },
+  {
+    "date": "2026-02-16",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 497,
+    "totalUsers": 380,
+    "screenPageViews": 1549,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 74.06
+  },
+  {
+    "date": "2026-02-16",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 222,
+    "totalUsers": 169,
+    "screenPageViews": 747,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 163.09
+  },
+  {
+    "date": "2026-02-16",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 558,
+    "totalUsers": 455,
+    "screenPageViews": 1841,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 96.97
+  },
+  {
+    "date": "2026-02-16",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1678,
+    "totalUsers": 1289,
+    "screenPageViews": 5497,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 141.62
+  },
+  {
+    "date": "2026-02-16",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 163,
+    "totalUsers": 137,
+    "screenPageViews": 349,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 205.24
+  },
+  {
+    "date": "2026-02-17",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1201,
+    "totalUsers": 1096,
+    "screenPageViews": 4641,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 68.15
+  },
+  {
+    "date": "2026-02-17",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2449,
+    "totalUsers": 1867,
+    "screenPageViews": 10984,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 72.42
+  },
+  {
+    "date": "2026-02-17",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 980,
+    "totalUsers": 741,
+    "screenPageViews": 2961,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 197.85
+  },
+  {
+    "date": "2026-02-17",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 497,
+    "totalUsers": 436,
+    "screenPageViews": 1516,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 128.85
+  },
+  {
+    "date": "2026-02-17",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 239,
+    "totalUsers": 222,
+    "screenPageViews": 702,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 179.12
+  },
+  {
+    "date": "2026-02-17",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 636,
+    "totalUsers": 560,
+    "screenPageViews": 1824,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 156.71
+  },
+  {
+    "date": "2026-02-17",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1585,
+    "totalUsers": 1419,
+    "screenPageViews": 4052,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 64.09
+  },
+  {
+    "date": "2026-02-17",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 144,
+    "totalUsers": 127,
+    "screenPageViews": 484,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 208.2
+  },
+  {
+    "date": "2026-02-18",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1069,
+    "totalUsers": 860,
+    "screenPageViews": 4643,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 80.31
+  },
+  {
+    "date": "2026-02-18",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2667,
+    "totalUsers": 2223,
+    "screenPageViews": 10441,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 62.82
+  },
+  {
+    "date": "2026-02-18",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 670,
+    "totalUsers": 516,
+    "screenPageViews": 1396,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 186.59
+  },
+  {
+    "date": "2026-02-18",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 311,
+    "totalUsers": 279,
+    "screenPageViews": 934,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 99.11
+  },
+  {
+    "date": "2026-02-18",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 217,
+    "totalUsers": 165,
+    "screenPageViews": 707,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 206.84
+  },
+  {
+    "date": "2026-02-18",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 622,
+    "totalUsers": 506,
+    "screenPageViews": 2173,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 117.72
+  },
+  {
+    "date": "2026-02-18",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1311,
+    "totalUsers": 1020,
+    "screenPageViews": 4785,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 114.09
+  },
+  {
+    "date": "2026-02-18",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 117,
+    "totalUsers": 109,
+    "screenPageViews": 491,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 172.68
+  },
+  {
+    "date": "2026-02-19",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1180,
+    "totalUsers": 1114,
+    "screenPageViews": 5137,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 201.44
+  },
+  {
+    "date": "2026-02-19",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2284,
+    "totalUsers": 1903,
+    "screenPageViews": 5420,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 195.79
+  },
+  {
+    "date": "2026-02-19",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 780,
+    "totalUsers": 717,
+    "screenPageViews": 2146,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 205.04
+  },
+  {
+    "date": "2026-02-19",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 459,
+    "totalUsers": 395,
+    "screenPageViews": 2028,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 84.14
+  },
+  {
+    "date": "2026-02-19",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 176,
+    "totalUsers": 139,
+    "screenPageViews": 636,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 212.48
+  },
+  {
+    "date": "2026-02-19",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 494,
+    "totalUsers": 442,
+    "screenPageViews": 1223,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 181.26
+  },
+  {
+    "date": "2026-02-19",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1539,
+    "totalUsers": 1423,
+    "screenPageViews": 3801,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 190.37
+  },
+  {
+    "date": "2026-02-19",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 151,
+    "totalUsers": 127,
+    "screenPageViews": 630,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 232.26
+  },
+  {
+    "date": "2026-02-20",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1273,
+    "totalUsers": 1199,
+    "screenPageViews": 2919,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 146.21
+  },
+  {
+    "date": "2026-02-20",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2025,
+    "totalUsers": 1763,
+    "screenPageViews": 5085,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 159.37
+  },
+  {
+    "date": "2026-02-20",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 802,
+    "totalUsers": 662,
+    "screenPageViews": 2673,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 107.08
+  },
+  {
+    "date": "2026-02-20",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 363,
+    "totalUsers": 308,
+    "screenPageViews": 815,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 144.51
+  },
+  {
+    "date": "2026-02-20",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 205,
+    "totalUsers": 191,
+    "screenPageViews": 599,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 161.25
+  },
+  {
+    "date": "2026-02-20",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 481,
+    "totalUsers": 374,
+    "screenPageViews": 1275,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 164.25
+  },
+  {
+    "date": "2026-02-20",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1309,
+    "totalUsers": 1021,
+    "screenPageViews": 3697,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 210.01
+  },
+  {
+    "date": "2026-02-20",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 135,
+    "totalUsers": 118,
+    "screenPageViews": 501,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 207.89
+  },
+  {
+    "date": "2026-02-21",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1386,
+    "totalUsers": 1175,
+    "screenPageViews": 3354,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 90.47
+  },
+  {
+    "date": "2026-02-21",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2974,
+    "totalUsers": 2520,
+    "screenPageViews": 12765,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 175.53
+  },
+  {
+    "date": "2026-02-21",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 720,
+    "totalUsers": 544,
+    "screenPageViews": 2964,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 180.28
+  },
+  {
+    "date": "2026-02-21",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 483,
+    "totalUsers": 402,
+    "screenPageViews": 1983,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 187.29
+  },
+  {
+    "date": "2026-02-21",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 175,
+    "totalUsers": 148,
+    "screenPageViews": 513,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 180.02
+  },
+  {
+    "date": "2026-02-21",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 686,
+    "totalUsers": 580,
+    "screenPageViews": 2208,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 159.3
+  },
+  {
+    "date": "2026-02-21",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1319,
+    "totalUsers": 1128,
+    "screenPageViews": 3543,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 63.09
+  },
+  {
+    "date": "2026-02-21",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 184,
+    "totalUsers": 162,
+    "screenPageViews": 738,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 79.26
+  },
+  {
+    "date": "2026-02-22",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 948,
+    "totalUsers": 747,
+    "screenPageViews": 3143,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 108.12
+  },
+  {
+    "date": "2026-02-22",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2203,
+    "totalUsers": 1816,
+    "screenPageViews": 6642,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 238.24
+  },
+  {
+    "date": "2026-02-22",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 654,
+    "totalUsers": 579,
+    "screenPageViews": 2694,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 214.48
+  },
+  {
+    "date": "2026-02-22",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 405,
+    "totalUsers": 311,
+    "screenPageViews": 1194,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 70.1
+  },
+  {
+    "date": "2026-02-22",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 147,
+    "totalUsers": 115,
+    "screenPageViews": 477,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 201.19
+  },
+  {
+    "date": "2026-02-22",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 566,
+    "totalUsers": 521,
+    "screenPageViews": 1266,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 67.66
+  },
+  {
+    "date": "2026-02-22",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1219,
+    "totalUsers": 1125,
+    "screenPageViews": 5142,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 68.38
+  },
+  {
+    "date": "2026-02-22",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 114,
+    "totalUsers": 106,
+    "screenPageViews": 484,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 65.92
+  },
+  {
+    "date": "2026-02-23",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1206,
+    "totalUsers": 1136,
+    "screenPageViews": 4181,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 188.29
+  },
+  {
+    "date": "2026-02-23",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2603,
+    "totalUsers": 1992,
+    "screenPageViews": 6263,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 210.24
+  },
+  {
+    "date": "2026-02-23",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 830,
+    "totalUsers": 771,
+    "screenPageViews": 2348,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 85.19
+  },
+  {
+    "date": "2026-02-23",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 519,
+    "totalUsers": 464,
+    "screenPageViews": 1687,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 69.67
+  },
+  {
+    "date": "2026-02-23",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 211,
+    "totalUsers": 193,
+    "screenPageViews": 601,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 231.87
+  },
+  {
+    "date": "2026-02-23",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 624,
+    "totalUsers": 564,
+    "screenPageViews": 1294,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 238.67
+  },
+  {
+    "date": "2026-02-23",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1622,
+    "totalUsers": 1331,
+    "screenPageViews": 7060,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 182.35
+  },
+  {
+    "date": "2026-02-23",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 173,
+    "totalUsers": 132,
+    "screenPageViews": 613,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 188.36
+  },
+  {
+    "date": "2026-02-24",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 947,
+    "totalUsers": 845,
+    "screenPageViews": 3394,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 117.0
+  },
+  {
+    "date": "2026-02-24",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1930,
+    "totalUsers": 1449,
+    "screenPageViews": 5347,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 108.56
+  },
+  {
+    "date": "2026-02-24",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 625,
+    "totalUsers": 492,
+    "screenPageViews": 1951,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 133.45
+  },
+  {
+    "date": "2026-02-24",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 297,
+    "totalUsers": 243,
+    "screenPageViews": 663,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 118.4
+  },
+  {
+    "date": "2026-02-24",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 174,
+    "totalUsers": 140,
+    "screenPageViews": 516,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 222.2
+  },
+  {
+    "date": "2026-02-24",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 638,
+    "totalUsers": 603,
+    "screenPageViews": 2188,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 128.53
+  },
+  {
+    "date": "2026-02-24",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1176,
+    "totalUsers": 952,
+    "screenPageViews": 3801,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 138.24
+  },
+  {
+    "date": "2026-02-24",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 133,
+    "totalUsers": 112,
+    "screenPageViews": 291,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 104.39
+  },
+  {
+    "date": "2026-02-25",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1276,
+    "totalUsers": 1006,
+    "screenPageViews": 2893,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 230.79
+  },
+  {
+    "date": "2026-02-25",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2390,
+    "totalUsers": 2088,
+    "screenPageViews": 9584,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 120.25
+  },
+  {
+    "date": "2026-02-25",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 923,
+    "totalUsers": 850,
+    "screenPageViews": 4094,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 117.72
+  },
+  {
+    "date": "2026-02-25",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 483,
+    "totalUsers": 381,
+    "screenPageViews": 1345,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 234.37
+  },
+  {
+    "date": "2026-02-25",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 187,
+    "totalUsers": 166,
+    "screenPageViews": 603,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 103.64
+  },
+  {
+    "date": "2026-02-25",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 584,
+    "totalUsers": 533,
+    "screenPageViews": 1741,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 161.49
+  },
+  {
+    "date": "2026-02-25",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1594,
+    "totalUsers": 1369,
+    "screenPageViews": 5904,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 231.54
+  },
+  {
+    "date": "2026-02-25",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 151,
+    "totalUsers": 134,
+    "screenPageViews": 467,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 184.71
+  },
+  {
+    "date": "2026-02-26",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1427,
+    "totalUsers": 1187,
+    "screenPageViews": 4635,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 103.56
+  },
+  {
+    "date": "2026-02-26",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2828,
+    "totalUsers": 2525,
+    "screenPageViews": 11234,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 238.33
+  },
+  {
+    "date": "2026-02-26",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 843,
+    "totalUsers": 699,
+    "screenPageViews": 2753,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 184.51
+  },
+  {
+    "date": "2026-02-26",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 432,
+    "totalUsers": 392,
+    "screenPageViews": 1252,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 156.64
+  },
+  {
+    "date": "2026-02-26",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 224,
+    "totalUsers": 171,
+    "screenPageViews": 878,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 123.9
+  },
+  {
+    "date": "2026-02-26",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 675,
+    "totalUsers": 512,
+    "screenPageViews": 3009,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 131.93
+  },
+  {
+    "date": "2026-02-26",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1756,
+    "totalUsers": 1656,
+    "screenPageViews": 5401,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 106.57
+  },
+  {
+    "date": "2026-02-26",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 160,
+    "totalUsers": 136,
+    "screenPageViews": 552,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 140.24
+  },
+  {
+    "date": "2026-02-27",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1301,
+    "totalUsers": 1128,
+    "screenPageViews": 4229,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 64.42
+  },
+  {
+    "date": "2026-02-27",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2058,
+    "totalUsers": 1714,
+    "screenPageViews": 9064,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 229.32
+  },
+  {
+    "date": "2026-02-27",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 670,
+    "totalUsers": 544,
+    "screenPageViews": 2102,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 146.93
+  },
+  {
+    "date": "2026-02-27",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 387,
+    "totalUsers": 324,
+    "screenPageViews": 1448,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 114.05
+  },
+  {
+    "date": "2026-02-27",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 219,
+    "totalUsers": 169,
+    "screenPageViews": 902,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 181.89
+  },
+  {
+    "date": "2026-02-27",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 508,
+    "totalUsers": 480,
+    "screenPageViews": 1325,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 88.82
+  },
+  {
+    "date": "2026-02-27",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1502,
+    "totalUsers": 1414,
+    "screenPageViews": 3874,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 93.2
+  },
+  {
+    "date": "2026-02-27",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 154,
+    "totalUsers": 128,
+    "screenPageViews": 319,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 95.52
+  },
+  {
+    "date": "2026-02-28",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1167,
+    "totalUsers": 1039,
+    "screenPageViews": 2934,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 205.57
+  },
+  {
+    "date": "2026-02-28",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2100,
+    "totalUsers": 1617,
+    "screenPageViews": 8777,
+    "bounceRate": 0.37,
+    "averageSessionDuration": 118.68
+  },
+  {
+    "date": "2026-02-28",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 800,
+    "totalUsers": 641,
+    "screenPageViews": 3325,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 175.04
+  },
+  {
+    "date": "2026-02-28",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 423,
+    "totalUsers": 368,
+    "screenPageViews": 1466,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 212.19
+  },
+  {
+    "date": "2026-02-28",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 213,
+    "totalUsers": 194,
+    "screenPageViews": 801,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 170.61
+  },
+  {
+    "date": "2026-02-28",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 509,
+    "totalUsers": 395,
+    "screenPageViews": 1167,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 92.95
+  },
+  {
+    "date": "2026-02-28",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1645,
+    "totalUsers": 1401,
+    "screenPageViews": 5010,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 129.07
+  },
+  {
+    "date": "2026-02-28",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 133,
+    "totalUsers": 116,
+    "screenPageViews": 496,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 239.98
+  },
+  {
+    "date": "2026-03-01",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1208,
+    "totalUsers": 939,
+    "screenPageViews": 3366,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 69.65
+  },
+  {
+    "date": "2026-03-01",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2384,
+    "totalUsers": 1792,
+    "screenPageViews": 5581,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 233.49
+  },
+  {
+    "date": "2026-03-01",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 810,
+    "totalUsers": 687,
+    "screenPageViews": 3006,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 211.18
+  },
+  {
+    "date": "2026-03-01",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 402,
+    "totalUsers": 308,
+    "screenPageViews": 835,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 112.58
+  },
+  {
+    "date": "2026-03-01",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 183,
+    "totalUsers": 156,
+    "screenPageViews": 442,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 193.65
+  },
+  {
+    "date": "2026-03-01",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 671,
+    "totalUsers": 577,
+    "screenPageViews": 1531,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 199.52
+  },
+  {
+    "date": "2026-03-01",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1712,
+    "totalUsers": 1409,
+    "screenPageViews": 6944,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 189.42
+  },
+  {
+    "date": "2026-03-01",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 154,
+    "totalUsers": 145,
+    "screenPageViews": 347,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 195.24
+  },
+  {
+    "date": "2026-03-02",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1381,
+    "totalUsers": 1159,
+    "screenPageViews": 3965,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 139.03
+  },
+  {
+    "date": "2026-03-02",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2872,
+    "totalUsers": 2599,
+    "screenPageViews": 7445,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 165.83
+  },
+  {
+    "date": "2026-03-02",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 721,
+    "totalUsers": 643,
+    "screenPageViews": 2582,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 85.06
+  },
+  {
+    "date": "2026-03-02",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 338,
+    "totalUsers": 267,
+    "screenPageViews": 726,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 110.6
+  },
+  {
+    "date": "2026-03-02",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 194,
+    "totalUsers": 158,
+    "screenPageViews": 729,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 108.12
+  },
+  {
+    "date": "2026-03-02",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 658,
+    "totalUsers": 623,
+    "screenPageViews": 2433,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 233.3
+  },
+  {
+    "date": "2026-03-02",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1603,
+    "totalUsers": 1496,
+    "screenPageViews": 7183,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 82.84
+  },
+  {
+    "date": "2026-03-02",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 165,
+    "totalUsers": 131,
+    "screenPageViews": 623,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 197.07
+  },
+  {
+    "date": "2026-03-03",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1237,
+    "totalUsers": 1070,
+    "screenPageViews": 3305,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 141.36
+  },
+  {
+    "date": "2026-03-03",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2726,
+    "totalUsers": 2524,
+    "screenPageViews": 6086,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 110.08
+  },
+  {
+    "date": "2026-03-03",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 972,
+    "totalUsers": 800,
+    "screenPageViews": 4253,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 60.45
+  },
+  {
+    "date": "2026-03-03",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 459,
+    "totalUsers": 411,
+    "screenPageViews": 1756,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 179.55
+  },
+  {
+    "date": "2026-03-03",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 195,
+    "totalUsers": 148,
+    "screenPageViews": 650,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 137.34
+  },
+  {
+    "date": "2026-03-03",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 549,
+    "totalUsers": 441,
+    "screenPageViews": 2234,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 164.03
+  },
+  {
+    "date": "2026-03-03",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1593,
+    "totalUsers": 1349,
+    "screenPageViews": 4554,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 68.71
+  },
+  {
+    "date": "2026-03-03",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 130,
+    "totalUsers": 117,
+    "screenPageViews": 409,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 214.38
+  },
+  {
+    "date": "2026-03-04",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 949,
+    "totalUsers": 893,
+    "screenPageViews": 2377,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 83.74
+  },
+  {
+    "date": "2026-03-04",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2618,
+    "totalUsers": 2046,
+    "screenPageViews": 11340,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 177.83
+  },
+  {
+    "date": "2026-03-04",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 711,
+    "totalUsers": 586,
+    "screenPageViews": 3028,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 131.34
+  },
+  {
+    "date": "2026-03-04",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 364,
+    "totalUsers": 323,
+    "screenPageViews": 941,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 186.67
+  },
+  {
+    "date": "2026-03-04",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 158,
+    "totalUsers": 133,
+    "screenPageViews": 368,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 182.4
+  },
+  {
+    "date": "2026-03-04",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 476,
+    "totalUsers": 423,
+    "screenPageViews": 1924,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 136.02
+  },
+  {
+    "date": "2026-03-04",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1264,
+    "totalUsers": 965,
+    "screenPageViews": 3738,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 78.44
+  },
+  {
+    "date": "2026-03-04",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 137,
+    "totalUsers": 126,
+    "screenPageViews": 320,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 195.57
+  },
+  {
+    "date": "2026-03-05",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1331,
+    "totalUsers": 1036,
+    "screenPageViews": 4427,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 177.0
+  },
+  {
+    "date": "2026-03-05",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2261,
+    "totalUsers": 2022,
+    "screenPageViews": 8072,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 134.11
+  },
+  {
+    "date": "2026-03-05",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 796,
+    "totalUsers": 733,
+    "screenPageViews": 1764,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 195.44
+  },
+  {
+    "date": "2026-03-05",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 383,
+    "totalUsers": 316,
+    "screenPageViews": 1688,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 85.17
+  },
+  {
+    "date": "2026-03-05",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 168,
+    "totalUsers": 128,
+    "screenPageViews": 568,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 169.37
+  },
+  {
+    "date": "2026-03-05",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 618,
+    "totalUsers": 548,
+    "screenPageViews": 2545,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 114.3
+  },
+  {
+    "date": "2026-03-05",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1399,
+    "totalUsers": 1191,
+    "screenPageViews": 5413,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 69.82
+  },
+  {
+    "date": "2026-03-05",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 161,
+    "totalUsers": 151,
+    "screenPageViews": 521,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 149.92
+  },
+  {
+    "date": "2026-03-06",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1236,
+    "totalUsers": 1168,
+    "screenPageViews": 5521,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 83.76
+  },
+  {
+    "date": "2026-03-06",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2914,
+    "totalUsers": 2516,
+    "screenPageViews": 8490,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 197.29
+  },
+  {
+    "date": "2026-03-06",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 963,
+    "totalUsers": 870,
+    "screenPageViews": 1966,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 107.19
+  },
+  {
+    "date": "2026-03-06",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 332,
+    "totalUsers": 253,
+    "screenPageViews": 1319,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 173.14
+  },
+  {
+    "date": "2026-03-06",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 203,
+    "totalUsers": 169,
+    "screenPageViews": 762,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 156.58
+  },
+  {
+    "date": "2026-03-06",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 639,
+    "totalUsers": 514,
+    "screenPageViews": 1773,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 96.58
+  },
+  {
+    "date": "2026-03-06",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1716,
+    "totalUsers": 1471,
+    "screenPageViews": 5108,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 210.21
+  },
+  {
+    "date": "2026-03-06",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 163,
+    "totalUsers": 124,
+    "screenPageViews": 610,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 212.36
+  },
+  {
+    "date": "2026-03-07",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 912,
+    "totalUsers": 763,
+    "screenPageViews": 2857,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 115.67
+  },
+  {
+    "date": "2026-03-07",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2499,
+    "totalUsers": 2244,
+    "screenPageViews": 5744,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 186.27
+  },
+  {
+    "date": "2026-03-07",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 631,
+    "totalUsers": 593,
+    "screenPageViews": 2087,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 189.74
+  },
+  {
+    "date": "2026-03-07",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 316,
+    "totalUsers": 245,
+    "screenPageViews": 1249,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 219.55
+  },
+  {
+    "date": "2026-03-07",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 202,
+    "totalUsers": 152,
+    "screenPageViews": 811,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 71.5
+  },
+  {
+    "date": "2026-03-07",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 593,
+    "totalUsers": 513,
+    "screenPageViews": 1300,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 124.82
+  },
+  {
+    "date": "2026-03-07",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1367,
+    "totalUsers": 1180,
+    "screenPageViews": 3990,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 78.52
+  },
+  {
+    "date": "2026-03-07",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 140,
+    "totalUsers": 125,
+    "screenPageViews": 359,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 67.93
+  },
+  {
+    "date": "2026-03-08",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1155,
+    "totalUsers": 975,
+    "screenPageViews": 3415,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 227.61
+  },
+  {
+    "date": "2026-03-08",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 3064,
+    "totalUsers": 2636,
+    "screenPageViews": 13128,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 135.49
+  },
+  {
+    "date": "2026-03-08",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 796,
+    "totalUsers": 663,
+    "screenPageViews": 3025,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 74.02
+  },
+  {
+    "date": "2026-03-08",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 407,
+    "totalUsers": 346,
+    "screenPageViews": 1731,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 204.78
+  },
+  {
+    "date": "2026-03-08",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 255,
+    "totalUsers": 239,
+    "screenPageViews": 553,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 110.82
+  },
+  {
+    "date": "2026-03-08",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 732,
+    "totalUsers": 596,
+    "screenPageViews": 2476,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 96.12
+  },
+  {
+    "date": "2026-03-08",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1649,
+    "totalUsers": 1336,
+    "screenPageViews": 5865,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 166.5
+  },
+  {
+    "date": "2026-03-08",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 160,
+    "totalUsers": 144,
+    "screenPageViews": 398,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 196.89
+  },
+  {
+    "date": "2026-03-09",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 913,
+    "totalUsers": 759,
+    "screenPageViews": 2357,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 211.12
+  },
+  {
+    "date": "2026-03-09",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2730,
+    "totalUsers": 2566,
+    "screenPageViews": 5469,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 212.82
+  },
+  {
+    "date": "2026-03-09",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 828,
+    "totalUsers": 638,
+    "screenPageViews": 2752,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 148.57
+  },
+  {
+    "date": "2026-03-09",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 312,
+    "totalUsers": 296,
+    "screenPageViews": 1179,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 225.83
+  },
+  {
+    "date": "2026-03-09",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 219,
+    "totalUsers": 187,
+    "screenPageViews": 821,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 235.42
+  },
+  {
+    "date": "2026-03-09",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 474,
+    "totalUsers": 364,
+    "screenPageViews": 1106,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 73.47
+  },
+  {
+    "date": "2026-03-09",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1462,
+    "totalUsers": 1223,
+    "screenPageViews": 6448,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 106.98
+  },
+  {
+    "date": "2026-03-09",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 131,
+    "totalUsers": 119,
+    "screenPageViews": 491,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 117.25
+  },
+  {
+    "date": "2026-03-10",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 950,
+    "totalUsers": 751,
+    "screenPageViews": 3752,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 87.97
+  },
+  {
+    "date": "2026-03-10",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2065,
+    "totalUsers": 1741,
+    "screenPageViews": 6228,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 233.63
+  },
+  {
+    "date": "2026-03-10",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 674,
+    "totalUsers": 547,
+    "screenPageViews": 1794,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 88.37
+  },
+  {
+    "date": "2026-03-10",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 410,
+    "totalUsers": 375,
+    "screenPageViews": 1534,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 210.47
+  },
+  {
+    "date": "2026-03-10",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 177,
+    "totalUsers": 135,
+    "screenPageViews": 463,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 152.42
+  },
+  {
+    "date": "2026-03-10",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 613,
+    "totalUsers": 491,
+    "screenPageViews": 2744,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 132.79
+  },
+  {
+    "date": "2026-03-10",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1404,
+    "totalUsers": 1263,
+    "screenPageViews": 3684,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 204.7
+  },
+  {
+    "date": "2026-03-10",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 122,
+    "totalUsers": 91,
+    "screenPageViews": 497,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 83.53
+  },
+  {
+    "date": "2026-03-11",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1212,
+    "totalUsers": 1061,
+    "screenPageViews": 4377,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 106.59
+  },
+  {
+    "date": "2026-03-11",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2994,
+    "totalUsers": 2258,
+    "screenPageViews": 6470,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 139.82
+  },
+  {
+    "date": "2026-03-11",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 725,
+    "totalUsers": 674,
+    "screenPageViews": 2953,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 67.69
+  },
+  {
+    "date": "2026-03-11",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 419,
+    "totalUsers": 328,
+    "screenPageViews": 1439,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 131.1
+  },
+  {
+    "date": "2026-03-11",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 172,
+    "totalUsers": 152,
+    "screenPageViews": 418,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 93.69
+  },
+  {
+    "date": "2026-03-11",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 582,
+    "totalUsers": 539,
+    "screenPageViews": 1214,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 104.24
+  },
+  {
+    "date": "2026-03-11",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1466,
+    "totalUsers": 1220,
+    "screenPageViews": 4950,
+    "bounceRate": 0.32,
+    "averageSessionDuration": 110.36
+  },
+  {
+    "date": "2026-03-11",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 136,
+    "totalUsers": 107,
+    "screenPageViews": 572,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 173.54
+  },
+  {
+    "date": "2026-03-12",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1422,
+    "totalUsers": 1347,
+    "screenPageViews": 5623,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 158.01
+  },
+  {
+    "date": "2026-03-12",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2634,
+    "totalUsers": 2456,
+    "screenPageViews": 8576,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 92.37
+  },
+  {
+    "date": "2026-03-12",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 786,
+    "totalUsers": 623,
+    "screenPageViews": 3332,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 70.55
+  },
+  {
+    "date": "2026-03-12",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 507,
+    "totalUsers": 433,
+    "screenPageViews": 1985,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 235.32
+  },
+  {
+    "date": "2026-03-12",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 178,
+    "totalUsers": 156,
+    "screenPageViews": 474,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 225.11
+  },
+  {
+    "date": "2026-03-12",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 523,
+    "totalUsers": 496,
+    "screenPageViews": 1332,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 203.53
+  },
+  {
+    "date": "2026-03-12",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1498,
+    "totalUsers": 1374,
+    "screenPageViews": 6161,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 166.65
+  },
+  {
+    "date": "2026-03-12",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 178,
+    "totalUsers": 158,
+    "screenPageViews": 762,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 186.1
+  },
+  {
+    "date": "2026-03-13",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1340,
+    "totalUsers": 1155,
+    "screenPageViews": 3310,
+    "bounceRate": 0.7,
+    "averageSessionDuration": 218.69
+  },
+  {
+    "date": "2026-03-13",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2715,
+    "totalUsers": 2204,
+    "screenPageViews": 8758,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 101.87
+  },
+  {
+    "date": "2026-03-13",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 773,
+    "totalUsers": 661,
+    "screenPageViews": 1547,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 96.26
+  },
+  {
+    "date": "2026-03-13",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 371,
+    "totalUsers": 331,
+    "screenPageViews": 1594,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 118.25
+  },
+  {
+    "date": "2026-03-13",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 176,
+    "totalUsers": 152,
+    "screenPageViews": 755,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 212.37
+  },
+  {
+    "date": "2026-03-13",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 748,
+    "totalUsers": 704,
+    "screenPageViews": 2194,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 131.21
+  },
+  {
+    "date": "2026-03-13",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1373,
+    "totalUsers": 1112,
+    "screenPageViews": 3214,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 230.76
+  },
+  {
+    "date": "2026-03-13",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 182,
+    "totalUsers": 171,
+    "screenPageViews": 659,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 234.37
+  },
+  {
+    "date": "2026-03-14",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1460,
+    "totalUsers": 1324,
+    "screenPageViews": 3734,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 91.56
+  },
+  {
+    "date": "2026-03-14",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2396,
+    "totalUsers": 2126,
+    "screenPageViews": 5554,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 230.78
+  },
+  {
+    "date": "2026-03-14",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 980,
+    "totalUsers": 811,
+    "screenPageViews": 4395,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 65.83
+  },
+  {
+    "date": "2026-03-14",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 432,
+    "totalUsers": 403,
+    "screenPageViews": 1908,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 161.8
+  },
+  {
+    "date": "2026-03-14",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 244,
+    "totalUsers": 189,
+    "screenPageViews": 942,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 236.83
+  },
+  {
+    "date": "2026-03-14",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 540,
+    "totalUsers": 500,
+    "screenPageViews": 1199,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 175.04
+  },
+  {
+    "date": "2026-03-14",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1799,
+    "totalUsers": 1509,
+    "screenPageViews": 4790,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 72.2
+  },
+  {
+    "date": "2026-03-14",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 140,
+    "totalUsers": 108,
+    "screenPageViews": 280,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 191.87
+  },
+  {
+    "date": "2026-03-15",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1514,
+    "totalUsers": 1284,
+    "screenPageViews": 4461,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 78.26
+  },
+  {
+    "date": "2026-03-15",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2712,
+    "totalUsers": 2502,
+    "screenPageViews": 9837,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 89.28
+  },
+  {
+    "date": "2026-03-15",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 725,
+    "totalUsers": 666,
+    "screenPageViews": 1984,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 231.3
+  },
+  {
+    "date": "2026-03-15",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 363,
+    "totalUsers": 284,
+    "screenPageViews": 1066,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 158.47
+  },
+  {
+    "date": "2026-03-15",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 253,
+    "totalUsers": 194,
+    "screenPageViews": 881,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 146.89
+  },
+  {
+    "date": "2026-03-15",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 533,
+    "totalUsers": 500,
+    "screenPageViews": 1285,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 88.28
+  },
+  {
+    "date": "2026-03-15",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1379,
+    "totalUsers": 1090,
+    "screenPageViews": 3412,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 189.97
+  },
+  {
+    "date": "2026-03-15",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 179,
+    "totalUsers": 143,
+    "screenPageViews": 483,
+    "bounceRate": 0.38,
+    "averageSessionDuration": 68.93
+  },
+  {
+    "date": "2026-03-16",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1382,
+    "totalUsers": 1078,
+    "screenPageViews": 4010,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 113.02
+  },
+  {
+    "date": "2026-03-16",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2700,
+    "totalUsers": 2349,
+    "screenPageViews": 6747,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 90.75
+  },
+  {
+    "date": "2026-03-16",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 743,
+    "totalUsers": 569,
+    "screenPageViews": 3053,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 131.54
+  },
+  {
+    "date": "2026-03-16",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 403,
+    "totalUsers": 355,
+    "screenPageViews": 897,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 93.28
+  },
+  {
+    "date": "2026-03-16",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 234,
+    "totalUsers": 192,
+    "screenPageViews": 728,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 143.71
+  },
+  {
+    "date": "2026-03-16",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 541,
+    "totalUsers": 434,
+    "screenPageViews": 1165,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 180.14
+  },
+  {
+    "date": "2026-03-16",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1269,
+    "totalUsers": 1039,
+    "screenPageViews": 4255,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 166.15
+  },
+  {
+    "date": "2026-03-16",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 155,
+    "totalUsers": 142,
+    "screenPageViews": 627,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 156.39
+  },
+  {
+    "date": "2026-03-17",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1275,
+    "totalUsers": 1181,
+    "screenPageViews": 4068,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 222.5
+  },
+  {
+    "date": "2026-03-17",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2913,
+    "totalUsers": 2477,
+    "screenPageViews": 12383,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 181.96
+  },
+  {
+    "date": "2026-03-17",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 900,
+    "totalUsers": 696,
+    "screenPageViews": 3503,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 237.19
+  },
+  {
+    "date": "2026-03-17",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 510,
+    "totalUsers": 464,
+    "screenPageViews": 1180,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 237.89
+  },
+  {
+    "date": "2026-03-17",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 209,
+    "totalUsers": 198,
+    "screenPageViews": 745,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 106.42
+  },
+  {
+    "date": "2026-03-17",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 749,
+    "totalUsers": 698,
+    "screenPageViews": 1623,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 131.52
+  },
+  {
+    "date": "2026-03-17",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1498,
+    "totalUsers": 1206,
+    "screenPageViews": 4711,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 201.58
+  },
+  {
+    "date": "2026-03-17",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 168,
+    "totalUsers": 143,
+    "screenPageViews": 512,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 86.68
+  },
+  {
+    "date": "2026-03-18",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1347,
+    "totalUsers": 1263,
+    "screenPageViews": 5808,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 78.18
+  },
+  {
+    "date": "2026-03-18",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2326,
+    "totalUsers": 1993,
+    "screenPageViews": 6651,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 128.95
+  },
+  {
+    "date": "2026-03-18",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 809,
+    "totalUsers": 705,
+    "screenPageViews": 1693,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 85.89
+  },
+  {
+    "date": "2026-03-18",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 424,
+    "totalUsers": 376,
+    "screenPageViews": 889,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 119.67
+  },
+  {
+    "date": "2026-03-18",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 182,
+    "totalUsers": 163,
+    "screenPageViews": 782,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 63.64
+  },
+  {
+    "date": "2026-03-18",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 688,
+    "totalUsers": 557,
+    "screenPageViews": 1858,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 185.31
+  },
+  {
+    "date": "2026-03-18",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1281,
+    "totalUsers": 1183,
+    "screenPageViews": 2992,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 139.76
+  },
+  {
+    "date": "2026-03-18",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 172,
+    "totalUsers": 138,
+    "screenPageViews": 523,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 93.83
+  },
+  {
+    "date": "2026-03-19",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1277,
+    "totalUsers": 1146,
+    "screenPageViews": 4978,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 207.78
+  },
+  {
+    "date": "2026-03-19",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2370,
+    "totalUsers": 1852,
+    "screenPageViews": 6583,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 84.42
+  },
+  {
+    "date": "2026-03-19",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 859,
+    "totalUsers": 795,
+    "screenPageViews": 1780,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 209.93
+  },
+  {
+    "date": "2026-03-19",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 427,
+    "totalUsers": 341,
+    "screenPageViews": 1341,
+    "bounceRate": 0.68,
+    "averageSessionDuration": 186.83
+  },
+  {
+    "date": "2026-03-19",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 171,
+    "totalUsers": 156,
+    "screenPageViews": 557,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 82.3
+  },
+  {
+    "date": "2026-03-19",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 459,
+    "totalUsers": 378,
+    "screenPageViews": 1599,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 216.69
+  },
+  {
+    "date": "2026-03-19",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1462,
+    "totalUsers": 1198,
+    "screenPageViews": 3521,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 194.81
+  },
+  {
+    "date": "2026-03-19",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 152,
+    "totalUsers": 122,
+    "screenPageViews": 450,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 163.01
+  },
+  {
+    "date": "2026-03-20",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1498,
+    "totalUsers": 1317,
+    "screenPageViews": 5533,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 133.71
+  },
+  {
+    "date": "2026-03-20",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2207,
+    "totalUsers": 1999,
+    "screenPageViews": 8649,
+    "bounceRate": 0.3,
+    "averageSessionDuration": 224.07
+  },
+  {
+    "date": "2026-03-20",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 925,
+    "totalUsers": 804,
+    "screenPageViews": 1869,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 204.92
+  },
+  {
+    "date": "2026-03-20",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 403,
+    "totalUsers": 380,
+    "screenPageViews": 1453,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 127.77
+  },
+  {
+    "date": "2026-03-20",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 205,
+    "totalUsers": 164,
+    "screenPageViews": 649,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 208.38
+  },
+  {
+    "date": "2026-03-20",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 628,
+    "totalUsers": 483,
+    "screenPageViews": 2059,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 211.79
+  },
+  {
+    "date": "2026-03-20",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1556,
+    "totalUsers": 1368,
+    "screenPageViews": 5481,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 79.46
+  },
+  {
+    "date": "2026-03-20",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 135,
+    "totalUsers": 127,
+    "screenPageViews": 486,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 107.01
+  },
+  {
+    "date": "2026-03-21",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1446,
+    "totalUsers": 1170,
+    "screenPageViews": 3433,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 221.94
+  },
+  {
+    "date": "2026-03-21",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2923,
+    "totalUsers": 2661,
+    "screenPageViews": 10230,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 182.54
+  },
+  {
+    "date": "2026-03-21",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 907,
+    "totalUsers": 799,
+    "screenPageViews": 4075,
+    "bounceRate": 0.48,
+    "averageSessionDuration": 135.34
+  },
+  {
+    "date": "2026-03-21",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 398,
+    "totalUsers": 301,
+    "screenPageViews": 1500,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 94.18
+  },
+  {
+    "date": "2026-03-21",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 227,
+    "totalUsers": 180,
+    "screenPageViews": 757,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 223.17
+  },
+  {
+    "date": "2026-03-21",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 668,
+    "totalUsers": 568,
+    "screenPageViews": 2747,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 217.77
+  },
+  {
+    "date": "2026-03-21",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1363,
+    "totalUsers": 1048,
+    "screenPageViews": 3161,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 205.5
+  },
+  {
+    "date": "2026-03-21",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 172,
+    "totalUsers": 135,
+    "screenPageViews": 636,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 76.07
+  },
+  {
+    "date": "2026-03-22",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1279,
+    "totalUsers": 1037,
+    "screenPageViews": 5077,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 106.9
+  },
+  {
+    "date": "2026-03-22",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2227,
+    "totalUsers": 2049,
+    "screenPageViews": 7073,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 165.04
+  },
+  {
+    "date": "2026-03-22",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 914,
+    "totalUsers": 698,
+    "screenPageViews": 3860,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 216.15
+  },
+  {
+    "date": "2026-03-22",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 370,
+    "totalUsers": 299,
+    "screenPageViews": 790,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 84.73
+  },
+  {
+    "date": "2026-03-22",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 170,
+    "totalUsers": 141,
+    "screenPageViews": 581,
+    "bounceRate": 0.67,
+    "averageSessionDuration": 142.36
+  },
+  {
+    "date": "2026-03-22",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 539,
+    "totalUsers": 481,
+    "screenPageViews": 2127,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 173.59
+  },
+  {
+    "date": "2026-03-22",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1268,
+    "totalUsers": 1111,
+    "screenPageViews": 2550,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 197.01
+  },
+  {
+    "date": "2026-03-22",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 126,
+    "totalUsers": 113,
+    "screenPageViews": 406,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 75.85
+  },
+  {
+    "date": "2026-03-23",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1293,
+    "totalUsers": 1074,
+    "screenPageViews": 5706,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 66.79
+  },
+  {
+    "date": "2026-03-23",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2249,
+    "totalUsers": 1854,
+    "screenPageViews": 4577,
+    "bounceRate": 0.41,
+    "averageSessionDuration": 209.98
+  },
+  {
+    "date": "2026-03-23",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 717,
+    "totalUsers": 634,
+    "screenPageViews": 2557,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 184.83
+  },
+  {
+    "date": "2026-03-23",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 383,
+    "totalUsers": 297,
+    "screenPageViews": 1133,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 90.06
+  },
+  {
+    "date": "2026-03-23",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 231,
+    "totalUsers": 187,
+    "screenPageViews": 629,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 167.35
+  },
+  {
+    "date": "2026-03-23",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 573,
+    "totalUsers": 531,
+    "screenPageViews": 2572,
+    "bounceRate": 0.42,
+    "averageSessionDuration": 222.25
+  },
+  {
+    "date": "2026-03-23",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1447,
+    "totalUsers": 1139,
+    "screenPageViews": 6323,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 132.61
+  },
+  {
+    "date": "2026-03-23",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 136,
+    "totalUsers": 121,
+    "screenPageViews": 316,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 166.14
+  },
+  {
+    "date": "2026-03-24",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1060,
+    "totalUsers": 932,
+    "screenPageViews": 2219,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 106.04
+  },
+  {
+    "date": "2026-03-24",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2366,
+    "totalUsers": 1797,
+    "screenPageViews": 10615,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 177.64
+  },
+  {
+    "date": "2026-03-24",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 603,
+    "totalUsers": 535,
+    "screenPageViews": 1834,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 158.51
+  },
+  {
+    "date": "2026-03-24",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 369,
+    "totalUsers": 288,
+    "screenPageViews": 1379,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 114.2
+  },
+  {
+    "date": "2026-03-24",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 198,
+    "totalUsers": 174,
+    "screenPageViews": 529,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 84.69
+  },
+  {
+    "date": "2026-03-24",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 634,
+    "totalUsers": 488,
+    "screenPageViews": 2407,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 80.52
+  },
+  {
+    "date": "2026-03-24",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1180,
+    "totalUsers": 931,
+    "screenPageViews": 2949,
+    "bounceRate": 0.39,
+    "averageSessionDuration": 154.17
+  },
+  {
+    "date": "2026-03-24",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 123,
+    "totalUsers": 109,
+    "screenPageViews": 336,
+    "bounceRate": 0.31,
+    "averageSessionDuration": 149.34
+  },
+  {
+    "date": "2026-03-25",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1325,
+    "totalUsers": 1081,
+    "screenPageViews": 2659,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 223.24
+  },
+  {
+    "date": "2026-03-25",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2669,
+    "totalUsers": 2358,
+    "screenPageViews": 6333,
+    "bounceRate": 0.33,
+    "averageSessionDuration": 152.11
+  },
+  {
+    "date": "2026-03-25",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 820,
+    "totalUsers": 631,
+    "screenPageViews": 2164,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 237.96
+  },
+  {
+    "date": "2026-03-25",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 345,
+    "totalUsers": 290,
+    "screenPageViews": 776,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 67.1
+  },
+  {
+    "date": "2026-03-25",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 172,
+    "totalUsers": 156,
+    "screenPageViews": 478,
+    "bounceRate": 0.62,
+    "averageSessionDuration": 77.1
+  },
+  {
+    "date": "2026-03-25",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 623,
+    "totalUsers": 472,
+    "screenPageViews": 2572,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 90.69
+  },
+  {
+    "date": "2026-03-25",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1331,
+    "totalUsers": 1114,
+    "screenPageViews": 4731,
+    "bounceRate": 0.61,
+    "averageSessionDuration": 76.73
+  },
+  {
+    "date": "2026-03-25",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 159,
+    "totalUsers": 125,
+    "screenPageViews": 477,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 108.93
+  },
+  {
+    "date": "2026-03-26",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1337,
+    "totalUsers": 1216,
+    "screenPageViews": 4842,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 80.35
+  },
+  {
+    "date": "2026-03-26",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2634,
+    "totalUsers": 2006,
+    "screenPageViews": 11474,
+    "bounceRate": 0.36,
+    "averageSessionDuration": 134.88
+  },
+  {
+    "date": "2026-03-26",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 810,
+    "totalUsers": 737,
+    "screenPageViews": 2993,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 128.36
+  },
+  {
+    "date": "2026-03-26",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 368,
+    "totalUsers": 278,
+    "screenPageViews": 1365,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 235.22
+  },
+  {
+    "date": "2026-03-26",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 166,
+    "totalUsers": 155,
+    "screenPageViews": 378,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 68.28
+  },
+  {
+    "date": "2026-03-26",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 530,
+    "totalUsers": 430,
+    "screenPageViews": 1993,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 198.16
+  },
+  {
+    "date": "2026-03-26",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1510,
+    "totalUsers": 1303,
+    "screenPageViews": 6711,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 120.89
+  },
+  {
+    "date": "2026-03-26",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 147,
+    "totalUsers": 130,
+    "screenPageViews": 329,
+    "bounceRate": 0.53,
+    "averageSessionDuration": 104.74
+  },
+  {
+    "date": "2026-03-27",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1244,
+    "totalUsers": 1028,
+    "screenPageViews": 5097,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 237.8
+  },
+  {
+    "date": "2026-03-27",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 1991,
+    "totalUsers": 1749,
+    "screenPageViews": 4763,
+    "bounceRate": 0.6,
+    "averageSessionDuration": 213.34
+  },
+  {
+    "date": "2026-03-27",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 889,
+    "totalUsers": 680,
+    "screenPageViews": 2870,
+    "bounceRate": 0.47,
+    "averageSessionDuration": 234.63
+  },
+  {
+    "date": "2026-03-27",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 317,
+    "totalUsers": 251,
+    "screenPageViews": 1143,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 102.3
+  },
+  {
+    "date": "2026-03-27",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 190,
+    "totalUsers": 172,
+    "screenPageViews": 592,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 140.47
+  },
+  {
+    "date": "2026-03-27",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 492,
+    "totalUsers": 417,
+    "screenPageViews": 1787,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 134.22
+  },
+  {
+    "date": "2026-03-27",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1486,
+    "totalUsers": 1114,
+    "screenPageViews": 3309,
+    "bounceRate": 0.51,
+    "averageSessionDuration": 171.43
+  },
+  {
+    "date": "2026-03-27",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 134,
+    "totalUsers": 114,
+    "screenPageViews": 337,
+    "bounceRate": 0.54,
+    "averageSessionDuration": 231.06
+  },
+  {
+    "date": "2026-03-28",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 959,
+    "totalUsers": 762,
+    "screenPageViews": 3007,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 171.56
+  },
+  {
+    "date": "2026-03-28",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2405,
+    "totalUsers": 2119,
+    "screenPageViews": 9114,
+    "bounceRate": 0.34,
+    "averageSessionDuration": 196.68
+  },
+  {
+    "date": "2026-03-28",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 691,
+    "totalUsers": 565,
+    "screenPageViews": 2815,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 112.56
+  },
+  {
+    "date": "2026-03-28",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 392,
+    "totalUsers": 349,
+    "screenPageViews": 828,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 85.28
+  },
+  {
+    "date": "2026-03-28",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 211,
+    "totalUsers": 188,
+    "screenPageViews": 478,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 93.76
+  },
+  {
+    "date": "2026-03-28",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 684,
+    "totalUsers": 566,
+    "screenPageViews": 2149,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 189.02
+  },
+  {
+    "date": "2026-03-28",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1230,
+    "totalUsers": 1024,
+    "screenPageViews": 5309,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 165.99
+  },
+  {
+    "date": "2026-03-28",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 161,
+    "totalUsers": 135,
+    "screenPageViews": 587,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 84.23
+  },
+  {
+    "date": "2026-03-29",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1214,
+    "totalUsers": 922,
+    "screenPageViews": 5266,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 146.93
+  },
+  {
+    "date": "2026-03-29",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2507,
+    "totalUsers": 2342,
+    "screenPageViews": 6124,
+    "bounceRate": 0.5,
+    "averageSessionDuration": 191.49
+  },
+  {
+    "date": "2026-03-29",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 680,
+    "totalUsers": 562,
+    "screenPageViews": 2380,
+    "bounceRate": 0.66,
+    "averageSessionDuration": 150.74
+  },
+  {
+    "date": "2026-03-29",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 381,
+    "totalUsers": 360,
+    "screenPageViews": 1634,
+    "bounceRate": 0.63,
+    "averageSessionDuration": 109.25
+  },
+  {
+    "date": "2026-03-29",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 237,
+    "totalUsers": 223,
+    "screenPageViews": 742,
+    "bounceRate": 0.44,
+    "averageSessionDuration": 134.29
+  },
+  {
+    "date": "2026-03-29",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 647,
+    "totalUsers": 582,
+    "screenPageViews": 1777,
+    "bounceRate": 0.55,
+    "averageSessionDuration": 214.93
+  },
+  {
+    "date": "2026-03-29",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1626,
+    "totalUsers": 1523,
+    "screenPageViews": 5823,
+    "bounceRate": 0.37,
+    "averageSessionDuration": 172.35
+  },
+  {
+    "date": "2026-03-29",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 137,
+    "totalUsers": 112,
+    "screenPageViews": 504,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 177.02
+  },
+  {
+    "date": "2026-03-30",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1312,
+    "totalUsers": 1166,
+    "screenPageViews": 3681,
+    "bounceRate": 0.43,
+    "averageSessionDuration": 123.4
+  },
+  {
+    "date": "2026-03-30",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2707,
+    "totalUsers": 2339,
+    "screenPageViews": 9928,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 194.62
+  },
+  {
+    "date": "2026-03-30",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 992,
+    "totalUsers": 800,
+    "screenPageViews": 4085,
+    "bounceRate": 0.64,
+    "averageSessionDuration": 154.09
+  },
+  {
+    "date": "2026-03-30",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 353,
+    "totalUsers": 275,
+    "screenPageViews": 1297,
+    "bounceRate": 0.46,
+    "averageSessionDuration": 195.03
+  },
+  {
+    "date": "2026-03-30",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 188,
+    "totalUsers": 151,
+    "screenPageViews": 493,
+    "bounceRate": 0.65,
+    "averageSessionDuration": 184.31
+  },
+  {
+    "date": "2026-03-30",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 601,
+    "totalUsers": 541,
+    "screenPageViews": 1250,
+    "bounceRate": 0.58,
+    "averageSessionDuration": 78.45
+  },
+  {
+    "date": "2026-03-30",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1878,
+    "totalUsers": 1686,
+    "screenPageViews": 7816,
+    "bounceRate": 0.56,
+    "averageSessionDuration": 161.03
+  },
+  {
+    "date": "2026-03-30",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 146,
+    "totalUsers": 132,
+    "screenPageViews": 583,
+    "bounceRate": 0.4,
+    "averageSessionDuration": 179.61
+  },
+  {
+    "date": "2026-03-31",
+    "source": "google",
+    "medium": "cpc",
+    "sessions": 1243,
+    "totalUsers": 1170,
+    "screenPageViews": 5518,
+    "bounceRate": 0.49,
+    "averageSessionDuration": 159.38
+  },
+  {
+    "date": "2026-03-31",
+    "source": "google",
+    "medium": "organic",
+    "sessions": 2184,
+    "totalUsers": 1747,
+    "screenPageViews": 7756,
+    "bounceRate": 0.57,
+    "averageSessionDuration": 216.62
+  },
+  {
+    "date": "2026-03-31",
+    "source": "facebook",
+    "medium": "cpc",
+    "sessions": 982,
+    "totalUsers": 915,
+    "screenPageViews": 3693,
+    "bounceRate": 0.59,
+    "averageSessionDuration": 195.92
+  },
+  {
+    "date": "2026-03-31",
+    "source": "instagram",
+    "medium": "cpc",
+    "sessions": 442,
+    "totalUsers": 384,
+    "screenPageViews": 1741,
+    "bounceRate": 0.69,
+    "averageSessionDuration": 112.95
+  },
+  {
+    "date": "2026-03-31",
+    "source": "bing",
+    "medium": "cpc",
+    "sessions": 189,
+    "totalUsers": 167,
+    "screenPageViews": 466,
+    "bounceRate": 0.45,
+    "averageSessionDuration": 152.49
+  },
+  {
+    "date": "2026-03-31",
+    "source": "email",
+    "medium": "newsletter",
+    "sessions": 619,
+    "totalUsers": 517,
+    "screenPageViews": 2099,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 165.12
+  },
+  {
+    "date": "2026-03-31",
+    "source": "direct",
+    "medium": "(none)",
+    "sessions": 1468,
+    "totalUsers": 1198,
+    "screenPageViews": 5540,
+    "bounceRate": 0.35,
+    "averageSessionDuration": 87.67
+  },
+  {
+    "date": "2026-03-31",
+    "source": "referral",
+    "medium": "partner_site",
+    "sessions": 151,
+    "totalUsers": 114,
+    "screenPageViews": 653,
+    "bounceRate": 0.52,
+    "averageSessionDuration": 179.14
+  }
+]

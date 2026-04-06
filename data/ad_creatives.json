@@ -1,0 +1,182 @@
+[
+  {
+    "id": 101,
+    "campaign_id": 1,
+    "creative_name": "brand_search_v3",
+    "format": "text",
+    "headline": "Printerpix Photo Books - 40% Off",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-01-04"
+  },
+  {
+    "id": 102,
+    "campaign_id": 1,
+    "creative_name": "brand_search_v4",
+    "format": "text",
+    "headline": "Custom Photo Books | From $19.99",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-12"
+  },
+  {
+    "id": 103,
+    "campaign_id": 1,
+    "creative_name": "brand_search_v5",
+    "format": "text",
+    "headline": "Personalized Photo Books - Free Shipping",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-23"
+  },
+  {
+    "id": 104,
+    "campaign_id": 2,
+    "creative_name": "shopping_all_feed_v1",
+    "format": "shopping",
+    "headline": "All Products Feed",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2025-12-22"
+  },
+  {
+    "id": 105,
+    "campaign_id": 2,
+    "creative_name": "shopping_bestsellers_v1",
+    "format": "shopping",
+    "headline": "Bestsellers Only Feed",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-02-19"
+  },
+  {
+    "id": 106,
+    "campaign_id": 2,
+    "creative_name": "shopping_seasonal_v1",
+    "format": "shopping",
+    "headline": "Seasonal Products Feed",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-02-23"
+  },
+  {
+    "id": 107,
+    "campaign_id": 6,
+    "creative_name": "blanket_lifestyle_A",
+    "format": "image",
+    "headline": "Wrap Up In Memories",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-02-26"
+  },
+  {
+    "id": 108,
+    "campaign_id": 6,
+    "creative_name": "blanket_lifestyle_B",
+    "format": "image",
+    "headline": "The Perfect Gift",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-09"
+  },
+  {
+    "id": 109,
+    "campaign_id": 6,
+    "creative_name": "blanket_ugc_video",
+    "format": "video",
+    "headline": "See What Customers Are Saying",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2025-12-22"
+  },
+  {
+    "id": 110,
+    "campaign_id": 7,
+    "creative_name": "cart_abandon_dynamic_v1",
+    "format": "dynamic",
+    "headline": "You Left Something Behind",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-13"
+  },
+  {
+    "id": 111,
+    "campaign_id": 7,
+    "creative_name": "cart_abandon_discount_v1",
+    "format": "image",
+    "headline": "Complete Your Order - 10% Off",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2025-12-30"
+  },
+  {
+    "id": 112,
+    "campaign_id": 7,
+    "creative_name": "cart_abandon_urgency_v1",
+    "format": "image",
+    "headline": "Still Thinking? Items Selling Fast",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2025-12-22"
+  },
+  {
+    "id": 113,
+    "campaign_id": 8,
+    "creative_name": "photobook_carousel_A",
+    "format": "carousel",
+    "headline": "Create Your Story",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-01-16"
+  },
+  {
+    "id": 114,
+    "campaign_id": 8,
+    "creative_name": "photobook_video_demo",
+    "format": "video",
+    "headline": "See How Easy It Is",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-15"
+  },
+  {
+    "id": 115,
+    "campaign_id": 8,
+    "creative_name": "photobook_ugc_review",
+    "format": "video",
+    "headline": "Real Customers Love Their Books",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-01-10"
+  },
+  {
+    "id": 116,
+    "campaign_id": 10,
+    "creative_name": "holiday_gift_emotional",
+    "format": "video",
+    "headline": "For The People Who Mean Everything",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-01-31"
+  },
+  {
+    "id": 117,
+    "campaign_id": 10,
+    "creative_name": "holiday_gift_deals",
+    "format": "image",
+    "headline": "Holiday Deals - Up to 50% Off",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-22"
+  },
+  {
+    "id": 118,
+    "campaign_id": 10,
+    "creative_name": "holiday_gift_carousel",
+    "format": "carousel",
+    "headline": "Gift Ideas For Everyone",
+    "image_url": null,
+    "status": "active",
+    "created_date": "2026-03-23"
+  }
+]

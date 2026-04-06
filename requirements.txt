@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+langchain-aws==0.2.12
+langgraph==0.2.65
+langchain-core==0.3.30
+langchain-community==0.3.14
+chromadb==0.6.3
+langchain-chroma==0.2.2
+boto3==1.36.14

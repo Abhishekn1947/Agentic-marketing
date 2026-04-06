@@ -1,0 +1,137 @@
+[
+  {
+    "id": "MC-50001",
+    "name": "Prospecting - Photo Books",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 150.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50002",
+    "name": "Prospecting - Canvas Prints",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 120.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50003",
+    "name": "Prospecting - Blankets & Gifts",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 100.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50004",
+    "name": "Retargeting - All Products",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 200.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50005",
+    "name": "Retargeting - Abandoned Cart",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 80.0,
+    "bid_strategy": "COST_CAP"
+  },
+  {
+    "id": "MC-50006",
+    "name": "DPA - All Products",
+    "objective": "CATALOG_SALES",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 250.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50007",
+    "name": "Lookalike - Purchasers",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 180.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50008",
+    "name": "Lookalike - High Value",
+    "objective": "CONVERSIONS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 100.0,
+    "bid_strategy": "COST_CAP"
+  },
+  {
+    "id": "MC-50009",
+    "name": "Brand Awareness - Video",
+    "objective": "BRAND_AWARENESS",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 75.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50010",
+    "name": "Engagement - UGC",
+    "objective": "POST_ENGAGEMENT",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 50.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50011",
+    "name": "Valentines - Special",
+    "objective": "CONVERSIONS",
+    "status": "PAUSED",
+    "budget_type": "lifetime",
+    "daily_budget": 2000.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50012",
+    "name": "Mothers Day - Gifts",
+    "objective": "CONVERSIONS",
+    "status": "PAUSED",
+    "budget_type": "lifetime",
+    "daily_budget": 1500.0,
+    "bid_strategy": "COST_CAP"
+  },
+  {
+    "id": "MC-50013",
+    "name": "BFCM - All Products",
+    "objective": "CONVERSIONS",
+    "status": "PAUSED",
+    "budget_type": "lifetime",
+    "daily_budget": 5000.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50014",
+    "name": "Holiday - Gift Guide",
+    "objective": "CONVERSIONS",
+    "status": "PAUSED",
+    "budget_type": "lifetime",
+    "daily_budget": 3000.0,
+    "bid_strategy": "LOWEST_COST"
+  },
+  {
+    "id": "MC-50015",
+    "name": "Lead Gen - Newsletter",
+    "objective": "LEAD_GENERATION",
+    "status": "ACTIVE",
+    "budget_type": "daily",
+    "daily_budget": 40.0,
+    "bid_strategy": "LOWEST_COST"
+  }
+]
